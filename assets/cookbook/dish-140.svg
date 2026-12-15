@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of golden cornbread baked in a cast iron skillet with a slice lifted">
+<rect width="1200" height="900" fill="#f6ead6"/>
+<rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+<rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+
+<ellipse cx="600" cy="720" rx="430" ry="42" fill="#cbb27f" opacity="0.55"/>
+<circle cx="600" cy="500" r="265" fill="#232323"/>
+<circle cx="600" cy="500" r="225" fill="#e9b949"/>
+<g stroke="#dcb254" stroke-width="8"><path d="M600 275 L600 725" /><path d="M375 500 L825 500" /><path d="M440 340 L760 660" /><path d="M760 340 L440 660" /></g>
+<rect x="812" y="468" width="190" height="64" rx="32" fill="#232323"/>
+<path d="M690 350 q90 40 60 120 q-70 30 -110 -30 q-10 -70 50 -90z" fill="#f2c94c"/>
+<rect x="700" y="330" width="52" height="26" rx="8" fill="#f6e2ac"/>
+
+</svg>

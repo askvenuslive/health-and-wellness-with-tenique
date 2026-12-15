@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of salmon in a creamy pesto Parmesan sauce with broccolini and sun dried tomatoes">
+<rect width="1200" height="900" fill="#f6ead6"/>
+<rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+<rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+
+<ellipse cx="600" cy="720" rx="430" ry="42" fill="#cbb27f" opacity="0.55"/>
+<ellipse cx="600" cy="520" rx="380" ry="190" fill="#fdf6e9"/>
+<ellipse cx="600" cy="520" rx="380" ry="190" fill="none" stroke="#d9c9a3" stroke-width="10"/>
+<ellipse cx="600" cy="530" rx="300" ry="140" fill="#b9c98e"/>
+<path d="M400 520 q200 -120 400 0 q-30 95 -200 95 q-170 0 -200 -95z" fill="#ef835c"/>
+<path d="M400 520 q200 -120 400 0 q-200 55 -400 0z" fill="#d96f45"/>
+<g stroke="#fff3e0" stroke-width="8" opacity="0.8"><path d="M470 500 q130 -60 260 0" fill="none"/><path d="M500 545 q100 -40 200 0" fill="none"/></g>
+<g stroke="#2e7d4f" stroke-width="14" stroke-linecap="round"><path d="M330 610 L470 560" fill="none"/><path d="M760 620 L660 555" fill="none"/></g>
+<g fill="#2e7d4f"><circle cx="322" cy="614" r="22"/><circle cx="768" cy="624" r="22"/></g>
+<g fill="#bc3f16"><ellipse cx="520" cy="575" rx="24" ry="11"/><ellipse cx="680" cy="490" rx="24" ry="11"/></g>
+
+</svg>

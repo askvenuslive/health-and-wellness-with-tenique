@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Perfume & Cologne 101 — Make, Mix & Make It Last</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FDF8EF; --surface:#FFFFFF; --surface2:#FFF6E8; --ink:#221812; --muted:#6F5E4F; --line:#EADDC8;
+  --amber:#9C5A0E; --amber2:#C07A1A; --sage:#3E5E3A; --sage-light:#EAF0E6; --rose:#8C3A4A; --gold:#E9C98A;
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#16110E; --surface:#211A15; --surface2:#2A211A; --ink:#F7EEDD; --muted:#C2AF9A; --line:#3A2E24; --amber:#EAB464; --amber2:#EAB464; --sage:#A9C6A0; --sage-light:#22301F; --rose:#E8A0AE; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.6}
+a{color:var(--amber)}
+img{max-width:100%;display:block}
+button,[role="button"],select,input{font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:1.05;margin:0}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:700}
+h3{font-size:1.5rem;font-weight:600}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--amber)}
+.muted{color:var(--muted)}
+/* hero */
+.hero{padding:28px 0 8px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.hero-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(60,35,0,.14)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.lead{font-size:1.12rem;color:var(--muted);max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;display:block;line-height:1}
+.stat span{font-size:.82rem;color:var(--muted)}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:22px}
+.nav-inner{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:9px 14px;border-radius:999px;font-size:.9rem;font-weight:600;min-height:38px;display:inline-flex;align-items:center}
+.nav a:hover{border-color:var(--amber);color:var(--amber)}
+section{padding:42px 0 6px}
+.section-head{max-width:720px;margin-bottom:20px}
+.section-head p{color:var(--muted);margin-top:8px}
+/* concentration */
+.conc-list{display:grid;gap:10px}
+.conc{display:grid;grid-template-columns:170px 1fr 110px;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+@media(max-width:640px){.conc{grid-template-columns:1fr;gap:8px}}
+.bar{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--amber2));border-radius:999px}
+.conc .pct{font-family:"DM Mono",monospace;font-weight:700;text-align:right}
+@media(max-width:640px){.conc .pct{text-align:left}}
+/* pyramid */
+.pyramid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.pyramid{grid-template-columns:1fr}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 16px;border-radius:999px;cursor:pointer;font-weight:700;min-height:42px}
+.tab.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--surface2);border:1px solid var(--line);padding:6px 11px;border-radius:999px;font-size:.88rem;font-weight:600}
+.img-card{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.img-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:820px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin-bottom:6px}
+.icon{width:42px;height:42px;border-radius:11px;background:var(--sage-light);display:grid;place-items:center;font-size:1.3rem;margin-bottom:10px}
+/* steps */
+.steps{display:grid;gap:12px;counter-reset:step}
+.step{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.num{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-weight:700}
+/* calculator */
+.calc{background:var(--ink);color:var(--bg);border-radius:22px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:820px){.calc{grid-template-columns:1fr}}
+.calc h2,.calc h3{color:var(--bg)}
+.calc label{font-size:.85rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.85;display:block;margin-bottom:6px}
+.calc select,.calc input[type=range]{width:100%}
+.calc select{padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#2E241C;color:#FFF;min-height:46px}
+.calc output{font-family:"DM Mono",monospace}
+.result-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px}
+.result-box b{font-size:1.8rem;font-family:"Cormorant Garamond",serif}
+/* recipes */
+.recipe{border-top:4px solid var(--amber)}
+.recipe ul{margin:10px 0 0 18px;padding:0}
+.recipe li{margin:4px 0}
+.badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--sage-light);color:var(--sage);padding:4px 8px;border-radius:999px}
+.badge-fav{background:color-mix(in srgb,var(--rose) 16%,transparent);color:var(--rose);border:1px solid color-mix(in srgb,var(--rose) 45%,transparent)}
+.bottle{border-top:4px solid var(--amber)}
+.bottle.fav{border-top-color:var(--rose)}
+.nrow{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.nrow:last-of-type{border-bottom:none}
+.nrow .nl{flex:0 0 52px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);padding-top:2px}
+.bottle.fav .nrow .nl{color:var(--rose)}
+.diy{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+.diy ul{margin:8px 0 0 18px;padding:0}
+.diy li{margin:4px 0}
+/* table-like longevity */
+.longevity{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:820px){.longevity{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.longevity{grid-template-columns:1fr}}
+.long-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.long-card b{font-family:"Cormorant Garamond",serif;font-size:2rem;display:block}
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;display:flex;align-items:center}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:.92rem}
+.callout{background:var(--surface2);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:14px;padding:16px 18px}
+.kicker-list{list-style:none;padding:0;margin:12px 0 0}
+.kicker-list li{padding:10px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px}
+.kicker-list li:last-child{border:none}
+.check{color:var(--sage);font-weight:800}
+/* local shops */
+.store{padding:11px 0;border-bottom:1px dashed var(--line)}
+.store:last-child{border-bottom:none}
+.store .addr{color:var(--muted);font-size:.86rem;font-family:"DM Mono",monospace}
+.store p{margin:2px 0 0;color:var(--muted);font-size:.94rem}
+.city-tag{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--surface2);border:1px solid var(--line);color:var(--amber);padding:4px 9px;border-radius:999px}
+input[type=range]{accent-color:var(--amber);height:36px}
+select,button{min-height:44px}
+</style>
+</head>
+<body><nav style="padding:12px 20px;font-family:DM Sans,system-ui"><a href="/">&#8592; Health &amp; Wellness home</a> &nbsp; <a href="/cookbook.html">Cooking with Tenique</a></nav>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Beginner-friendly • DIY + buying guide</p>
+        <h1>Perfume &amp; Cologne 101</h1>
+        <p class="lead">How scent is built, how long it really lasts, how to make your own bottle at home, and where to find the best mixtures, oils, and moisturizers to make it last all day.</p>
+        <div class="stats">
+          <div class="stat"><b>20–30%</b><span>oil in a true Parfum — the longest-lasting type</span></div>
+          <div class="stat"><b>2 weeks</b><span>minimum rest time for a DIY blend to marry</span></div>
+          <div class="stat"><b>3 layers</b><span>top, heart &amp; base notes in every good scent</span></div>
+        </div>
+        <p style="margin-top:16px;font-size:.95rem" class="muted">No experience needed. Start with one 10 ml bottle, 3–4 oils, and this page open beside you.</p>
+      </div>
+      <div class="hero-img"><img src="/assets/perfume/media-generation-perfume-hero-0-2c718a1f-17e0-499f-8ac9-32e6d65d02d4.webp" alt="Amber perfume bottles with dried citrus, vanilla pods and botanicals on a marble atelier table"/></div>
+    </div>
+  </header>
+</div>
+
+<nav class="nav"><div class="wrap"><div class="nav-inner">
+  <a href="#types">Types &amp; Strength</a><a href="#notes">Notes Pyramid</a><a href="#lasts">How Long It Lasts</a><a href="#moisture">Moisturizers</a><a href="#make">Make Your Own</a><a href="#calculator">Calculator</a><a href="#recipes">Recipes</a><a href="#famous">Famous Bottles</a><a href="#shop">Where to Buy</a><a href="#local">Tucson &amp; Atlanta</a><a href="#faq">FAQ</a>
+</div></div></nav>
+
+<main class="wrap">
+
+<!-- TYPES -->
+<section id="types">
+  <div class="section-head"><p class="eyebrow">Start here</p><h2>Perfume vs. cologne is about strength, not gender</h2><p>“Cologne” isn’t just for men and “perfume” isn’t just for women. The name tells you how much fragrance oil is in the bottle — and that decides price, intensity, and how long it lasts.</p></div>
+  <div class="conc-list" id="concList"></div>
+  <div class="callout" style="margin-top:14px"><strong>Quick pick:</strong> Want all-day wear? Choose <strong>Eau de Parfum (EDP)</strong>. Want a fresh, light splash for daytime or the gym? Choose <strong>Eau de Cologne (EDC)</strong> or <strong>Eau de Toilette (EDT)</strong>. Want the richest, longest wear for evening? <strong>Parfum / Extrait</strong>.</div>
+</section>
+
+<!-- NOTES -->
+<section id="notes">
+  <div class="section-head"><p class="eyebrow">The anatomy of a scent</p><h2>The note pyramid — what you smell, and when</h2><p>Every perfume unfolds in three acts. Tap each layer to see what’s inside and how long it stays.</p></div>
+  <div class="pyramid">
+    <div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-note="top">☀️ Top — 0–30 min</button>
+        <button class="tab" data-note="heart">🌸 Heart — 30 min–4 hrs</button>
+        <button class="tab" data-note="base">🌲 Base — 4–12+ hrs</button>
+      </div>
+      <div class="panel" id="notePanel"></div>
+      <div class="card" style="margin-top:14px"><h3>The golden ratio for beginners</h3><p class="muted">For a balanced 100-drop blend, start here — then adjust:</p><p style="font-family:'DM Mono',monospace;font-size:1.05rem;margin:10px 0 0">20% TOP &nbsp;•&nbsp; 50% HEART &nbsp;•&nbsp; 30% BASE</p><p class="muted" style="font-size:.92rem">Too sharp? Add more base. Too heavy? Add more top. Write every version down.</p></div>
+    </div>
+    <div class="img-card"><img src="/assets/perfume/media-generation-perfume-ingredients-0-0dc7b7be-4336-4a08-9394-b4d86e460c14.webp" alt="Flat lay of perfume ingredients — bergamot, jasmine, lavender, rose petals, vanilla and sandalwood"/><div style="padding:14px 16px;background:var(--surface)"><strong>Reading the picture:</strong> <span class="muted">Citrus = top, flowers = heart, woods &amp; vanilla = base. If you can picture the ingredient, you can guess its layer.</span></div></div>
+  </div>
+</section>
+
+<!-- LONGEVITY -->
+<section id="lasts">
+  <div class="section-head"><p class="eyebrow">Longevity &amp; sillage</p><h2>How long does it last?</h2><p><strong>Longevity</strong> = how long you can smell it on skin. <strong>Sillage</strong> (see-yazh) = the trail it leaves behind you. Both depend on concentration, ingredients, your skin, and the weather.</p></div>
+  <div class="longevity">
+    <div class="long-card"><span class="badge">Lightest</span><b>1–3 hrs</b><strong>Eau Fraîche / Body Mist</strong><p class="muted" style="font-size:.9rem">1–3% oil. A refreshing splash. Reapply freely.</p></div>
+    <div class="long-card"><span class="badge">Fresh</span><b>2–4 hrs</b><strong>Eau de Cologne</strong><p class="muted" style="font-size:.9rem">Citrus-heavy classics. Best right after a shower.</p></div>
+    <div class="long-card"><span class="badge">Everyday</span><b>4–8 hrs</b><strong>Eau de Toilette / Parfum</strong><p class="muted" style="font-size:.9rem">The sweet spot for work and daytime.</p></div>
+    <div class="long-card"><span class="badge">Longest</span><b>8–12+ hrs</b><strong>Parfum / Extrait &amp; Oils</strong><p class="muted" style="font-size:.9rem">Stays on clothes for days. 1–2 sprays is enough.</p></div>
+  </div>
+
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><div class="icon">🧴</div><h3>Dry skin = shorter wear</h3><p class="muted">Fragrance evaporates faster on dry skin. Oily skin holds scent 2–3 hours longer. This is why the same perfume lasts all day on one person and fades on another.</p></div>
+    <div class="card"><div class="icon">🌡️</div><h3>Heat projects, cold mutes</h3><p class="muted">Warmth lifts scent off skin — summer makes perfume louder but shorter. In winter, wear richer, woodier scents and spray clothes too.</p></div>
+    <div class="card"><div class="icon">👕</div><h3>Fabric holds longest</h3><p class="muted">Cotton and wool can hold scent 24 hrs+. Spray chest, neck, and a light mist on clothes — never on silk or light colors that can stain.</p></div>
+  </div>
+
+  <!-- ESTIMATOR -->
+  <div class="card" style="margin-top:14px">
+    <h3>⏱️ Estimate your wear time</h3><p class="muted">Pick what you’re wearing and your skin type — get a realistic range.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px" id="estGrid">
+      <div><label for="estType" style="font-weight:700;font-size:.9rem">Concentration</label><select id="estType" style="width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)"><option value="3">Body Mist / Fraîche</option><option value="4">Eau de Cologne</option><option value="6" selected>Eau de Toilette</option><option value="8">Eau de Parfum</option><option value="11">Parfum / Extrait</option><option value="10">Perfume Oil (rollerball)</option></select></div>
+      <div><label for="estSkin" style="font-weight:700;font-size:.9rem">Your skin</label><select id="estSkin" style="width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)"><option value="-1.5">Dry</option><option value="0" selected>Normal / combination</option><option value="1.5">Oily — holds scent well</option></select></div>
+      <div><label for="estMoist" style="font-weight:700;font-size:.9rem">Moisturizer underneath?</label><select id="estMoist" style="width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)"><option value="0">No — bare skin</option><option value="1.5" selected>Yes — lotion / balm first</option></select></div>
+    </div>
+    <p id="estResult" style="margin-top:14px;font-size:1.05rem" aria-live="polite"></p>
+    <style>@media(max-width:700px){#estGrid{grid-template-columns:1fr !important}}</style>
+  </div>
+</section>
+
+<!-- MOISTURE -->
+<section id="moisture">
+  <div class="section-head"><p class="eyebrow">The moisturizer secret</p><h2>The best moisturizers to make perfume last longer</h2><p>You asked about the best “moistures” — this is the #1 trick perfumers and fragrance lovers use. Perfume sticks to oil, not dry skin. Moisturize first, spray second.</p></div>
+  <div class="grid3">
+    <div class="card"><span class="badge">Best overall</span><h3 style="margin-top:8px">Unscented lotion</h3><p class="muted">CeraVe Moisturizing Cream, Vanicream, or any fragrance-free body lotion. It won’t clash with your scent and gives it something to cling to. Apply right after showering, wait 1 minute, then spray.</p><p><strong>Best for:</strong> Everyday wear, work scents</p></div>
+    <div class="card"><span class="badge">Longest hold</span><h3 style="margin-top:8px">Petroleum jelly / balm</h3><p class="muted">A tiny dab of Vaseline or Aquaphor on pulse points (wrists, neck, behind ears) before spraying can add 2–3 hours. A little goes a long way — don’t grease the whole arm.</p><p><strong>Best for:</strong> Date night, events, weak scents</p></div>
+    <div class="card"><span class="badge">Most luxurious</span><h3 style="margin-top:8px">Body oil &amp; matching cream</h3><p class="muted">Jojoba, almond, or a scented body oil in the same family as your perfume (vanilla oil under a vanilla perfume, etc.). Layering matching products is called “scent layering” — it builds depth and longevity.</p><p><strong>Best for:</strong> Dry skin, winter, gourmand scents</p></div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>✅ Where to spray (pulse points)</h3><ul class="kicker-list"><li><span class="check">✓</span> Sides of neck &amp; chest — warm, projects well</li><li><span class="check">✓</span> Inner elbows — lasts longer than wrists</li><li><span class="check">✓</span> Behind ears &amp; back of neck — leaves a trail</li><li><span class="check">✓</span> Hair (mist, don’t soak) — holds for hours</li></ul></div>
+    <div class="card"><h3>🚫 What shortens wear</h3><ul class="kicker-list"><li>✕ Rubbing wrists together — crushes the top notes</li><li>✕ Spraying dry, just-shaved or irritated skin</li><li>✕ Storing bottles in a steamy bathroom</li><li>✕ Scented lotion that fights your perfume</li></ul></div>
+  </div>
+</section>
+
+<!-- FAMILIES -->
+<section>
+  <div class="section-head"><p class="eyebrow">Find your family</p><h2>6 scent families — which one is you?</h2></div>
+  <div class="grid3">
+    <div class="card"><div class="icon">🍋</div><h3>Citrus / Fresh</h3><p class="muted">Bergamot, lemon, grapefruit, neroli. Bright, clean, energizing. Best for daytime &amp; summer. Shortest-lasting family.</p><p style="font-size:.9rem"><strong>Try:</strong> Classic colognes, “blue” scents</p></div>
+    <div class="card"><div class="icon">🌸</div><h3>Floral</h3><p class="muted">Rose, jasmine, peony, tuberose, lavender. The biggest family — from light and powdery to rich and romantic.</p><p style="font-size:.9rem"><strong>Try:</strong> Rose soliflores, white florals</p></div>
+    <div class="card"><div class="icon">🌲</div><h3>Woody</h3><p class="muted">Sandalwood, cedar, vetiver, patchouli. Warm, dry, grounding. Great base for unisex and “cologne” blends.</p><p style="font-size:.9rem"><strong>Try:</strong> Sandalwood + vetiver blends</p></div>
+    <div class="card"><div class="icon">🍨</div><h3>Amber / Gourmand</h3><p class="muted">Vanilla, tonka, amber, caramel, coffee. Cozy, sweet, long-lasting. Perfect for evening and cooler weather.</p><p style="font-size:.9rem"><strong>Try:</strong> Vanilla-forward perfumes</p></div>
+    <div class="card"><div class="icon">🌿</div><h3>Green / Herbal</h3><p class="muted">Basil, mint, fig leaf, tea, galbanum. Crisp like a garden after rain. Very modern and office-friendly.</p><p style="font-size:.9rem"><strong>Try:</strong> Green tea, fig scents</p></div>
+    <div class="card"><div class="icon">🔥</div><h3>Spicy / Leather</h3><p class="muted">Cardamom, pepper, cinnamon, tobacco, leather, oud. Bold, warm, memorable — use a light hand.</p><p style="font-size:.9rem"><strong>Try:</strong> Spiced amber, tobacco vanilla</p></div>
+  </div>
+</section>
+
+<!-- MAKE -->
+<section id="make">
+  <div class="section-head"><p class="eyebrow">DIY workshop</p><h2>How to make your own perfume — step by step</h2><p>Two beginner-friendly methods: alcohol spray (like store-bought) and oil rollerball (longer-lasting, no alcohol needed).</p></div>
+  <div class="img-card" style="margin-bottom:16px"><img src="/assets/perfume/media-generation-perfume-making-0-d0dee47e-a4af-4cbc-aef9-8b8f571a7451.webp" alt="Hands blending perfume with a pipette and beaker at a wooden perfumer’s bench with amber bottles and scent strips" style="aspect-ratio:16/7"/></div>
+  <div class="grid2">
+    <div class="card"><h3>🧪 You’ll need</h3><ul class="kicker-list"><li><span class="check">•</span><span><strong>Base:</strong> Perfumer’s alcohol (or 190-proof Everclear) for spray — OR jojoba / fractionated coconut oil for rollerball</span></li><li><span class="check">•</span><span><strong>Oils:</strong> 1 top, 1–2 heart, 1 base to start (see recipes below)</span></li><li><span class="check">•</span><span><strong>Bottles:</strong> Dark glass 10 ml spray or rollerball — dark glass protects scent</span></li><li><span class="check">•</span><span><strong>Tools:</strong> Pipettes / droppers, small beaker or shot glass, scent strips (or coffee filter strips), notebook, labels</span></li><li><span class="check">•</span><span><strong>Optional:</strong> Scale (0.01 g) for repeatable batches, funnel, gloves</span></li></ul><p class="muted" style="font-size:.9rem;margin-top:10px">Starter budget: about $25–45 for alcohol, 4 oils, and bottles — enough for 5–8 test bottles.</p></div>
+    <div class="card" style="background:var(--surface2)"><h3>⚠️ Safety first — read this</h3><ul class="kicker-list"><li>Never put undiluted essential oil straight on skin — always dilute.</li><li>Patch-test every blend on inner elbow, wait 24 hrs.</li><li>Some oils (bergamot, lemon) are phototoxic — don’t wear in strong sun at high %.</li><li>Keep away from eyes, kids &amp; pets. Label every bottle with date + ingredients.</li><li>Check IFRA limits if you plan to sell — home use is more forgiving, selling is regulated.</li></ul></div>
+  </div>
+
+  <div class="steps" style="margin-top:16px">
+    <div class="step"><div class="num">1</div><div><h3>Smell &amp; sort your oils</h3><p class="muted">Put a drop of each oil on separate scent strips. Label them. Wait 10 minutes, then 1 hour — notice how citrus fades first and woods/vanilla stay. Sort into top / heart / base.</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>Blend the concentrate first</h3><p class="muted">In a small glass, add <strong>base drops first, then heart, then top</strong> (so strong bases don’t overwhelm you). Swirl gently. Smell. Adjust one drop at a time and write down every change.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>Dilute to your strength</h3><p class="muted">For a 10 ml Eau de Parfum: about <strong>2 ml concentrate (approx. 40 drops) + 8 ml perfumer’s alcohol</strong>. For a rollerball: 2 ml concentrate + 8 ml jojoba oil. Use the calculator below for any size.</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>Rest it — maceration</h3><p class="muted">Cap tightly, store in a cool dark place for <strong>at least 48 hours, ideally 2–4 weeks</strong>. Shake gently every few days. The scent will smooth out, get rounder, and last longer. This step is not optional for great results.</p></div></div>
+    <div class="step"><div class="num">5</div><div><h3>Test on skin, tweak, bottle</h3><p class="muted">Test on moisturized skin, not just paper — skin changes everything. Live with it a full day. Too weak? Add base. Too sweet? Add citrus or vetiver. When you love it, filter if cloudy, bottle, label, and date it.</p></div></div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator">
+  <div class="calc">
+    <div>
+      <p class="eyebrow" style="color:var(--gold)">Interactive tool</p>
+      <h2>Dilution calculator</h2>
+      <p style="opacity:.85">Tell it your bottle size and the strength you want — it does the math for oil vs. alcohol / carrier, plus the 20-50-30 note split.</p>
+      <div style="margin-top:18px;display:grid;gap:16px">
+        <div><label for="calcSize">Bottle size — <output id="sizeOut">30 ml</output></label><input type="range" id="calcSize" min="5" max="100" step="5" value="30"></div>
+        <div><label for="calcType">Strength</label><select id="calcType"><option value="3">Body Mist — 3% oil</option><option value="4">Eau de Cologne — 4% oil</option><option value="10">Eau de Toilette — 10% oil</option><option value="20" selected>Eau de Parfum — 20% oil</option><option value="30">Parfum / Extrait — 30% oil</option><option value="20">Perfume Oil Rollerball — 20% in jojoba</option></select></div>
+        <div><label for="calcBase">Base liquid</label><select id="calcBase"><option>Perfumer’s alcohol (spray)</option><option>Jojoba / fractionated coconut oil (rollerball)</option></select></div>
+      </div>
+    </div>
+    <div>
+      <div class="result-box"><span style="font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;opacity:.8">Fragrance concentrate needed</span><b id="oilOut" style="display:block">6.0 ml</b><span id="dropsOut" style="opacity:.85">≈ 120 drops total</span><hr style="border-color:rgba(255,255,255,.18);margin:14px 0"><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><span style="opacity:.8;font-size:.88rem">Top (20%)</span><br><strong id="topOut">24 drops</strong></div><div><span style="opacity:.8;font-size:.88rem">Heart (50%)</span><br><strong id="heartOut">60 drops</strong></div><div><span style="opacity:.8;font-size:.88rem">Base (30%)</span><br><strong id="baseOut">36 drops</strong></div><div><span style="opacity:.8;font-size:.88rem">Add base liquid</span><br><strong id="alcOut">24.0 ml</strong></div></div></div>
+      <p style="font-size:.88rem;opacity:.75;margin-top:12px">Note: 20 drops ≈ 1 ml is an estimate — droppers vary. For repeat batches you love, weigh in grams instead.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RECIPES -->
+<section id="recipes">
+  <div class="section-head"><p class="eyebrow">Copy these first</p><h2>5 starter recipes — proven, balanced mixtures</h2><p>Each recipe is for a <strong>10 ml Eau de Parfum</strong> (2 ml concentrate + 8 ml alcohol, or 8 ml jojoba for a rollerball). Drops are for the concentrate only.</p></div>
+  <div class="grid2">
+    <div class="card recipe"><span class="badge">Fresh • Unisex • Daytime</span><h3 style="margin-top:8px">1. Classic Citrus Cologne</h3><p class="muted">The timeless barbershop-fresh blend. Bright opening, clean dry-down.</p><ul><li><strong>Top (14 drops):</strong> Bergamot 8, Lemon 4, Grapefruit 2</li><li><strong>Heart (16 drops):</strong> Neroli 6, Lavender 6, Rosemary 4</li><li><strong>Base (10 drops):</strong> Vetiver 5, Cedarwood 5</li></ul><p style="margin-top:10px"><strong>Lasts:</strong> 3–5 hrs • <strong>Best on:</strong> Moisturized skin + clothes</p></div>
+    <div class="card recipe"><span class="badge">Warm • Cozy • Evening</span><h3 style="margin-top:8px">2. Vanilla Amber</h3><p class="muted">Sweet, warm, and the longest-lasting beginner recipe. A crowd-pleaser.</p><ul><li><strong>Top (6 drops):</strong> Bergamot 4, Pink Pepper 2</li><li><strong>Heart (14 drops):</strong> Jasmine 6, Ylang Ylang 4, Cinnamon 4*</li><li><strong>Base (20 drops):</strong> Vanilla absolute / benzoin 10, Sandalwood 6, Tonka 4</li></ul><p class="muted" style="font-size:.85rem">*Use sparingly — cinnamon is strong and can irritate if overused.</p><p><strong>Lasts:</strong> 8–12 hrs</p></div>
+    <div class="card recipe"><span class="badge">Floral • Romantic</span><h3 style="margin-top:8px">3. Rose Garden</h3><p class="muted">Soft, green rose — not powdery or old-fashioned.</p><ul><li><strong>Top (8 drops):</strong> Bergamot 5, Green / fig leaf accord 3</li><li><strong>Heart (22 drops):</strong> Rose 12, Peony accord 6, Geranium 4</li><li><strong>Base (10 drops):</strong> White musk 6, Sandalwood 4</li></ul><p style="margin-top:10px"><strong>Lasts:</strong> 5–8 hrs • <strong>Tip:</strong> Real rose otto is pricey — rose absolute or a quality rose fragrance oil works to learn with.</p></div>
+    <div class="card recipe"><span class="badge">Woody • Clean • Office-safe</span><h3 style="margin-top:8px">4. Sandalwood &amp; Vetiver</h3><p class="muted">The modern unisex “skin scent” — close, clean, professional.</p><ul><li><strong>Top (8 drops):</strong> Grapefruit 5, Cardamom 3</li><li><strong>Heart (12 drops):</strong> Iris / violet leaf 6, Lavender 6</li><li><strong>Base (20 drops):</strong> Sandalwood 10, Vetiver 6, Iso E Super* 4</li></ul><p class="muted" style="font-size:.85rem">*Optional aroma chemical that adds woody projection — from Perfumer’s Apprentice.</p><p><strong>Lasts:</strong> 6–10 hrs</p></div>
+    <div class="card recipe" style="grid-column:1/-1"><span class="badge">Oil rollerball • No alcohol • Longest skin wear</span><h3 style="margin-top:8px">5. “Last All Day” Perfume Oil — for dry skin</h3><p class="muted">Made in jojoba oil instead of alcohol. Sits closer to skin but lasts longer, especially over moisturizer. Perfect if alcohol sprays fade fast on you or you prefer no spray cloud.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px"><ul><li><strong>Top:</strong> Sweet Orange 6 drops, Bergamot 4</li><li><strong>Heart:</strong> Lavender 10, Jasmine 6</li><li><strong>Base:</strong> Vanilla 8, Cedarwood 6 (40 drops total)</li></ul><p class="muted"><strong>Method:</strong> Add oils to a 10 ml rollerball, top with jojoba to 10 ml, roll between palms, rest 1 week. Apply to pulse points over unscented lotion. Reapply at lunch if needed — oil won’t project as far as spray, but it won’t quit early either.</p></div></div>
+  </div>
+</section>
+
+<!-- FAMOUS BOTTLES -->
+<section id="famous">
+  <div class="section-head"><p class="eyebrow">Inside the icons</p><h2>Famous bottles, broken down — what’s actually in them</h2><p>The fastest way to learn perfumery is to reverse-engineer bottles that already work. Below: the real note pyramids of five famous scents, plus a DIY inspired-by blend for each one so you can recreate the <em>direction</em> at home. (The exact designer formulas are trade secrets — these are homages, not copies.)</p><p>Two of these are <strong>your confirmed favorites</strong> — and notice what they share: warm vanilla, amber, and woods. That’s your lane. J’adore is here as the contrast example: a beautiful floral, but florals aren’t your direction.</p></div>
+  <div class="grid2">
+
+    <div class="card bottle">
+      <span class="badge">Perfume • White floral</span>
+      <h3 style="margin-top:8px">J’adore by Dior — Eau de Parfum</h3>
+      <p class="muted">The floral contrast example. J’adore is a classic <strong>white-floral bouquet</strong> — a big, luminous bunch of white flowers with almost no sweetness or warmth underneath. Gorgeous perfumery, and a perfect study in how a floral is built — even though heavy florals aren’t your thing.</p>
+      <div style="margin-top:10px">
+        <div class="nrow"><span class="nl">Top</span><span>Bergamot, magnolia</span></div>
+        <div class="nrow"><span class="nl">Heart</span><span>Jasmine sambac, ylang-ylang, tuberose, rose</span></div>
+        <div class="nrow"><span class="nl">Base</span><span>Musk, vanilla, cedarwood</span></div>
+      </div>
+      <p class="muted" style="font-size:.92rem;margin-top:10px"><strong>Key materials:</strong> The heart does all the work — four flowers layered so none shouts alone. The base is deliberately light: just enough musk and cedar to hold the bouquet up.</p>
+      <div class="diy"><strong>🧪 DIY inspired-by blend — “White Bouquet”</strong><p class="muted" style="font-size:.9rem">10 ml EDP: 40 drops concentrate + 8 ml perfumer’s alcohol.</p><ul><li><strong>Top (8 drops):</strong> Bergamot 6, Magnolia fragrance oil 2</li><li><strong>Heart (22 drops):</strong> Jasmine sambac 10, Tuberose accord 4, Ylang Ylang 4, Rose 4</li><li><strong>Base (10 drops):</strong> White musk 6, Vanilla 2, Cedarwood 2</li></ul></div>
+    </div>
+
+    <div class="card bottle fav">
+      <span class="badge badge-fav">♥ Nikki’s favorite</span> <span class="badge">Perfume • Vanilla woods</span>
+      <h3 style="margin-top:8px">Valentino Donna Born in Roma</h3>
+      <p class="muted">One of your two confirmed favorites — and it’s easy to see why. A bright, fruity-spicy opening melts into jasmine, then lands on the note that’s the real draw for you: <strong>bourbon vanilla</strong>, warmed up with cashmeran and guaiac wood.</p>
+      <div style="margin-top:10px">
+        <div class="nrow"><span class="nl">Top</span><span>Blackcurrant, pink pepper, bergamot</span></div>
+        <div class="nrow"><span class="nl">Heart</span><span>Jasmine</span></div>
+        <div class="nrow"><span class="nl">Base</span><span>Bourbon vanilla, cashmeran, guaiac wood</span></div>
+      </div>
+      <p class="muted" style="font-size:.92rem;margin-top:10px"><strong>Key materials:</strong> Cashmeran is a soft, musky-woody aroma chemical that makes vanilla feel velvety instead of sugary — that “expensive vanilla” effect. Guaiac wood adds a faint smoky warmth.</p>
+      <div class="diy"><strong>🧪 DIY inspired-by blend — “Roma Vanilla”</strong><p class="muted" style="font-size:.9rem">10 ml EDP: 40 drops concentrate + 8 ml perfumer’s alcohol.</p><ul><li><strong>Top (10 drops):</strong> Bergamot 4, Blackcurrant accord 4, Pink Pepper 2</li><li><strong>Heart (10 drops):</strong> Jasmine 10</li><li><strong>Base (20 drops):</strong> Vanilla (bourbon-style) 12, Cashmeran 4, Guaiac wood 4</li></ul><p class="muted" style="font-size:.88rem;margin-top:8px">Cashmeran is sold by Perfumer’s Apprentice — it’s the one “perfumery” material worth adding to your kit for this style.</p></div>
+    </div>
+
+    <div class="card bottle fav">
+      <span class="badge badge-fav">♥ Nikki’s favorite</span> <span class="badge">Perfume • Amber vanilla</span>
+      <h3 style="margin-top:8px">Moroccanoil L’Originale Eau de Parfum</h3>
+      <p class="muted">Your other confirmed favorite — the one you own. It takes the signature Moroccanoil scent (the one from the hair oil) and builds it into a full perfume. No big floral heart, no sharp citrus opening: it goes almost straight to warm, cozy, and woody.</p>
+      <div style="margin-top:10px">
+        <div class="nrow"><span class="nl">Notes</span><span>Vanilla, spicy amber, velvet woods</span></div>
+      </div>
+      <p class="muted" style="font-size:.92rem;margin-top:10px"><strong>Key materials:</strong> Per the Sephora listing, the whole personality is three things — <strong>vanilla</strong> for sweetness, <strong>spicy amber</strong> for warmth and glow, and <strong>velvet woods</strong> for a soft, smooth base. This is your taste profile in one bottle.</p>
+      <div class="diy"><strong>🧪 DIY inspired-by blend — “Velvet Amber”</strong><p class="muted" style="font-size:.9rem">10 ml EDP: 40 drops concentrate + 8 ml perfumer’s alcohol (or jojoba for a rollerball — very on-brand for this one).</p><ul><li><strong>Top (6 drops):</strong> Bergamot 3, Cardamom 3</li><li><strong>Heart (10 drops):</strong> Amber accord / benzoin 10</li><li><strong>Base (24 drops):</strong> Vanilla 14, Sandalwood 6, Cedarwood 4</li></ul><p class="muted" style="font-size:.88rem;margin-top:8px">Rest this one a full 3–4 weeks — amber and vanilla blends smooth out the most with maceration.</p></div>
+    </div>
+
+    <div class="card bottle">
+      <span class="badge">Cologne example • Fresh aromatic</span>
+      <h3 style="margin-top:8px">Dior Sauvage</h3>
+      <p class="muted">The modern men’s blueprint: a huge blast of bergamot, a clean spicy-aromatic heart, and a base built on one famous molecule. Sauvage is proof that a short ingredient list can still project across a room.</p>
+      <div style="margin-top:10px">
+        <div class="nrow"><span class="nl">Top</span><span>Bergamot</span></div>
+        <div class="nrow"><span class="nl">Heart</span><span>Lavender, Sichuan pepper</span></div>
+        <div class="nrow"><span class="nl">Base</span><span>Ambroxan, cedar</span></div>
+      </div>
+      <p class="muted" style="font-size:.92rem;margin-top:10px"><strong>Key materials:</strong> <strong>Ambroxan</strong> — a synthetic ambergris note — is the engine here: salty, woody, radiant, and it lasts 12+ hours. The Sichuan pepper adds a bright, almost electric tingle to the heart.</p>
+      <div class="diy"><strong>🧪 DIY inspired-by blend — “Blue Pepper”</strong><p class="muted" style="font-size:.9rem">10 ml EDP: 40 drops concentrate + 8 ml perfumer’s alcohol.</p><ul><li><strong>Top (12 drops):</strong> Bergamot 12</li><li><strong>Heart (12 drops):</strong> Lavender 8, Black Pepper 4 (stands in for Sichuan)</li><li><strong>Base (16 drops):</strong> Ambroxan 10, Cedarwood 6</li></ul><p class="muted" style="font-size:.88rem;margin-top:8px">Ambroxan comes as crystals or a 10% dilution from Perfumer’s Apprentice — the dilution is easier to drop-count.</p></div>
+    </div>
+
+    <div class="card bottle" style="grid-column:1/-1">
+      <span class="badge">Cologne example • Woody aromatic</span>
+      <h3 style="margin-top:8px">Bleu de Chanel</h3>
+      <p class="muted">The polished, “boardroom blue” scent — smoother and woodier than Sauvage. Where Sauvage shouts with ambroxan, Bleu whispers with sandalwood and incense. A great study in restraint: every layer is calm, clean, and expensive-smelling.</p>
+      <div style="margin-top:10px">
+        <div class="nrow"><span class="nl">Top</span><span>Citrus, mint</span></div>
+        <div class="nrow"><span class="nl">Heart</span><span>Ginger, pink pepper</span></div>
+        <div class="nrow"><span class="nl">Base</span><span>Sandalwood, cedar, incense</span></div>
+      </div>
+      <p class="muted" style="font-size:.92rem;margin-top:10px"><strong>Key materials:</strong> Ginger does the heavy lifting in the heart — warm spice without sweetness — and a thread of <strong>incense (frankincense)</strong> in the base is what gives Bleu its cool, smoky elegance.</p>
+      <div class="diy"><strong>🧪 DIY inspired-by blend — “Polished Blue”</strong><p class="muted" style="font-size:.9rem">10 ml EDP: 40 drops concentrate + 8 ml perfumer’s alcohol.</p><ul><li><strong>Top (12 drops):</strong> Grapefruit 5, Lemon 3, Peppermint 4</li><li><strong>Heart (10 drops):</strong> Ginger 6, Pink Pepper 4</li><li><strong>Base (18 drops):</strong> Sandalwood 8, Cedarwood 6, Frankincense 4</li></ul></div>
+    </div>
+
+  </div>
+  <div class="callout" style="margin-top:14px"><strong>The pattern to steal:</strong> Line the five up and the lesson is clear — the bottles you love (Born in Roma, L’Originale) spend most of their budget in the <strong>base</strong>: vanilla, amber, woods. When you blend your own, weight your drops the same way — light top, small heart, heavy base — and you’ll keep landing in your lane.</div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="section-head"><p class="eyebrow">Sourcing guide</p><h2>Where to find the best mixtures, oils &amp; supplies</h2><p>“Best” depends on your goal: learning cheaply, going all-natural, or making scents that smell like designer perfumes. Here’s where perfumers actually shop.</p></div>
+  <div class="grid3">
+    <div class="card"><h3>🎓 For learning &amp; aroma chemicals</h3><p><strong>Perfumer’s Apprentice</strong> (perfumersapprentice.com)</p><p class="muted">The beginner standard in the US. Starter kits, individual aroma chemicals (Iso E Super, Hedione, musks), perfumer’s alcohol, bottles, and clear dilution info.</p><p><strong>Also:</strong> Pell Wall (UK), Perfumer Supply House</p></div>
+    <div class="card"><h3>🌿 For natural essential oils</h3><p><strong>Eden Botanicals, Liberty Naturals, Mountain Rose Herbs</strong></p><p class="muted">High-quality, well-sourced essential oils and absolutes with batch info. Best if you want an all-natural blend. Expect to pay more for rose, jasmine, sandalwood — they’re genuinely expensive to produce.</p></div>
+    <div class="card"><h3>🧴 For fragrance oils &amp; easy kits</h3><p><strong>Bramble Berry, MakingCosmetics, CandleScience</strong></p><p class="muted">Skin-safe fragrance oils (already blended mixtures — vanilla, rose, sandalwood types), lotion bases, rollerball bottles, and beginner kits. Easiest, cheapest way to make your first good bottle.</p></div>
+    <div class="card"><h3>🏪 In person</h3><p class="muted"><strong>Best for smelling before you buy:</strong> Local aromatherapy / herb shops, natural grocery co-ops (testers for essential oils), and department-store fragrance counters for inspiration. Smell, take notes, then recreate at home for a fraction of the price.</p></div>
+    <div class="card"><h3>🛒 Big retailers</h3><p class="muted"><strong>Amazon / Etsy:</strong> Great for bottles, pipettes, scales, and jojoba oil. Be careful with “essential oils” there — many are diluted or synthetic. Check for Latin name, country of origin, and reviews from perfumers, not just diffusers.</p></div>
+    <div class="card" style="background:var(--sage-light)"><h3>💡 Best value starter order</h3><ul class="kicker-list"><li>Bergamot, Lavender, Cedarwood + Vanilla (covers 3 recipes)</li><li>Perfumer’s alcohol 4 oz + 5× 10 ml dark spray bottles</li><li>Pipettes + scent strips + a $12 scale</li><li>Unscented lotion for layering</li></ul><p class="muted">That one order lets you learn top/heart/base, blending, and longevity — without buying 20 oils you won’t use.</p></div>
+  </div>
+  <div class="callout" style="margin-top:14px"><strong>Pre-made mixtures vs. single oils:</strong> A “fragrance oil” (e.g., “Sandalwood Vanilla fragrance oil”) is already a finished mixture — just dilute it at 15–20% and you’re done. Single essential oils / aroma chemicals give you full creative control. Beginners: start with 2–3 pre-made mixtures you love, then learn to build your own.</div>
+</section>
+
+<!-- LOCAL: TUCSON & ATLANTA -->
+<section id="local">
+  <div class="section-head"><p class="eyebrow">Shop in person</p><h2>Where to buy: Tucson &amp; Atlanta</h2><p>Real, verified stores in the two cities — what each one actually stocks for perfume-making, and what you’ll pay. One thing first, because it shapes the whole shopping trip:</p></div>
+
+  <div class="callout"><strong>The alcohol rule:</strong> True <strong>perfumer’s alcohol is not sold in stores in either city — it’s online only.</strong> Vetiver Aromatics sells it at 2 oz for $5, 16 oz for ~$24, and 32 oz for $32. The local substitute in both states is <strong>190-proof Everclear</strong> — easy to find in Tucson, spotty in Georgia (call ahead).</div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <span class="city-tag">Tucson, AZ</span>
+      <h3 style="margin-top:10px">Tucson stops</h3>
+      <div class="store"><strong>Tucson Herb Store</strong> <span class="addr">228 N 4th Ave</span><p>Essential oils, carrier &amp; body oils — the classic local source.</p></div>
+      <div class="store"><strong>Natural Grocers</strong> <span class="addr">3016 E Broadway · 6320 N Oracle · 5600 E River</span><p>Three locations. Best chain bet: a full essential oil wall plus jojoba and other carrier oils.</p></div>
+      <div class="store"><strong>Food Conspiracy Co-op</strong> <span class="addr">412 N 4th Ave</span><p>Essential + carrier oils, right on 4th Ave near the Herb Store.</p></div>
+      <div class="store"><strong>Sprouts / Whole Foods</strong><p>Essential + carrier oils — reliable backups if you’re already grocery shopping.</p></div>
+      <div class="store"><strong>Michaels / Hobby Lobby</strong><p>Craft fragrance oils and small bottles. Practice-grade — great for learning, not for your best blend.</p></div>
+      <div class="store"><strong>Kate’s Magik</strong> <span class="addr">4500 E Speedway</span><p>Finished natural perfumes — go for inspiration and to train your nose, not for supplies.</p></div>
+      <div class="store"><strong>Artemesia</strong> <span class="addr">6538 E Tanque Verde</span><p>Classes and a DIY counter — the place to learn hands-on.</p></div>
+      <div class="store"><strong>Total Wine</strong><p>190-proof Everclear, ~$18–25 per 750 ml — your local perfume base.</p></div>
+    </div>
+
+    <div class="card">
+      <span class="city-tag">Atlanta, GA</span>
+      <h3 style="margin-top:10px">Atlanta stops</h3>
+      <div class="store"><strong>Sunrise Fragrance</strong> <span class="addr">199 Mitchell St SW, downtown</span><p>Wholesale perfume oils + empty bottles. <strong>The best single stop in either city</strong> — start here.</p></div>
+      <div class="store"><strong>Taj Perfumes</strong> <span class="addr">107 Broad St SW</span><p>Perfume oils + DIY packaging, a short walk from Sunrise — do both in one trip.</p></div>
+      <div class="store"><strong>Sevananda Natural Foods</strong> <span class="addr">467 Moreland Ave NE, Little Five Points</span><p>Essential + carrier oils — Atlanta’s natural-foods answer to the Tucson co-op.</p></div>
+      <div class="store"><strong>Sable Scents</strong> <span class="addr">Marietta</span><p>Fragrance oils with free local pickup.</p></div>
+      <div class="store"><strong>The Flaming Candle Co.</strong> <span class="addr">Hiram</span><p>Order online, pick up at the warehouse — fragrance oils and supplies.</p></div>
+      <div class="store"><strong>Michaels / Hobby Lobby</strong><p>Craft fragrance oils for practice blends, same as Tucson.</p></div>
+      <div class="store"><strong>Liquor stores</strong><p>190-proof Everclear is carried inconsistently in Georgia — <strong>call ahead</strong> before you drive.</p></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:26px">What things cost — online benchmarks</h3>
+  <p class="muted" style="max-width:720px">Use these to judge any shelf price. If a store beats the online number, buy it there; if it’s way above, order online and wait.</p>
+  <div class="grid3" style="margin-top:12px">
+    <div class="card"><h3>Essential oils</h3><p class="muted">Common oils run <strong>~$6–15 per 15 ml</strong>. Reference point: Eden Botanicals lavender, 15 ml for $9.50–15.</p></div>
+    <div class="card"><h3>Fragrance oils</h3><p class="muted">Bramble Berry: <strong>$4.99 trial size, 2 oz ~$9–10, 16 oz ~$43–50</strong>. Order direct — the same oils on Amazon run about double.</p></div>
+    <div class="card"><h3>Carrier oils</h3><p class="muted">Jojoba, fractionated coconut, sweet almond: <strong>4–8 oz for ~$8–16</strong>.</p></div>
+    <div class="card"><h3>Bottles</h3><p class="muted">10 ml rollerball bottles: <strong>~$8–14 per 12-pack</strong>. Dark glass costs the same — always pick dark.</p></div>
+    <div class="card"><h3>Pipettes</h3><p class="muted">Disposable transfer pipettes: <strong>~$4–7 per 100</strong>. Buy the big pack; you’ll use one per oil, per blend.</p></div>
+    <div class="card"><h3>Perfumer’s alcohol</h3><p class="muted">Online only (Vetiver Aromatics): <strong>2 oz $5 · 16 oz ~$24 · 32 oz $32</strong>. The 16 oz is the sweet spot for a beginner.</p></div>
+  </div>
+
+  <h3 style="margin-top:26px">Starter budgets — pick your level</h3>
+  <div class="grid3" style="margin-top:12px">
+    <div class="long-card"><span class="badge">Bare minimum</span><b>~$25</b><strong>Prove you like it</strong><p class="muted" style="font-size:.9rem">Everclear locally, 2–3 oils, a few bottles. Enough for your first test blends.</p></div>
+    <div class="long-card"><span class="badge">Practical</span><b>~$80</b><strong>The real starter kit</strong><p class="muted" style="font-size:.9rem">Perfumer’s alcohol online, 4–6 oils covering top/heart/base, rollerballs + sprays, pipettes.</p></div>
+    <div class="long-card"><span class="badge">Comfortable</span><b>$100–150</b><strong>Room to experiment</strong><p class="muted" style="font-size:.9rem">More oils, a scale, scent strips, and enough bottles to run several recipes side by side.</p></div>
+  </div>
+
+  <p class="muted" style="font-size:.9rem;margin-top:16px">A note on this list: several “perfume supply stores” named on SEO roundup sites couldn’t be verified as real businesses, so they’re not here. Every shop above is a real place you can walk into (or pick up from) today.</p>
+</section>
+
+<!-- STORAGE -->
+<section>
+  <div class="section-head"><p class="eyebrow">Keep it fresh</p><h2>Storage, shelf life &amp; troubleshooting</h2></div>
+  <div class="grid3">
+    <div class="card"><h3>📦 How to store it</h3><ul class="kicker-list"><li>Cool, dark, dry — a drawer or box, not the bathroom</li><li>Keep caps tight; oxygen is the enemy</li><li>Dark glass bottles only for anything you keep &gt;1 month</li></ul></div>
+    <div class="card"><h3>📅 Shelf life</h3><ul class="kicker-list"><li><strong>Citrus oils:</strong> 1–2 years (fade first)</li><li><strong>Alcohol perfumes:</strong> 3–5 years if stored well</li><li><strong>Oil rollerballs:</strong> 1–2 years (jojoba is stable)</li><li>If it smells sharp, sour, or “off” — retire it from skin use</li></ul></div>
+    <div class="card"><h3>🔧 Quick fixes</h3><ul class="kicker-list"><li><strong>Too weak:</strong> Rest longer, raise to 20%, add musk / Iso E Super</li><li><strong>Too harsh:</strong> Rest 2 more weeks, add vanilla / sandalwood</li><li><strong>Fades fast:</strong> More base notes, spray over balm + clothes</li><li><strong>Cloudy:</strong> Too much oil for the alcohol — add a splash more alcohol</li></ul></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-head"><p class="eyebrow">Common questions</p><h2>FAQ</h2></div>
+  <details><summary>Can I use vodka instead of perfumer’s alcohol?</summary><p class="muted">In a pinch, high-proof, neutral vodka (100+ proof) or Everclear 190 works for home experiments, but perfumer’s alcohol is denatured, scent-neutral, and blends oils more cleanly — your results will be noticeably better and it’s what the calculator assumes.</p></details>
+  <details><summary>Why does perfume smell different on me than on paper or on my friend?</summary><p class="muted">Skin chemistry, temperature, oiliness, diet, and even medication change how notes lift off skin. Always judge a scent after 30 minutes on moisturized skin, not on a strip in the store.</p></details>
+  <details><summary>How many sprays should I use?</summary><p class="muted">EDT: 3–4 sprays. EDP: 2–3. Parfum: 1–2. Oil: roll on 3–4 pulse points. You should be discoverable within arm’s length, not announce you from across the room — unless that’s the goal for the night.</p></details>
+  <details><summary>Is making perfume at home cheaper?</summary><p class="muted">Yes, after the first supply order. A 10 ml DIY EDP costs roughly $2–5 in materials vs. $25–60+ for a designer travel spray of the same strength. The real saving comes from making small test batches instead of blind-buying full bottles.</p></details>
+  <details><summary>Can I sell what I make?</summary><p class="muted">Selling adds rules: IFRA safety limits, allergen labeling, cosmetic regulations, and business licensing vary by state/country. Learn and gift for personal use first; research local rules before selling.</p></details>
+</section>
+
+<footer>
+  <p><strong>Your first homework:</strong> Pick ONE recipe above, order just those oils, make a 10 ml bottle, and wear it three days in a row — over lotion on day 1, on bare skin on day 2, on clothes on day 3. Notice the difference. That’s perfumery.</p>
+  <p>Perfume &amp; Cologne 101 — a beginner’s atelier guide. Always patch-test, dilute properly, and check current IFRA / supplier guidance for any oil you use on skin.</p>
+</footer>
+</main>
+
+<script>
+const concData=[
+ {name:"Parfum / Extrait",pct:25,range:"20–40% oil",last:"8–12+ hrs",desc:"Richest, most expensive, dab or 1 spray."},
+ {name:"Eau de Parfum (EDP)",pct:17,range:"15–20% oil",last:"6–10 hrs",desc:"Most popular today. Balanced intensity & wear."},
+ {name:"Eau de Toilette (EDT)",pct:10,range:"5–15% oil",last:"4–7 hrs",desc:"Lighter, brighter — great for daytime & office."},
+ {name:"Eau de Cologne (EDC)",pct:4,range:"2–5% oil",last:"2–4 hrs",desc:"Fresh citrus splashes. Reapply after lunch."},
+ {name:"Eau Fraîche / Mist",pct:2,range:"1–3% oil",last:"1–3 hrs",desc:"Sheerest veil of scent. Spray generously."},
+];
+document.getElementById('concList').innerHTML=concData.map(c=>`<div class="conc"><div><strong style="font-size:1.05rem">${c.name}</strong><br><span class="muted" style="font-size:.88rem">${c.desc}</span></div><div><div class="bar"><i style="width:${c.pct*3.2}%"></i></div><span class="muted" style="font-size:.85rem">${c.range}</span></div><div class="pct">${c.last}</div></div>`).join('');
+
+const notes={
+ top:{title:"Top notes — the first impression",time:"0–30 minutes • Lightest molecules, evaporate first",desc:"This is what sells a perfume in the store — bright, sparkling, attention-grabbing. It’s also the first to disappear, so never judge a scent in the first 5 minutes.",chips:["Bergamot","Lemon","Grapefruit","Orange","Pink Pepper","Mint","Basil","Ginger"]},
+ heart:{title:"Heart / Middle notes — the character",time:"30 minutes – 4 hours • The soul of the scent",desc:"As the top fades, the heart blooms. This is the theme — floral, fruity, spicy, or green — and what most people will remember as “your scent.”",chips:["Rose","Jasmine","Lavender","Peony","Ylang Ylang","Cinnamon","Cardamom","Green Tea"]},
+ base:{title:"Base notes — the memory",time:"4–12+ hours • Heaviest molecules, linger on skin & clothes",desc:"The foundation that holds everything together and stays in your sweater the next day. If a perfume ‘disappears’ fast, it usually needs more base.",chips:["Vanilla","Sandalwood","Cedarwood","Vetiver","Patchouli","Musk","Amber","Tonka Bean"]}
+};
+function renderNote(k){const n=notes[k];document.getElementById('notePanel').innerHTML=`<h3>${n.title}</h3><p style="font-weight:700;color:var(--amber);font-size:.9rem;margin:4px 0">${n.time}</p><p class="muted">${n.desc}</p><div class="chips">${n.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>`}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderNote(b.dataset.note)}));
+renderNote('top');
+
+// estimator
+function est(){const base=parseFloat(document.getElementById('estType').value);const skin=parseFloat(document.getElementById('estSkin').value);const moist=parseFloat(document.getElementById('estMoist').value);let low=Math.max(1,base+skin+moist-1.5);let high=base+skin+moist+1.5;document.getElementById('estResult').innerHTML=`<strong>Estimated wear:</strong> about <strong>${low.toFixed(1)}–${high.toFixed(1)} hours</strong> on skin — longer on clothes. ${moist? 'Moisturizer is helping you here — keep doing it right after your shower.':'Try adding unscented lotion first next time for +1–2 hours.'}`}
+['estType','estSkin','estMoist'].forEach(id=>document.getElementById(id).addEventListener('change',est));est();
+
+// calculator
+function calc(){const size=parseFloat(document.getElementById('calcSize').value);const pct=parseFloat(document.getElementById('calcType').value);document.getElementById('sizeOut').textContent=size+' ml';const oil=size*pct/100;const alc=size-oil;const drops=Math.round(oil*20);document.getElementById('oilOut').textContent=oil.toFixed(1)+' ml';document.getElementById('dropsOut').textContent='≈ '+drops+' drops total';document.getElementById('topOut').textContent=Math.round(drops*.2)+' drops';document.getElementById('heartOut').textContent=Math.round(drops*.5)+' drops';document.getElementById('baseOut').textContent=Math.round(drops*.3)+' drops';document.getElementById('alcOut').textContent=alc.toFixed(1)+' ml';}
+['calcSize','calcType','calcBase'].forEach(id=>document.getElementById(id).addEventListener('input',calc));document.getElementById('calcType').addEventListener('change',calc);calc();
+</script>
+</body>
+</html>

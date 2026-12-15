@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cooking with Tenique</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ee;color:#203c32;font:16px system-ui}
+header{background:#183b30;color:#f3e3bd;padding:45px 6%}
+h1{font:clamp(30px,5vw,52px) Georgia;margin:8px 0}
+header p{color:#e0e9dd}
+header nav a,main nav a{color:#245340}
+header nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+header nav a{color:#f3e3bd}
+main{max-width:1200px;margin:auto;padding:24px}
+button,input,select,textarea{font:inherit;border:1px solid #b7c6b9;border-radius:8px;padding:10px;background:white;color:#203c32}
+button{cursor:pointer}
+button.primary,.primary{background:#245340;color:white}
+input[type=search]{width:100%;max-width:520px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+article{background:white;border:1px solid #e0e3d8;border-radius:16px;padding:20px;box-shadow:0 3px 12px #203c3209}
+article img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+h2,h3,h4{font-family:Georgia}
+small{color:#52735f}
+p{line-height:1.55;white-space:pre-wrap}
+.flag{display:inline-block;background:#0f766e;color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;margin:6px 0}
+label{display:block;margin:10px 0}
+label input,label textarea{display:block;width:100%;margin-top:5px}
+textarea{min-height:80px}
+.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.comment{border-top:1px solid #e0e3d8;padding:8px 0}
+.notice{background:#eee9d9;padding:16px;border-radius:12px;margin:16px 0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:600;color:#245340}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #e0e3d8;padding:5px 6px;text-align:left;vertical-align:top}
+footer{padding:30px;text-align:center}
+.msg{font-size:14px;color:#245340;min-height:18px}
+</style>
+<header>
+  <small style="color:#d8c395">COOKING WITH TENIQUE</small>
+  <h1>Cooking with Tenique</h1>
+  <p>Welcome to my kitchen. These are my favorite things to eat and cook, and I will keep adding as I go.</p>
+  <nav>
+    <a href="/index.html">Health and Wellness home</a>
+    <a href="/perfume.html">Perfume and Cologne 101</a>
+  </nav>
+</header>
+<main>
+  <div class="notice" id="savenote">Recipes load right away. Saving edits, notes, photos, comments, and requests turns on with the full site service.</div>
+
+  <p><input id="q" type="search" placeholder="Search recipes or places"></p>
+  <p id="count"><small>Loading recipes…</small></p>
+
+  <section id="book"></section>
+
+  <section class="notice">
+    <h2>Request a recipe</h2>
+    <p>Is there a dish you would love to see here? Tell me and I will work on it.</p>
+    <form id="requestform">
+      <label>Your name<input id="reqname" maxlength="80"></label>
+      <label>What recipe would you love?<textarea id="reqtext" required maxlength="2000"></textarea></label>
+      <button class="primary" type="submit">Send request</button>
+      <p class="msg" id="reqmsg"></p>
+    </form>
+  </section>
+</main>
+<footer>Cooking with Tenique · Part of Health and Wellness with Tenique</footer>
+
+<script>
+var seedData = null;
+var serverOn = false;
+var commentsMap = {};
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+function md(s) {
+  var out = esc(s);
+  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/^[\s]*[-*] /gm, '• ');
+  return out;
+}
+
+function shoppingHtml(r) {
+  if (!r.shopping || !r.shopping.length) return '';
+  var html = '<details><summary>Shopping list</summary>';
+  r.shopping.forEach(function (sec) {
+    if (sec.heading) html += '<h4>' + esc(sec.heading) + '</h4>';
+    html += '<table><tr><th>Item</th><th>Amount</th><th>Where to find it</th></tr>';
+    (sec.rows || []).forEach(function (row) {
+      html += '<tr><td>' + esc(row.item) + '</td><td>' + esc(row.amount) + '</td><td>' + esc(row.whereToFind) + '</td></tr>';
+    });
+    html += '</table>';
+  });
+  return html + '</details>';
+}
+
+function recipeHtml(r) {
+  var list = commentsMap[String(r.n)] || [];
+  var comments = list.map(function (c) {
+    return '<div class="comment"><strong>' + esc(c.name) + '</strong> <small>' + esc(String(c.at || '').slice(0, 10)) + '</small><p>' + esc(c.text) + '</p></div>';
+  }).join('');
+  var html = '<article data-title="' + esc((r.title + ' ' + (r.place || '')).toLowerCase()) + '">';
+  if (r.img) html += '<img src="' + esc(r.img) + '" alt="' + esc(r.alt || r.title) + '" loading="lazy">';
+  html += '<h3>' + esc(r.flag || '') + ' ' + esc(r.title) + '</h3>';
+  if (r.own) html += '<span class="flag">From my kitchen</span>';
+  html += '<p><small>' + esc(r.place || '') + (r.cat ? ' · ' + esc(r.cat) : '') + '</small></p>';
+  if (r.status) html += '<p><small>' + esc(r.status) + '</small></p>';
+  if (r.origin) html += '<details><summary>About this dish</summary><p>' + md(r.origin) + '</p></details>';
+  if (r.meet) html += '<details><summary>Meet the ingredients</summary><p>' + md(r.meet) + '</p></details>';
+  if (r.technique) html += '<details><summary>Technique notes</summary><p>' + md(r.technique) + '</p></details>';
+  html += shoppingHtml(r);
+  if (r.method) html += '<details open><summary>How to make it</summary><p>' + md(r.method) + '</p></details>';
+  if (r.notes) html += '<h4>From the book</h4><p>' + md(r.notes) + '</p>';
+  html += '<h4>My note</h4><p id="note-' + r.n + '">' + (r.note ? md(r.note) : '<small>No note yet.</small>') + '</p>';
+  html += '<details><summary>Edit this recipe, note, or photo</summary>'
+    + '<label>Title<input id="title-' + r.n + '" value="' + esc(r.title) + '"></label>'
+    + '<label>Method<textarea id="method-' + r.n + '">' + esc(r.method || '') + '</textarea></label>'
+    + '<label>My note<textarea id="editnote-' + r.n + '">' + esc(r.note || '') + '</textarea></label>'
+    + '<div class="actions"><button type="button" class="primary" onclick="saveEdit(' + r.n + ')">Save changes</button></div>'
+    + '<p class="msg" id="editmsg-' + r.n + '"></p>'
+    + '<label>New photo<input type="file" id="photo-' + r.n + '" accept="image/*"></label>'
+    + '<div class="actions"><button type="button" onclick="savePhoto(' + r.n + ')">Save photo</button></div>'
+    + '<p class="msg" id="photomsg-' + r.n + '"></p>'
+    + '</details>';
+  html += '<details><summary>Comments (' + list.length + ')</summary><div id="comments-' + r.n + '">' + comments + '</div>'
+    + '<label>Your name<input id="cname-' + r.n + '" maxlength="80"></label>'
+    + '<label>Your comment<textarea id="ctext-' + r.n + '" maxlength="2000"></textarea></label>'
+    + '<div class="actions"><button type="button" class="primary" onclick="saveComment(' + r.n + ')">Post comment</button></div>'
+    + '<p class="msg" id="cmsg-' + r.n + '"></p></details>';
+  html += '</article>';
+  return html;
+}
+
+function render(data) {
+  var q = document.getElementById('q').value.trim().toLowerCase();
+  var groups = data.groups || [];
+  var byGroup = {};
+  data.recipes.forEach(function (r) { (byGroup[r.grp] = byGroup[r.grp] || []).push(r); });
+  var shown = 0;
+  var html = '';
+  groups.forEach(function (g) {
+    var rs = (byGroup[g.key] || []).filter(function (r) {
+      return !q || (r.title + ' ' + (r.place || '')).toLowerCase().indexOf(q) >= 0;
+    });
+    if (!rs.length) return;
+    shown += rs.length;
+    html += '<h2>' + esc(g.flag || '') + ' ' + esc(g.label) + '</h2><div class="grid">';
+    rs.forEach(function (r) { html += recipeHtml(r); });
+    html += '</div>';
+  });
+  document.getElementById('book').innerHTML = html;
+  document.getElementById('count').innerHTML = '<small>' + shown + ' of ' + data.recipes.length + ' recipes</small>';
+}
+
+function needServer(id) {
+  document.getElementById(id).textContent = 'Saving turns on with the full site service. Your words are safe here on screen for now.';
+}
+
+function postJson(url, body) {
+  return fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  }).then(function (res) {
+    return res.json().then(function (j) {
+      if (!res.ok || !j.ok) throw new Error(j.error || 'Save failed');
+      return j;
+    });
+  });
+}
+
+function saveEdit(n) {
+  if (!serverOn) return needServer('editmsg-' + n);
+  var body = {
+    title: document.getElementById('title-' + n).value,
+    method: document.getElementById('method-' + n).value,
+    note: document.getElementById('editnote-' + n).value
+  };
+  postJson('/api/recipes/' + n + '/edit', body).then(function () {
+    document.getElementById('editmsg-' + n).textContent = 'Saved. Reload the page and it will still be here.';
+    document.getElementById('note-' + n).innerHTML = md(body.note);
+  }).catch(function (e) {
+    document.getElementById('editmsg-' + n).textContent = e.message;
+  });
+}
+
+function savePhoto(n) {
+  if (!serverOn) return needServer('photomsg-' + n);
+  var input = document.getElementById('photo-' + n);
+  if (!input.files || !input.files[0]) {
+    document.getElementById('photomsg-' + n).textContent = 'Choose a photo first.';
+    return;
+  }
+  var reader = new FileReader();
+  reader.onload = function () {
+    postJson('/api/recipes/' + n + '/photo', { dataUrl: reader.result }).then(function (j) {
+      document.getElementById('photomsg-' + n).textContent = 'Photo saved.';
+      var card = input.closest('article');
+      var img = card.querySelector('img');
+      if (img) img.src = j.img;
+    }).catch(function (e) {
+      document.getElementById('photomsg-' + n).textContent = e.message;
+    });
+  };
+  reader.readAsDataURL(input.files[0]);
+}
+
+function saveComment(n) {
+  if (!serverOn) return needServer('cmsg-' + n);
+  var name = document.getElementById('cname-' + n).value;
+  var text = document.getElementById('ctext-' + n).value;
+  postJson('/api/recipes/' + n + '/comments', { name: name, text: text }).then(function (j) {
+    var box = document.getElementById('comments-' + n);
+    var div = document.createElement('div');
+    div.className = 'comment';
+    div.innerHTML = '<strong>' + esc(j.comment.name) + '</strong><p>' + esc(j.comment.text) + '</p>';
+    box.appendChild(div);
+    document.getElementById('ctext-' + n).value = '';
+    document.getElementById('cmsg-' + n).textContent = 'Posted. Thank you.';
+  }).catch(function (e) {
+    document.getElementById('cmsg-' + n).textContent = e.message;
+  });
+}
+
+document.getElementById('requestform').addEventListener('submit', function (ev) {
+  ev.preventDefault();
+  if (!serverOn) return needServer('reqmsg');
+  postJson('/api/requests', {
+    name: document.getElementById('reqname').value,
+    request: document.getElementById('reqtext').value
+  }).then(function () {
+    document.getElementById('reqmsg').textContent = 'Got it. Thank you for asking.';
+    document.getElementById('reqtext').value = '';
+  }).catch(function (e) {
+    document.getElementById('reqmsg').textContent = e.message;
+  });
+});
+
+document.getElementById('q').addEventListener('input', function () {
+  if (seedData) render(seedData);
+});
+
+fetch('data/recipes.json').then(function (r) { return r.json(); }).then(function (data) {
+  seedData = data;
+  render(data);
+  return fetch('/api/recipes').then(function (r) {
+    if (!r.ok) throw new Error('no api');
+    return r.json();
+  }).then(function (live) {
+    serverOn = true;
+    seedData = live;
+    document.getElementById('savenote').textContent = 'You are on the full site. Edits, notes, photos, comments, and requests save here and stay saved.';
+    return fetch('/api/comments').then(function (r) { return r.json(); }).then(function (c) {
+      commentsMap = c.comments || {};
+      render(seedData);
+    });
+  }).catch(function () { /* static mode, seed display stays */ });
+});
+</script>
+</html>

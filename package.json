@@ -1,0 +1,1 @@
+{"description":"Health and Wellness with Tenique, with Cooking with Tenique and Perfume and Cologne 101","engines":{"node":">=18"},"name":"health-and-wellness-with-tenique","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of strawberry banana pudding with a torched sugar crust and fresh strawberries on top">
+  <rect width="1200" height="900" fill="#f6ead6"/>
+  <rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+  <rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+  <ellipse cx="600" cy="742" rx="430" ry="42" fill="#cbb27f" opacity="0.55"/>
+  <!-- back strawberries -->
+  <g>
+    <path d="M430 218 q34 -44 68 0 q30 38 -6 78 q-28 30 -62 0 q-36 -40 0 -78z" fill="#c93a22"/>
+    <path d="M464 176 q6 -22 26 -26 q-4 18 -14 26 q14 -2 24 -14 q2 20 -12 30 q-18 12 -32 -2 q-6 -8 8 -14z" fill="#2e7d4f"/>
+    <circle cx="452" cy="238" r="4" fill="#f6d9a8"/><circle cx="478" cy="256" r="4" fill="#f6d9a8"/><circle cx="458" cy="272" r="4" fill="#f6d9a8"/>
+  </g>
+  <g>
+    <path d="M700 208 q34 -44 68 0 q30 38 -6 78 q-28 30 -62 0 q-36 -40 0 -78z" fill="#d8442a"/>
+    <path d="M734 166 q6 -22 26 -26 q-4 18 -14 26 q14 -2 24 -14 q2 20 -12 30 q-18 12 -32 -2 q-6 -8 8 -14z" fill="#2e7d4f"/>
+    <circle cx="722" cy="228" r="4" fill="#f6d9a8"/><circle cx="748" cy="246" r="4" fill="#f6d9a8"/><circle cx="728" cy="262" r="4" fill="#f6d9a8"/>
+  </g>
+  <!-- glass bowl -->
+  <path d="M268 268 L932 268 L862 690 Q856 726 818 726 L382 726 Q344 726 338 690 Z" fill="#fdf6e9"/>
+  <!-- custard layer bottom -->
+  <path d="M292 560 L908 560 L862 690 Q856 726 818 726 L382 726 Q344 726 338 690 Z" fill="#f3dfae"/>
+  <!-- ladyfinger band -->
+  <path d="M282 470 L918 470 L908 560 L292 560 Z" fill="#e3b96f"/>
+  <g fill="#d9a94f">
+    <rect x="330" y="482" width="52" height="66" rx="24"/>
+    <rect x="420" y="482" width="52" height="66" rx="24"/>
+    <rect x="510" y="482" width="52" height="66" rx="24"/>
+    <rect x="600" y="482" width="52" height="66" rx="24"/>
+    <rect x="690" y="482" width="52" height="66" rx="24"/>
+    <rect x="780" y="482" width="52" height="66" rx="24"/>
+  </g>
+  <!-- middle custard with fruit -->
+  <path d="M274 356 L926 356 L918 470 L282 470 Z" fill="#f7e7ba"/>
+  <g fill="#f9efc4" stroke="#e8cf8e" stroke-width="5">
+    <circle cx="380" cy="414" r="30"/><circle cx="520" cy="414" r="30"/><circle cx="660" cy="414" r="30"/><circle cx="800" cy="414" r="30"/>
+  </g>
+  <g fill="#d8442a">
+    <path d="M428 388 q20 -18 36 2 q14 20 -4 36 q-16 14 -32 0 q-16 -20 0 -38z"/>
+    <path d="M708 388 q20 -18 36 2 q14 20 -4 36 q-16 14 -32 0 q-16 -20 0 -38z"/>
+  </g>
+  <!-- fruit in bottom custard -->
+  <g fill="#f9efc4" stroke="#e8cf8e" stroke-width="5">
+    <circle cx="452" cy="636" r="28"/><circle cx="700" cy="636" r="28"/>
+  </g>
+  <g fill="#d8442a">
+    <path d="M566 610 q20 -18 36 2 q14 20 -4 36 q-16 14 -32 0 q-16 -20 0 -38z"/>
+  </g>
+  <!-- top custard -->
+  <path d="M268 268 L932 268 L926 356 L274 356 Z" fill="#f3dfae"/>
+  <!-- brulee crust -->
+  <path d="M252 232 L948 232 L932 268 L268 268 Z" fill="#c97b1e"/>
+  <path d="M252 232 L948 232 L940 254 L260 254 Z" fill="#e09a35"/>
+  <g stroke="#a85f12" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M360 240 l60 10 l48 -8"/>
+    <path d="M560 238 l54 12 l60 -10"/>
+    <path d="M740 240 l58 8"/>
+  </g>
+  <!-- glass outline and shine -->
+  <path d="M268 268 L932 268 L862 690 Q856 726 818 726 L382 726 Q344 726 338 690 Z" fill="none" stroke="#b9c8bd" stroke-width="10"/>
+  <path d="M330 300 L366 660" stroke="#ffffff" stroke-width="26" stroke-linecap="round" opacity="0.5"/>
+  <!-- front strawberries on the crust -->
+  <g>
+    <path d="M520 168 q40 -52 80 0 q36 44 -6 92 q-34 36 -74 0 q-42 -48 0 -92z" fill="#d8442a"/>
+    <path d="M560 118 q8 -26 30 -30 q-4 20 -16 30 q16 -2 28 -16 q2 24 -14 36 q-22 14 -38 -2 q-8 -10 10 -18z" fill="#2e7d4f"/>
+    <circle cx="544" cy="192" r="5" fill="#f6d9a8"/><circle cx="576" cy="214" r="5" fill="#f6d9a8"/><circle cx="550" cy="232" r="5" fill="#f6d9a8"/>
+  </g>
+  <g>
+    <path d="M636 182 q30 -38 60 0 q26 34 -4 68 q-26 28 -56 0 q-30 -34 0 -68z" fill="#c93a22"/>
+    <path d="M666 144 q6 -20 24 -24 q-4 16 -12 24 q12 -2 22 -12 q2 18 -10 28 q-16 10 -30 -2 q-6 -8 6 -14z" fill="#2e7d4f"/>
+    <circle cx="654" cy="200" r="4" fill="#f6d9a8"/><circle cx="678" cy="218" r="4" fill="#f6d9a8"/>
+  </g>
+  <!-- banana slice on crust -->
+  <g>
+    <circle cx="452" cy="216" r="30" fill="#f9efc4" stroke="#e8cf8e" stroke-width="6"/>
+    <circle cx="452" cy="216" r="10" fill="#f3dfae"/>
+  </g>
+  <!-- stem and base -->
+  <rect x="556" y="726" width="88" height="34" fill="#b9c8bd"/>
+  <ellipse cx="600" cy="776" rx="190" ry="20" fill="#9db3a4"/>
+</svg>

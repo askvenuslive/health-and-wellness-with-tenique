@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of baked sun dried tomato pesto pasta with a golden cheese top and broccolini">
+<rect width="1200" height="900" fill="#f6ead6"/>
+<rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+<rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+
+<ellipse cx="600" cy="730" rx="440" ry="40" fill="#cbb27f" opacity="0.55"/>
+<rect x="250" y="300" width="700" height="400" rx="36" fill="#fdf6e9"/>
+<rect x="250" y="300" width="700" height="400" rx="36" fill="none" stroke="#d9c9a3" stroke-width="10"/>
+<ellipse cx="600" cy="330" rx="320" ry="95" fill="#e9c46a"/>
+<ellipse cx="520" cy="315" rx="90" ry="26" fill="#f2d38a"/>
+<ellipse cx="690" cy="345" rx="100" ry="28" fill="#dcb254"/>
+<ellipse cx="600" cy="300" rx="60" ry="18" fill="#f6e2ac"/>
+<g stroke="#2e7d4f" stroke-width="16" stroke-linecap="round">
+<path d="M380 250 L560 330" fill="none"/><path d="M470 235 L610 325" fill="none"/><path d="M650 240 L700 330" fill="none"/>
+</g>
+<g fill="#2e7d4f"><circle cx="372" cy="246" r="26"/><circle cx="462" cy="230" r="26"/><circle cx="648" cy="234" r="26"/></g>
+<g fill="#bc3f16"><ellipse cx="500" cy="360" rx="26" ry="12"/><ellipse cx="640" cy="300" rx="24" ry="11"/><ellipse cx="720" cy="365" rx="26" ry="12"/></g>
+
+</svg>

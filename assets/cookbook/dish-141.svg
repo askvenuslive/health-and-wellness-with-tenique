@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of a pineapple upside down cake with caramel, pineapple rings and cherries">
+<rect width="1200" height="900" fill="#f6ead6"/>
+<rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+<rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+
+<ellipse cx="600" cy="730" rx="430" ry="42" fill="#cbb27f" opacity="0.55"/>
+<ellipse cx="600" cy="640" rx="360" ry="60" fill="#fdf6e9"/>
+<ellipse cx="600" cy="640" rx="360" ry="60" fill="none" stroke="#d9c9a3" stroke-width="8"/>
+<path d="M290 430 L910 430 L880 640 Q600 690 320 640 Z" fill="#e9b949"/>
+<ellipse cx="600" cy="430" rx="310" ry="80" fill="#b45a1b"/>
+<g fill="none" stroke="#f2c94c" stroke-width="20">
+<circle cx="470" cy="425" r="46"/><circle cx="600" cy="445" r="46"/><circle cx="730" cy="425" r="46"/>
+</g>
+<g fill="#c1272d"><circle cx="470" cy="425" r="16"/><circle cx="600" cy="445" r="16"/><circle cx="730" cy="425" r="16"/><circle cx="535" cy="400" r="14"/><circle cx="665" cy="400" r="14"/></g>
+
+</svg>
