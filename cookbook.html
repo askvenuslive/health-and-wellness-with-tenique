@@ -32,6 +32,13 @@ textarea{min-height:80px}
 .notice{background:#eee9d9;padding:16px;border-radius:12px;margin:16px 0}
 details{margin-top:10px}
 summary{cursor:pointer;font-weight:600;color:#245340}
+.chooser{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chooser button{font-size:24px;line-height:1;padding:8px 10px;border-radius:999px;background:white}
+.chooser button:hover{border-color:#245340}
+details.groupfold{background:#fffdf7;border:1px solid #e0e3d8;border-radius:16px;padding:14px 18px;margin:16px 0}
+details.groupfold>summary{font-family:Georgia;font-size:24px;color:#203c32;list-style:none}
+details.groupfold>summary::-webkit-details-marker{display:none}
+details.groupfold>summary .n{font-family:system-ui;font-size:14px;color:#52735f;font-weight:400}
 table{border-collapse:collapse;width:100%;font-size:14px}
 td,th{border-bottom:1px solid #e0e3d8;padding:5px 6px;text-align:left;vertical-align:top}
 footer{padding:30px;text-align:center}
@@ -51,6 +58,8 @@ footer{padding:30px;text-align:center}
 
   <p><input id="q" type="search" placeholder="Search recipes or places"></p>
   <p id="count"><small>Loading recipes…</small></p>
+  <p><small>Tap a flag to jump to that country. Every country is folded up, tap its name to open it.</small></p>
+  <nav class="chooser" id="chooser"></nav>
 
   <section id="book"></section>
 
@@ -114,7 +123,7 @@ function recipeHtml(r) {
   if (r.meet) html += '<details><summary>Meet the ingredients</summary><p>' + md(r.meet) + '</p></details>';
   if (r.technique) html += '<details><summary>Technique notes</summary><p>' + md(r.technique) + '</p></details>';
   html += shoppingHtml(r);
-  if (r.method) html += '<details open><summary>How to make it</summary><p>' + md(r.method) + '</p></details>';
+  if (r.method) html += '<details><summary>How to make it</summary><p>' + md(r.method) + '</p></details>';
   if (r.notes) html += '<h4>From the book</h4><p>' + md(r.notes) + '</p>';
   html += '<h4>My note</h4><p id="note-' + r.n + '">' + (r.note ? md(r.note) : '<small>No note yet.</small>') + '</p>';
   html += '<details><summary>Edit this recipe, note, or photo</summary>'
@@ -143,18 +152,29 @@ function render(data) {
   data.recipes.forEach(function (r) { (byGroup[r.grp] = byGroup[r.grp] || []).push(r); });
   var shown = 0;
   var html = '';
+  var chips = '';
   groups.forEach(function (g) {
     var rs = (byGroup[g.key] || []).filter(function (r) {
       return !q || (r.title + ' ' + (r.place || '')).toLowerCase().indexOf(q) >= 0;
     });
     if (!rs.length) return;
     shown += rs.length;
-    html += '<h2>' + esc(g.flag || '') + ' ' + esc(g.label) + '</h2><div class="grid">';
+    var gid = 'grp-' + g.key.replace(/[^a-z0-9]+/gi, '-');
+    chips += '<button type="button" title="' + esc(g.label) + '" onclick="jumpTo(\'' + gid + '\')">' + esc(g.flag || '🍽️') + '</button>';
+    html += '<details class="groupfold" id="' + gid + '"' + (q ? ' open' : '') + '><summary>' + esc(g.flag || '') + ' ' + esc(g.label) + ' <span class="n">' + rs.length + (rs.length === 1 ? ' recipe' : ' recipes') + '</span></summary><div class="grid">';
     rs.forEach(function (r) { html += recipeHtml(r); });
-    html += '</div>';
+    html += '</div></details>';
   });
   document.getElementById('book').innerHTML = html;
+  document.getElementById('chooser').innerHTML = chips;
   document.getElementById('count').innerHTML = '<small>' + shown + ' of ' + data.recipes.length + ' recipes</small>';
+}
+
+function jumpTo(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.open = true;
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function needServer(id) {
