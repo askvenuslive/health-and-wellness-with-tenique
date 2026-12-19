@@ -109,6 +109,26 @@
    "key": "plain-Kitchen guides",
    "label": "Kitchen guides",
    "flag": null
+  },
+  {
+   "key": "plain-Diabetic friendly",
+   "label": "Diabetic friendly",
+   "flag": null
+  },
+  {
+   "key": "plain-Under 30 minutes",
+   "label": "Under 30 minutes",
+   "flag": null
+  },
+  {
+   "key": "plain-For kids",
+   "label": "For kids",
+   "flag": null
+  },
+  {
+   "key": "plain-From scratch",
+   "label": "From scratch",
+   "flag": null
   }
  ],
  "recipes": [
@@ -11538,6 +11558,1296 @@
    "goes": [],
    "cat": "Entrées",
    "grp": "country-Mexico",
+   "own": false
+  },
+  {
+   "n": 144,
+   "title": "Herb Baked Salmon with Green Beans",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly plate built the simple way: rich protein, vegetables that are not starchy, bright lemon, and no added sugar anywhere.",
+   "img": "/assets/cookbook/dish-144.svg",
+   "alt": "Illustration of a baked salmon fillet with green beans and a lemon wedge on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Salmon fillets, skin on or off",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Fresh green beans, ends trimmed",
+       "amount": "1 pound",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lemons",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh dill or parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Garlic powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Onion powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Salmon brings rich flavor and healthy fats, so the plate feels full without needing a heavy starch. Green beans stay tender with a little bite, and lemon does the work that sweet glazes usually do, with none of the sugar.",
+   "origin": "This is weeknight cooking from Tenique kitchen, built for steady energy: protein first, green vegetables in a generous pile, and seasoning doing the heavy lifting.",
+   "technique": "- **Dry the salmon well.** Pat the fillets dry with paper towels before the oil and seasoning go on. Dry fish browns. Wet fish steams.\n- **Beans under the fish.** Lay the green beans in the pan first and the salmon on top. The beans catch the lemony oil as everything roasts.\n- **Do not overcook salmon.** It is done when it flakes at the thickest part and still looks a little glossy in the middle, about 10 to 12 minutes at 425 degrees.",
+   "method": "1. Heat the oven to 425 degrees. Line a big sheet pan with foil or parchment for easy cleanup.\n2. Toss the green beans with 1 tablespoon of the olive oil, half the garlic, salt and pepper. Spread them on the pan in one layer.\n3. Rub the salmon with the rest of the olive oil. Season all over with the smoked paprika, garlic powder, onion powder, salt and pepper.\n4. Lay the salmon on top of the beans. Scatter the rest of the garlic and half the dill or parsley over everything. Squeeze one lemon over the pan and slice the second lemon into wedges for serving.\n5. Roast 10 to 12 minutes, until the salmon flakes and the beans are tender with browned edges.\n6. Rest 2 minutes. Shower with the rest of the herbs and serve with lemon wedges.",
+   "notes": "Carb note, for planning only: about 8 grams of carbohydrate per serving, nearly all of it from the green beans. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 2 days in the fridge. The salmon is also good cold, flaked over a salad.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 145,
+   "title": "Seasoned Chicken Plate with Cauliflower Rice and Greens",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly plate with big seasoning: juicy chicken, cauliflower rice that soaks up the pan juices, and a pile of garlicky greens.",
+   "img": "/assets/cookbook/dish-145.svg",
+   "alt": "Illustration of sliced seasoned chicken over cauliflower rice with a pile of dark greens",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts or thighs",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Frozen cauliflower rice",
+       "amount": "4 cups",
+       "whereToFind": "Freezer case"
+      },
+      {
+       "item": "Fresh spinach, kale or collard greens, washed",
+       "amount": "8 cups loose, or 2 big bunches",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "5",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Dried oregano",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Garlic powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Crushed red pepper flakes, optional",
+       "amount": "A pinch",
+       "whereToFind": "Spice aisle"
+      }
+     ]
+    }
+   ],
+   "meet": "Cauliflower rice is the quiet hero here. It takes on the chicken seasoning and the lemon, so the plate eats like rice and chicken without the rice. The greens cook down in the same pan and pick up all the garlic.",
+   "origin": "Built for the nights when you want a full plate and steady numbers: protein, a rice style base that is really a vegetable, and greens for volume and fiber.",
+   "technique": "- **Pound the chicken even.** If the breasts are thick, pound them to an even thickness or slice them in half the long way. Even chicken cooks evenly and stays juicy.\n- **Sear first, rest after.** A hard sear gives the flavor. Resting 5 minutes before slicing keeps the juices in the meat.\n- **Squeeze the greens dry.** Greens give off water. Push them around the pan until the water cooks off, then the garlic oil can coat them.",
+   "method": "1. Season the chicken all over with the smoked paprika, cumin, oregano, garlic powder, salt and pepper. Let it sit 10 minutes while you get everything else ready.\n2. Heat 2 tablespoons of the olive oil in a big skillet over medium high heat. Sear the chicken 5 to 6 minutes per side, until cooked through and deep golden. Move it to a plate and rest it.\n3. In the same pan, add the cauliflower rice with a pinch of salt. Cook 5 to 6 minutes, stirring now and then, until tender and the pan juices are soaked up. Squeeze in half the lemon. Spoon the cauliflower rice onto plates.\n4. Add the last tablespoon of olive oil and the garlic to the pan. Cook 30 seconds. Add the greens a handful at a time with a pinch of salt and the red pepper flakes if you like heat. Cook 3 to 4 minutes, until wilted and bright.\n5. Slice the chicken. Serve it over the cauliflower rice with the greens on the side and the rest of the lemon squeezed over everything.",
+   "notes": "Carb note, for planning only: about 10 grams of carbohydrate per serving, from the cauliflower and greens. No added sugar.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nFrozen cauliflower rice goes straight into the pan from the bag. No thawing needed.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 146,
+   "title": "Turkey, Black Bean and Pepper Skillet",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly one pan dinner: lean turkey, fiber rich black beans, sweet peppers and bold seasoning, with the beans measured so the carbs stay planned, not a surprise.",
+   "img": "/assets/cookbook/dish-146.svg",
+   "alt": "Illustration of a skillet of seasoned ground turkey with black beans and bright peppers",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ground turkey, 93 percent lean",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Black beans, canned, drained and rinsed",
+       "amount": "1 can, 15 ounces",
+       "whereToFind": "Canned goods aisle"
+      },
+      {
+       "item": "Bell peppers, any colors, chopped",
+       "amount": "2 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Yellow onion, chopped",
+       "amount": "1 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Crushed tomatoes, no sugar added",
+       "amount": "1 cup",
+       "whereToFind": "Canned goods aisle"
+      },
+      {
+       "item": "Chili powder",
+       "amount": "1 tablespoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Dried oregano",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Shredded cheese, optional, a light handful per bowl",
+       "amount": "About 1 cup",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      }
+     ]
+    }
+   ],
+   "meet": "Beans bring fiber, and fiber slows everything down in a good way. Paired with lean turkey and a pan full of peppers, this skillet is filling in the way that keeps you full. The seasoning is bold on purpose: chili, cumin and smoked paprika, so nobody misses anything.",
+   "origin": "One pan, pantry staples, and a plan. This is the kind of dinner that makes a diabetic friendly week easy, because it reheats like a dream for lunch the next day.",
+   "technique": "- **Rinse the beans.** Draining and rinsing canned beans washes off a good share of the salt and the starchy liquid.\n- **Brown the turkey in pieces.** Let the turkey sit in the hot pan a minute before stirring. Color is flavor.\n- **Measure the beans on purpose.** One can across four servings keeps each bowl planned. If you want a bigger scoop of beans, take a smaller scoop of anything starchy on the side.",
+   "method": "1. Heat the olive oil in a big skillet over medium high heat. Cook the onion and peppers 5 minutes, until they soften at the edges.\n2. Add the turkey. Break it up and cook 6 to 7 minutes, until no pink is left and the edges brown.\n3. Stir in the garlic, chili powder, cumin, smoked paprika and oregano. Cook 1 minute, until the spices smell strong.\n4. Add the black beans and crushed tomatoes with a pinch of salt and pepper. Simmer 8 to 10 minutes, until thick and glossy.\n5. Taste and fix the salt. Squeeze in the lime. Serve in bowls with a light handful of cheese if you like.",
+   "notes": "Carb note, for planning only: about 28 grams of carbohydrate per serving, most of it from the black beans, which also bring about 9 grams of fiber. No added sugar.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nServe it as is, over cauliflower rice, or spooned into lettuce cups. All three keep the plate steady.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 147,
+   "title": "Garlic Shrimp and Zucchini Skillet",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly skillet that tastes like a treat: plump shrimp, golden zucchini, lots of garlic and lemon, and almost no carbs to count.",
+   "img": "/assets/cookbook/dish-147.svg",
+   "alt": "Illustration of garlic shrimp with golden zucchini half moons in a skillet with lemon",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large shrimp, peeled and deveined",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Zucchini, cut into half moons",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic cloves, thinly sliced",
+       "amount": "6",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Butter, optional",
+       "amount": "1 tablespoon",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Crushed red pepper flakes",
+       "amount": "Half teaspoon, or to taste",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "A handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Grated parmesan, optional",
+       "amount": "2 tablespoons",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Shrimp cook in minutes and carry garlic and lemon beautifully. Zucchini stands in where noodles usually sit, soaking up the same sauce. This is the fast, fancy feeling dinner that happens to be gentle on carbs.",
+   "origin": "From Tenique kitchen, for the nights when you want the restaurant plate at home, on a plan you can feel good about.",
+   "technique": "- **Dry shrimp cook better.** Pat the shrimp very dry and season them right before they hit the pan.\n- **Cook in two rounds if the pan is crowded.** Crowded shrimp steam and turn rubbery. Give them room.\n- **Garlic goes in low and slow at the end.** Sliced garlic in hot oil at the finish gives flavor without burning.",
+   "method": "1. Toss the shrimp with the smoked paprika, salt and pepper.\n2. Heat 1 tablespoon of the olive oil in a big skillet over high heat. Cook the zucchini 3 to 4 minutes, until golden at the edges. Move it to a plate.\n3. Add another tablespoon of oil. Cook the shrimp 1 to 2 minutes per side, until pink and curled. Move them to the plate with the zucchini.\n4. Turn the heat to low. Add the last tablespoon of oil and the butter if you are using it. Cook the garlic and red pepper flakes 1 minute, until the garlic is pale gold.\n5. Put the shrimp and zucchini back in the pan. Squeeze in the lemon and toss for 30 seconds, until everything glistens.\n6. Shower with parsley and parmesan if you like. Serve right away.",
+   "notes": "Carb note, for planning only: about 7 grams of carbohydrate per serving, from the zucchini and lemon. No added sugar.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nIf your shrimp are frozen, thaw them in cold water for 15 minutes, then dry them well.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 148,
+   "title": "Lemon Garlic Shrimp Spaghetti",
+   "flag": "",
+   "place": "Under 30 minutes",
+   "status": "Total time: 25 minutes, start to table. Bright lemon, plenty of garlic, and shrimp that cook while the pasta boils.",
+   "img": "/assets/cookbook/dish-148.svg",
+   "alt": "Illustration of a bowl of spaghetti with shrimp, lemon and parsley",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Spaghetti",
+       "amount": "12 ounces",
+       "whereToFind": "Pasta aisle"
+      },
+      {
+       "item": "Large shrimp, peeled and deveined",
+       "amount": "1 pound",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Garlic cloves, thinly sliced",
+       "amount": "6",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Lemons",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "4 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Butter",
+       "amount": "2 tablespoons",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Crushed red pepper flakes",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "A handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Grated parmesan",
+       "amount": "To serve",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the pasta that saves a busy night. The shrimp sear in the time the water comes to a boil, the sauce is just garlic oil, lemon and a splash of the pasta water, and the whole thing tastes like you tried much harder than you did.",
+   "origin": "A weeknight staple in this kitchen: one pot, one pan, and dinner inside half an hour.",
+   "technique": "- **Salt the pasta water well.** It should taste like the sea. It is the only chance to season the pasta itself.\n- **Save a mug of pasta water.** The starchy water turns the lemon oil into a glossy sauce that clings to every strand.\n- **Shrimp cook last and fast.** Two minutes a side is plenty. They finish in the warm pasta.",
+   "method": "1. Bring a big pot of salted water to a boil. Cook the spaghetti until just tender, about 9 to 10 minutes. Before draining, scoop out 1 cup of the pasta water.\n2. While the pasta cooks, pat the shrimp dry and season with the smoked paprika, salt and pepper.\n3. Heat 2 tablespoons of the olive oil in a big skillet over high heat. Sear the shrimp 1 to 2 minutes per side, until pink. Move them to a plate.\n4. Turn the heat to low. Add the rest of the olive oil and the butter. Cook the garlic and red pepper flakes 1 to 2 minutes, until the garlic is pale gold, not brown.\n5. Add the drained spaghetti to the skillet with half a cup of the pasta water and the juice of both lemons. Toss for 1 minute, until glossy. Add more pasta water if it looks dry.\n6. Fold the shrimp back in with the parsley. Serve with parmesan and black pepper.",
+   "notes": "Get everything chopped and measured before the water boils. Once this recipe starts, it moves.\n\nFrozen shrimp thaw in cold water in 15 minutes. Start them thawing while you set the table.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Under 30 minutes",
+   "own": false
+  },
+  {
+   "n": 149,
+   "title": "Fast Chicken and Vegetable Stir Fry",
+   "flag": "",
+   "place": "Under 30 minutes",
+   "status": "Total time: 20 minutes, start to table. Fresh chicken, a bag of frozen stir fry vegetables, and a bold ginger garlic sauce.",
+   "img": "/assets/cookbook/dish-149.svg",
+   "alt": "Illustration of a wok of chicken stir fry with bright vegetables",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breast, cut into thin strips",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Frozen stir fry vegetable blend",
+       "amount": "1 bag, about 20 ounces",
+       "whereToFind": "Freezer case"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, grated, or ground ginger",
+       "amount": "1 tablespoon fresh or 1 teaspoon ground",
+       "whereToFind": "Produce or spice aisle"
+      },
+      {
+       "item": "Soy sauce",
+       "amount": "A third of a cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Honey, optional",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Sesame oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cornstarch",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooking oil with a high smoke point",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Crushed red pepper flakes",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Cooked rice, to serve, optional",
+       "amount": "As you like",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "The trick to a fast stir fry is doing the thinking before the heat. Sauce mixed, chicken sliced, garlic ready. After that the wok does the work in minutes, and the vegetables stay bright because frozen vegetables are picked and frozen at their best.",
+   "origin": "Twenty minutes, one pan, and seasoning with real confidence: ginger, garlic, soy and a little heat.",
+   "technique": "- **Slice the chicken thin and even.** Thin strips cook in 4 to 5 minutes and stay tender.\n- **Hot pan, dry vegetables.** Shake the frost off the frozen vegetables and get the pan good and hot, so they sizzle instead of steaming.\n- **Cornstarch is the sauce secret.** It makes the sauce glossy and helps it cling to the chicken.",
+   "method": "1. Stir the soy sauce, honey if you are using it, sesame oil, cornstarch and red pepper flakes together in a small bowl. Set it by the stove.\n2. Heat 1 tablespoon of the cooking oil in a wok or big skillet over high heat until it shimmers. Cook the chicken in one layer 4 to 5 minutes, stirring now and then, until cooked through and golden at the edges. Move it to a plate.\n3. Add the last tablespoon of oil. Cook the frozen vegetables 4 to 5 minutes, until hot and bright, with a little char here and there.\n4. Add the garlic and ginger. Cook 30 seconds, until strong smelling.\n5. Put the chicken back in. Pour the sauce over everything and toss 1 to 2 minutes, until the sauce turns glossy and coats it all.\n6. Serve right away, over rice if you like.",
+   "notes": "No canned chicken, ever. Fresh chicken sliced thin cooks so fast there is no reason to reach for a can.\n\nSwap the chicken for shrimp and it is done in 15 minutes. Swap in extra vegetables and it is a meatless night.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Under 30 minutes",
+   "own": false
+  },
+  {
+   "n": 150,
+   "title": "Black Bean and Cheese Quesadillas",
+   "flag": "",
+   "place": "Under 30 minutes",
+   "status": "Total time: 15 minutes, start to table. Crisp tortillas, melty cheese, and beans seasoned like they mean it.",
+   "img": "/assets/cookbook/dish-150.svg",
+   "alt": "Illustration of golden quesadilla triangles with a small bowl of salsa",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Flour tortillas, large",
+       "amount": "4",
+       "whereToFind": "Bakery or tortilla aisle"
+      },
+      {
+       "item": "Black beans, canned, drained and rinsed",
+       "amount": "1 can, 15 ounces",
+       "whereToFind": "Canned goods aisle"
+      },
+      {
+       "item": "Shredded Monterey Jack or Mexican blend cheese",
+       "amount": "2 cups",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Garlic powder",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Frozen corn, thawed, optional",
+       "amount": "Half cup",
+       "whereToFind": "Freezer case"
+      },
+      {
+       "item": "Butter or oil for the pan",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salsa, sour cream and lime, to serve",
+       "amount": "As you like",
+       "whereToFind": "Pantry and produce"
+      }
+     ]
+    }
+   ],
+   "meet": "A quesadilla is only as good as its filling, and this one is seasoned properly: cumin, smoked paprika and garlic worked into the beans before they ever meet the cheese. Crisp outside, melty middle, fifteen minutes.",
+   "origin": "The fastest real dinner in this book, and the one that disappears first.",
+   "technique": "- **Smash some of the beans.** Mash about a third of the beans with a fork. The mash holds the quesadilla together like glue.\n- **Low and slow wins crisp.** Medium heat, not high. The tortilla crisps as the cheese melts. High heat burns one and rushes the other.\n- **Rest before cutting.** Two minutes of rest keeps the cheese from running out when you slice.",
+   "method": "1. Put the beans in a bowl. Add the cumin, smoked paprika and garlic powder. Mash about a third of them with a fork and stir everything together. Stir in the corn if you are using it.\n2. Lay out the tortillas. Spread the bean mix over one half of each tortilla and cover with cheese. Fold them in half.\n3. Heat a big skillet over medium heat with a little butter or oil. Cook the quesadillas 2 to 3 minutes per side, until deep golden and crisp and the cheese is melted. Work in batches if the pan is small.\n4. Rest 2 minutes. Cut into triangles and serve with salsa, sour cream and lime wedges.",
+   "notes": "Add leftover shredded rotisserie chicken or cooked turkey to make them heartier. Fresh cooked meat only, never canned chicken.\n\nLeftovers reheat best in a dry skillet, 2 minutes per side. The microwave makes them soft.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Under 30 minutes",
+   "own": false
+  },
+  {
+   "n": 151,
+   "title": "Eggs in Spiced Tomato Sauce",
+   "flag": "",
+   "place": "Under 30 minutes",
+   "status": "Total time: 20 minutes, start to table. Eggs poached right in a bold tomato sauce, made for tearing bread and dipping.",
+   "img": "/assets/cookbook/dish-151.svg",
+   "alt": "Illustration of a skillet of eggs poached in red tomato sauce with herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Eggs",
+       "amount": "6",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Crushed tomatoes",
+       "amount": "1 can, 28 ounces",
+       "whereToFind": "Canned goods aisle"
+      },
+      {
+       "item": "Yellow onion, finely chopped",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Bell pepper, finely chopped",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Chili powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Sugar, just a pinch to balance the tomatoes",
+       "amount": "Half teaspoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley or cilantro, chopped",
+       "amount": "A handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Crusty bread, to serve",
+       "amount": "1 loaf",
+       "whereToFind": "Bakery"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Eggs poached in tomato sauce show up in kitchens all over the world, from shakshuka in North Africa to eggs in purgatory in Italy. This version leans on smoked paprika and cumin, cooks in one skillet, and lands on the table in twenty minutes.",
+   "origin": "Breakfast for dinner, dinner for breakfast. This skillet does not care what time it is.",
+   "technique": "- **Cook the sauce until it thickens a little.** If the sauce is watery, the eggs slide around and cook unevenly. Five to eight minutes of simmering fixes it.\n- **Make little wells.** Push the sauce aside with a spoon for each egg, so each one sits in its own nest.\n- **Lid on to finish.** The lid traps steam and sets the tops of the eggs while the yolks stay runny.",
+   "method": "1. Heat the olive oil in a big skillet with a lid over medium heat. Cook the onion and bell pepper 4 to 5 minutes, until soft.\n2. Add the garlic, smoked paprika, cumin and chili powder. Cook 1 minute, until the spices smell strong.\n3. Pour in the crushed tomatoes with the sugar, salt and pepper. Simmer 5 to 8 minutes, until the sauce thickens slightly.\n4. Make 6 little wells in the sauce. Crack an egg into each well. Put the lid on and cook 5 to 7 minutes, until the whites are set and the yolks are still soft.\n5. Scatter the herbs over the top. Bring the whole skillet to the table and serve with crusty bread for dipping.",
+   "notes": "For firmer yolks, give the eggs 2 extra minutes with the lid on.\n\nA crumble of feta or a spoon of grated parmesan over the top is never a bad idea.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Under 30 minutes",
+   "own": false
+  },
+  {
+   "n": 152,
+   "title": "Banana Oat Pancakes for Little Cooks",
+   "flag": "",
+   "place": "For kids",
+   "status": "A first pancake recipe written for kids, step by step, with the getting ready part first. A grown up stays close for the hot pan part.",
+   "img": "/assets/cookbook/dish-152.svg",
+   "alt": "Illustration of a small stack of banana oat pancakes with banana slices on top",
+   "shopping": [
+    {
+     "heading": "Things you need",
+     "rows": [
+      {
+       "item": "Ripe bananas, the ones with brown spots are best",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Rolled oats",
+       "amount": "1 cup",
+       "whereToFind": "Cereal aisle"
+      },
+      {
+       "item": "Eggs",
+       "amount": "2",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Milk",
+       "amount": "A quarter of a cup",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Baking powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Cinnamon",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Vanilla, if you have it",
+       "amount": "1 teaspoon",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Butter or oil for the pan",
+       "amount": "A little",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Maple syrup or fruit, to serve",
+       "amount": "As you like",
+       "whereToFind": "Pantry"
+      }
+     ]
+    },
+    {
+     "heading": "Tools you need",
+     "rows": [
+      {
+       "item": "Blender or a big bowl and a fork",
+       "amount": "1",
+       "whereToFind": "Blending makes it smooth. A fork works too, the pancakes will just be a little lumpy, and lumpy is fine"
+      },
+      {
+       "item": "Measuring cups and spoons",
+       "amount": "1 set",
+       "whereToFind": "So your amounts come out right"
+      },
+      {
+       "item": "Pan or griddle",
+       "amount": "1",
+       "whereToFind": "For the hot part. A grown up helps here"
+      },
+      {
+       "item": "Spatula",
+       "amount": "1",
+       "whereToFind": "For flipping"
+      }
+     ]
+    }
+   ],
+   "meet": "These pancakes are soft, sweet from the banana, and made of oats, so they fill you up like real breakfast. There is no sugar in the batter. The banana does all the sweet work.",
+   "origin": "This recipe teaches the most important cooking rule of all: get everything ready first, then cook. Cooks call it setting up. You will do it like a pro.",
+   "technique": "- **Brown spot bananas are the sweetest.** If your bananas are still yellow and firm, the pancakes will taste less sweet. That is okay too.\n- **Bubbles tell you when to flip.** When little bubbles pop on top of the pancake and stay open, the bottom is done.\n- **Small pancakes flip best.** Use about 2 big spoonfuls of batter for each one.",
+   "method": "GET READY FIRST (about 5 minutes)\n1. Wash your hands. Put on an apron if you have one.\n2. Get out every ingredient and every tool on the list. Put them on the counter.\n3. Peel the bananas and break them into chunks.\n4. Measure everything. Oats in one cup, baking powder and cinnamon ready, eggs cracked into a small bowl. Check each egg looks and smells fine.\n\nMAKE THE BATTER (about 3 minutes)\n5. Put the banana chunks, oats, eggs, milk, baking powder, cinnamon and vanilla in the blender. Blend until smooth, about 30 seconds. No blender? Mash the banana very well with a fork in a big bowl, then stir everything in.\n6. Let the batter rest 5 minutes. It gets thicker, and thicker batter makes fluffier pancakes. This is a good time to set the table.\n\nCOOK (about 8 minutes, grown up job or grown up right beside you)\n7. GROWN UP PART: Heat the pan on medium heat and melt a little butter in it. The pan is hot. Only a grown up touches the pan handle.\n8. Spoon small pancakes into the pan. Cook about 2 minutes, until bubbles pop on top.\n9. Slide the spatula under a pancake and flip it in one quick move. Cook 1 to 2 more minutes.\n10. Stack them up, add banana slices or berries, and eat while they are warm.",
+   "notes": "You did it. You cooked real pancakes.\n\nLeftovers keep in the fridge for 2 days. Warm them in the toaster and they crisp up again.\n\nNext time you make them, try a small handful of chocolate chips or blueberries dropped onto each pancake right after it goes in the pan.",
+   "goes": [],
+   "cat": "Breakfast",
+   "grp": "plain-For kids",
+   "own": false
+  },
+  {
+   "n": 153,
+   "title": "Cheesy Quesadilla Triangles for Little Cooks",
+   "flag": "",
+   "place": "For kids",
+   "status": "A melty cheese quesadilla recipe written for kids. Mild, buttery and crisp, with the getting ready part first and clear hot pan rules.",
+   "img": "/assets/cookbook/dish-153.svg",
+   "alt": "Illustration of quesadilla triangles on a plate with a little bowl of mild salsa",
+   "shopping": [
+    {
+     "heading": "Things you need",
+     "rows": [
+      {
+       "item": "Flour tortillas, medium size",
+       "amount": "4",
+       "whereToFind": "Bakery or tortilla aisle"
+      },
+      {
+       "item": "Shredded cheese, mild cheddar or Monterey Jack",
+       "amount": "2 cups",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Butter, soft",
+       "amount": "1 tablespoon",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Mild salsa, for dipping, if you like",
+       "amount": "A small bowl",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked chicken strips or beans, if you want more inside",
+       "amount": "A small handful per quesadilla",
+       "whereToFind": "Only if a grown up has cooked them already"
+      }
+     ]
+    },
+    {
+     "heading": "Tools you need",
+     "rows": [
+      {
+       "item": "Butter knife",
+       "amount": "1",
+       "whereToFind": "For spreading butter. Not sharp, but still a tool, so use it carefully"
+      },
+      {
+       "item": "Big pan",
+       "amount": "1",
+       "whereToFind": "For the hot part. A grown up helps here"
+      },
+      {
+       "item": "Spatula",
+       "amount": "1",
+       "whereToFind": "For flipping and lifting"
+      },
+      {
+       "item": "Pizza cutter or a grown up with a knife",
+       "amount": "1",
+       "whereToFind": "For cutting the triangles. This part is a grown up job"
+      }
+     ]
+    }
+   ],
+   "meet": "A quesadilla is a warm tortilla folded over melted cheese, cooked until the outside is golden and crisp. It is one of the best first recipes because it is quick, it is hard to mess up, and everybody loves it.",
+   "origin": "This one stays mild on purpose, so every kid at the table can eat it. Grown ups can add their own hot sauce at the table.",
+   "technique": "- **A little butter goes a long way.** Spread it thin, all the way to the edges, and the whole tortilla turns golden.\n- **Cheese to the edge melts like glue.** Sprinkle a little cheese right up to the fold so the two sides stick together.\n- **Wait one minute before cutting.** Hot cheese runs out if you cut too fast. One minute of waiting keeps it inside.",
+   "method": "GET READY FIRST (about 5 minutes)\n1. Wash your hands.\n2. Get out every ingredient and every tool on the list.\n3. Put the cheese in a bowl so it is easy to grab.\n4. Lay the tortillas flat on a clean counter or big plate.\n\nBUILD YOUR QUESADILLAS (about 4 minutes)\n5. Spread a thin layer of soft butter on one side of each tortilla. That side goes down in the pan.\n6. Flip the tortillas over, butter side down on the plate. Sprinkle cheese over one half of each tortilla. Add cooked chicken strips or beans if you are using them.\n7. Fold each tortilla in half, like closing a book.\n\nCOOK (about 6 minutes, grown up job or grown up right beside you)\n8. GROWN UP PART: Heat the pan on medium heat. The pan is hot. Only a grown up touches the handle.\n9. Lay a folded quesadilla in the pan, butter side down. Cook about 2 minutes, until the bottom is golden.\n10. Use the spatula to flip it. Cook 2 more minutes, until the second side is golden and the cheese is all melted.\n11. Rest the quesadilla on a plate for 1 minute. GROWN UP PART: A grown up cuts it into triangles with the pizza cutter or knife.\n12. Dip in mild salsa and eat.",
+   "notes": "Nice work, cook.\n\nWant to level up? Try a spoonful of mild seasoned beans inside, or a few tiny pieces of sweet bell pepper that a grown up cut for you.\n\nCold quesadillas are not great, so eat these fresh. If one is left over, warm it in a dry pan for 1 minute per side.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-For kids",
+   "own": false
+  },
+  {
+   "n": 154,
+   "title": "Crispy Baked Chicken Bites for Little Cooks",
+   "flag": "",
+   "place": "For kids",
+   "status": "Real chicken bites with a crunchy coat, baked in the oven. Written for kids: kids do the fun breading part, grown ups do every knife and oven part.",
+   "img": "/assets/cookbook/dish-154.svg",
+   "alt": "Illustration of golden baked chicken bites on a tray with a small bowl of ketchup",
+   "shopping": [
+    {
+     "heading": "Things you need",
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breast",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter. A grown up cuts this, never a kid"
+      },
+      {
+       "item": "Panko breadcrumbs",
+       "amount": "1 cup",
+       "whereToFind": "Baking or international aisle"
+      },
+      {
+       "item": "Grated parmesan cheese",
+       "amount": "A quarter of a cup",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Egg",
+       "amount": "1",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Flour",
+       "amount": "A quarter of a cup",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Paprika, the plain sweet kind, not hot",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Garlic powder",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "Half teaspoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooking spray or a little oil",
+       "amount": "A little",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Ketchup or honey mustard, for dipping",
+       "amount": "As you like",
+       "whereToFind": "Pantry"
+      }
+     ]
+    },
+    {
+     "heading": "Tools you need",
+     "rows": [
+      {
+       "item": "3 shallow bowls",
+       "amount": "3",
+       "whereToFind": "One for flour, one for egg, one for crumbs. This is called a breading station"
+      },
+      {
+       "item": "Baking tray with parchment paper",
+       "amount": "1",
+       "whereToFind": "Parchment stops the sticking"
+      },
+      {
+       "item": "Tongs or clean fingers",
+       "amount": "1 pair",
+       "whereToFind": "One hand for wet, one hand for dry, if you can. It keeps the mess small"
+      },
+      {
+       "item": "Oven mitts",
+       "amount": "1 pair",
+       "whereToFind": "Grown up hands only, for the hot tray"
+      }
+     ]
+    }
+   ],
+   "meet": "These are real chicken bites, cut from real chicken breast, rolled in crunchy crumbs and baked until golden. They taste like the ones from a restaurant, and you made them in your own kitchen.",
+   "origin": "This recipe teaches the breading station, the way real cooks coat chicken, fish and lots of other good things: flour first, egg second, crumbs last.",
+   "technique": "- **Flour, egg, crumbs. Always in that order.** The flour helps the egg stick. The egg helps the crumbs stick. Skip a step and the coat falls off.\n- **Pat the chicken dry first.** A grown up can do this with paper towels. Dry chicken holds its coat.\n- **Space on the tray means crunch.** If the bites touch, they steam. Give each bite a little room and they all get crispy.",
+   "method": "GET READY FIRST (about 10 minutes)\n1. Wash your hands. You will wash them again after touching raw chicken. That is a rule every real cook follows.\n2. Get out every ingredient and every tool on the list.\n3. GROWN UP PART: A grown up cuts the chicken into bite size pieces, about as big as a large grape. Kids never do the knife work on raw chicken.\n4. GROWN UP PART: A grown up heats the oven to 425 degrees and lines the tray with parchment.\n5. Set up your breading station in a row. Bowl 1: the flour. Bowl 2: the egg, beaten with a fork until it is all one color. Bowl 3: the panko, parmesan, paprika, garlic powder and salt, mixed together.\n\nBREAD THE CHICKEN (about 8 minutes, this is the fun part)\n6. Take one piece of chicken. Roll it in the flour bowl until it is covered. Shake off the extra.\n7. Dip it in the egg bowl, turning it so every side gets wet.\n8. Roll it in the crumb bowl, pressing the crumbs on gently with your fingers.\n9. Put the finished bite on the tray. Keep going until every piece is coated, and leave a little space between the bites.\n10. Wash your hands with soap right away. Raw chicken germs are real, and soap wins.\n11. GROWN UP PART: A grown up sprays or drizzles a little oil over the bites and puts the tray in the hot oven.\n\nBAKE (about 15 minutes, grown up job)\n12. Bake 8 minutes. GROWN UP PART: A grown up turns each bite over with tongs.\n13. Bake 6 to 7 more minutes, until the bites are deep golden and cooked all the way through. A grown up cuts the biggest bite in half to check there is no pink.\n14. Rest 2 minutes. They are very hot inside. Serve with ketchup or honey mustard for dipping.",
+   "notes": "You just used a real chef technique. The breading station works on fish, pork chops and even zucchini sticks.\n\nLeftovers keep 2 days in the fridge. Warm them in a hot oven for 5 minutes and the crunch comes back.\n\nNever use canned chicken for these. Fresh chicken is the whole point, and it tastes like it.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-For kids",
+   "own": false
+  },
+  {
+   "n": 155,
+   "title": "Fruit and Yogurt Parfait Cups for Little Cooks",
+   "flag": "",
+   "place": "For kids",
+   "status": "A no cooking recipe written for kids: layers of creamy yogurt, fruit and crunchy granola in a clear cup, so you can see every stripe you built.",
+   "img": "/assets/cookbook/dish-155.svg",
+   "alt": "Illustration of a clear cup layered with yogurt, berries and granola",
+   "shopping": [
+    {
+     "heading": "Things you need",
+     "rows": [
+      {
+       "item": "Greek yogurt, plain or vanilla",
+       "amount": "2 cups",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Honey, if your yogurt is plain",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry. Never give honey to a baby under 1 year old"
+      },
+      {
+       "item": "Strawberries",
+       "amount": "1 cup",
+       "whereToFind": "Produce. A grown up cuts these"
+      },
+      {
+       "item": "Blueberries",
+       "amount": "1 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Banana",
+       "amount": "1",
+       "whereToFind": "Produce. You can slice this with a butter knife"
+      },
+      {
+       "item": "Granola",
+       "amount": "1 cup",
+       "whereToFind": "Cereal aisle"
+      },
+      {
+       "item": "A sprinkle of cinnamon, if you like",
+       "amount": "A pinch",
+       "whereToFind": "Spice aisle"
+      }
+     ]
+    },
+    {
+     "heading": "Tools you need",
+     "rows": [
+      {
+       "item": "Clear cups or small glasses",
+       "amount": "4",
+       "whereToFind": "Clear is important. Half the fun is seeing your layers"
+      },
+      {
+       "item": "Spoon",
+       "amount": "1",
+       "whereToFind": "For layering"
+      },
+      {
+       "item": "Butter knife",
+       "amount": "1",
+       "whereToFind": "For the banana. A grown up does the strawberries"
+      },
+      {
+       "item": "Small bowl",
+       "amount": "1",
+       "whereToFind": "For mixing the honey into the yogurt"
+      }
+     ]
+    }
+   ],
+   "meet": "A parfait is a French word for layers of good things in a glass. This one is yogurt, fruit and granola, stacked in stripes. It is breakfast, snack and dessert all in one cup, and it needs no cooking at all.",
+   "origin": "This is the perfect first recipe for the youngest cooks, because every step is safe, and the result looks like something from a cafe window.",
+   "technique": "- **Dry fruit makes neat layers.** After washing the berries, pat them dry with a clean towel. Wet fruit slides and makes the stripes blurry.\n- **Small spoonfuls, neat edges.** Spoon the yogurt in gently and smooth it flat before the next layer. That is how the stripes stay sharp.\n- **Granola goes on last.** Granola gets soft if it sits in yogurt. Add it right before eating so it stays crunchy.",
+   "method": "GET READY FIRST (about 5 minutes)\n1. Wash your hands, and wash all the fruit.\n2. Get out every ingredient and every tool on the list.\n3. Pat the berries dry with a clean towel.\n4. GROWN UP PART: A grown up cuts the strawberries into small pieces and takes the green tops off.\n5. Peel the banana. You can slice it into coins with the butter knife.\n6. If your yogurt is plain, stir the honey into it in the small bowl. Taste a tiny bit. Sweet enough? Good.\n\nBUILD YOUR PARFAITS (about 5 minutes, this is your part)\n7. Put a spoonful of yogurt in the bottom of your clear cup. Smooth it flat.\n8. Add a layer of strawberry pieces.\n9. Add another layer of yogurt. Smooth it flat.\n10. Add a layer of banana coins and blueberries.\n11. Add one more layer of yogurt.\n12. Finish with a big sprinkle of granola on top, and a berry or two to make it pretty.\n13. Eat right away, while the granola is still crunchy. Dig your spoon all the way to the bottom so every bite has a little of every layer.",
+   "notes": "You built that. It looks like a cafe made it.\n\nTry other layers next time: peach pieces, mango, crushed graham crackers, or a spoonful of peanut butter drizzled over the top if a grown up warms it first.\n\nParfaits do not keep well once they are built, because the granola goes soft. Build them fresh, eat them happy.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-For kids",
+   "own": false
+  },
+  {
+   "n": 156,
+   "title": "Sourdough Starter, From Day One",
+   "flag": "",
+   "place": "From scratch",
+   "status": "Your own sourdough starter from nothing but flour and water, day by day, with feeding times and the signs that tell you it is ready to bake with.",
+   "img": "/assets/cookbook/dish-156.svg",
+   "alt": "Illustration of a glass jar of bubbly sourdough starter with a cloth cover",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Unbleached all purpose flour, or half whole wheat and half all purpose",
+       "amount": "About 5 cups over the first week",
+       "whereToFind": "Baking aisle. Whole wheat in the mix makes a livelier starter"
+      },
+      {
+       "item": "Water, filtered or left out overnight if your tap water is heavy with chlorine",
+       "amount": "About 5 cups over the first week",
+       "whereToFind": "From the tap"
+      },
+      {
+       "item": "A clean glass jar, quart size, with a loose lid or cloth cover",
+       "amount": "1",
+       "whereToFind": "Kitchen storage"
+      },
+      {
+       "item": "Kitchen scale, optional but very helpful",
+       "amount": "1",
+       "whereToFind": "See the Bread Basket Kit guide in this section"
+      },
+      {
+       "item": "Rubber band",
+       "amount": "1",
+       "whereToFind": "To mark the level of the starter after feeding, so you can watch it rise"
+      }
+     ]
+    }
+   ],
+   "meet": "A sourdough starter is a jar of wild yeast and friendly bacteria that you feed like a tiny pet. It takes about a week to get strong. Once it is alive, it can live for years, and some starters in the world are older than the bakers using them. Every loaf of real sourdough begins right here.",
+   "origin": "This is the from scratch beginning: no packet yeast, no shortcut. Just flour, water, warmth and patience.",
+   "technique": "- **Warmth is speed.** A starter in a 75 to 80 degree spot rises fast. A cold kitchen can double every time in this guide. On top of the fridge or near the stove is often the warmest spot in the house.\n- **The smell tells the story.** Young starters can smell strange around day 3, like old cheese or nail polish. That is normal and it passes. A healthy ripe starter smells pleasantly tangy, like yogurt and green apples.\n- **Discard is not failure.** Throwing away half at each feeding keeps the starter from getting too acidic and too big. The discard can go into pancakes and crackers once the starter smells pleasant, after about day 5.",
+   "method": "DAY 1 (5 minutes)\n1. Mix a half cup of flour and a third of a cup of warm water in the jar until smooth, like thick pancake batter.\n2. Cover loosely. Put the rubber band around the jar at the level of the starter. Leave it in a warm spot for 24 hours.\n\nDAY 2 (2 minutes)\n3. Look for a few bubbles. If you see none, do not worry. Stir it, cover it, and wait another 24 hours. If your kitchen is cold, this can take an extra day.\n\nDAYS 3 TO 7 (5 minutes, twice a day)\n4. Each morning and evening, throw away half the starter. Add a half cup of fresh flour and a third of a cup of warm water. Stir well, scrape the sides down, mark the level with the rubber band, and cover.\n5. Watch what changes. By day 4 or 5 it should bubble more and start to rise between feedings. By day 6 or 7 a healthy starter doubles in size within 4 to 8 hours of a feeding and smells tangy and pleasant.\n\nTHE READY TEST\n6. Drop a small spoonful of ripe, just risen starter into a glass of water. If it floats, it is full of gas and ready to bake with. If it sinks, give it a few more days of twice daily feedings.\n\nKEEPING IT ALIVE\n7. Baking every week: keep the jar on the counter and feed once a day.\n8. Baking now and then: keep the jar in the fridge and feed once a week. Take it out and give it two feedings at room temperature, 8 to 12 hours apart, before baking day.",
+   "notes": "Name your starter. Bakers have done it forever, and a jar with a name gets fed. A starter that gets fed becomes bread.\n\nIf life gets busy and you miss feedings, do not throw it out. A layer of dark liquid on top just means it is hungry. Pour the liquid off, feed it twice, and it almost always comes right back.",
+   "goes": [],
+   "cat": "Guides & Basics",
+   "grp": "plain-From scratch",
+   "own": false
+  },
+  {
+   "n": 157,
+   "title": "Simple Sourdough Loaf",
+   "flag": "",
+   "place": "From scratch",
+   "status": "A real sourdough loaf from your own starter: crisp crust, open crumb, deep flavor, and a timeline that does most of the work while you do other things.",
+   "img": "/assets/cookbook/dish-157.svg",
+   "alt": "Illustration of a round sourdough loaf with a scored top on a wooden board",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe sourdough starter, fed and bubbly, see the Sourdough Starter recipe",
+       "amount": "A half cup, about 100 grams",
+       "whereToFind": "Your own jar"
+      },
+      {
+       "item": "Bread flour",
+       "amount": "3 and a third cups, about 500 grams",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Warm water",
+       "amount": "1 and a half cups, about 350 grams, plus a little more if the dough feels stiff",
+       "whereToFind": "From the tap"
+      },
+      {
+       "item": "Fine salt",
+       "amount": "2 teaspoons, about 10 grams",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Rice flour or extra bread flour, for dusting the basket or bowl",
+       "amount": "A small handful",
+       "whereToFind": "Baking aisle"
+      }
+     ]
+    }
+   ],
+   "meet": "This loaf is only flour, water, salt and time, and it tastes like none of those things alone. The long slow rise builds the flavor and the gentle tang that no store loaf matches. The method below is the simple version: mix, fold a few times, shape, rest overnight in the fridge, and bake in a hot Dutch oven.",
+   "origin": "From scratch bread is the heart of this section. Make the starter first, give it a week, then come back here. The Bread Basket Kit guide in this section lists every tool used below.",
+   "technique": "- **The Dutch oven is the crust secret.** Baking with the lid on traps steam around the loaf, and steam is what makes the crust crisp and blistered like a bakery loaf. Lid off for the last part gives the deep color.\n- **Wet hands stop sticking.** Dip your hands in water before every fold and the dough will not grab you.\n- **Cold dough scores better.** The overnight fridge rest makes the loaf easy to slash and gives the best flavor. Do not skip it.\n- **Wait before slicing.** The inside is still finishing as it cools. Cut too soon and the crumb turns gummy. One hour minimum, two is better.",
+   "method": "MIX (morning, about 10 minutes of work)\n1. In a big bowl, stir the starter into the warm water until it mostly dissolves. Add the flour and mix until no dry flour is left. Cover and rest 30 minutes. This rest is called the autolyse, and it does quiet work for you.\n2. Add the salt with a splash of water. Pinch and fold the dough over itself in the bowl until the salt is worked in, about 2 minutes. Cover.\n\nRISE AND FOLD (about 4 hours, mostly waiting)\n3. Leave the dough in a warm spot. Every 30 minutes for the first 2 hours, wet your hands, reach under the dough, stretch one side up and fold it over. Turn the bowl and do this 4 times around. That is one set of folds. Do 4 sets total.\n4. After the folds, cover and leave the dough alone for the rest of the rise, about 2 more hours. It is ready when it has grown by about half, feels puffy, and jiggles a little when you shake the bowl.\n\nSHAPE (about 10 minutes)\n5. Tip the dough onto a lightly floured counter. Fold the edges into the middle like an envelope, flip it over, and drag it gently toward you on the counter to make a tight round ball.\n6. Rest 20 minutes, uncovered. Then shape it once more the same way and place it seam side up in a bowl or basket lined with a floured towel.\n7. Cover and put it in the fridge overnight, 10 to 14 hours.\n\nBAKE (next day, about 50 minutes)\n8. Put your Dutch oven with its lid in the oven and heat to 475 degrees for a full 30 minutes. The pot must be very hot.\n9. Turn the cold dough out onto parchment paper, seam side down. Slash the top with a sharp knife or razor, one confident cut about a half inch deep.\n10. Lower the dough on its paper into the hot pot. Lid on, bake 20 minutes. Lid off, bake 20 to 25 more minutes, until the crust is deep golden brown and the loaf sounds hollow when you knock on the bottom.\n11. Cool on a rack at least 1 hour before slicing. Then tear in.",
+   "notes": "Total timeline: about 10 minutes of mixing, a few folds across one morning, an overnight rest, and a 50 minute bake. Your hands are on the dough for maybe 30 minutes all together.\n\nStale sourdough is never wasted. It makes the best toast, croutons and breadcrumbs in the world.\n\nOnce this loaf works for you, the same dough takes additions kindly: a handful of olives, roasted garlic, or sharp cheese folded in at shaping time.",
+   "goes": [],
+   "cat": "Guides & Basics",
+   "grp": "plain-From scratch",
+   "own": false
+  },
+  {
+   "n": 158,
+   "title": "Soft Sandwich Bread, From Scratch",
+   "flag": "",
+   "place": "From scratch",
+   "status": "A soft, golden sandwich loaf from scratch with packet yeast: the everyday bread for toast, sandwiches and grilled cheese, with a full timeline.",
+   "img": "/assets/cookbook/dish-158.svg",
+   "alt": "Illustration of a sliced sandwich loaf with soft golden crust",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Bread flour or unbleached all purpose flour",
+       "amount": "3 and a half cups, about 450 grams, plus a little for the counter",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Warm water, warm to the touch, not hot",
+       "amount": "1 cup",
+       "whereToFind": "From the tap"
+      },
+      {
+       "item": "Warm milk",
+       "amount": "A half cup",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Active dry yeast",
+       "amount": "2 and a quarter teaspoons, 1 packet",
+       "whereToFind": "Baking aisle"
+      },
+      {
+       "item": "Honey or sugar",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Soft butter, plus a little more for the top",
+       "amount": "3 tablespoons",
+       "whereToFind": "Dairy"
+      },
+      {
+       "item": "Fine salt",
+       "amount": "1 and a half teaspoons",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the loaf that lives on the counter all week. Soft crumb, thin golden crust, slices that hold a sandwich together and toast like a dream. It uses packet yeast, so it is faster and more predictable than sourdough, and it is the best first bread for a new baker.",
+   "origin": "Every from scratch kitchen needs an everyday loaf. This is ours. The tools are in the Bread Basket Kit guide in this section: a bowl, a loaf pan, and your hands.",
+   "technique": "- **Warm water wakes yeast, hot water kills it.** If the water feels like a warm bath, about 100 to 110 degrees, it is right. If it stings your finger, let it cool.\n- **Kneading is done when the dough turns smooth and stretchy.** Pull a small piece thin. If it stretches into a see through window without tearing, you are there. That takes 8 to 10 minutes by hand.\n- **Grease the bowl.** A light coat of oil keeps the rising dough from sticking and tearing when you take it out.\n- **The poke test tells you the rise is done.** Poke the dough with a floured finger. If the dent stays and fills in only a little, it is ready. If it springs right back, wait longer.",
+   "method": "WAKE THE YEAST (10 minutes)\n1. Stir the warm water, warm milk, honey and yeast together in a big bowl. Wait 5 to 10 minutes, until it looks foamy. No foam means the yeast is dead or the water was too hot. Start over with fresh yeast. It is better to learn now than after all the flour.\n\nMIX AND KNEAD (about 15 minutes)\n2. Add the flour, salt and soft butter. Stir into a shaggy dough, then tip it onto a lightly floured counter.\n3. Knead 8 to 10 minutes: push the dough away with the heels of your hands, fold it back, turn it, repeat. It will start sticky and rough and finish smooth and elastic. Add flour a spoon at a time only if it stays very sticky.\n\nFIRST RISE (about 1 hour)\n4. Put the dough in a lightly oiled bowl, cover, and leave in a warm spot until doubled, about 1 hour.\n\nSHAPE (5 minutes)\n5. Tip the dough out, press it gently into a rectangle as wide as your loaf pan, and roll it up tight like a jelly roll. Pinch the seam closed. Place it seam side down in a greased 9 by 5 inch loaf pan.\n\nSECOND RISE (about 40 minutes)\n6. Cover and leave until the dough crowns about an inch above the rim of the pan, 35 to 45 minutes. Heat the oven to 350 degrees while you wait.\n\nBAKE (about 35 minutes)\n7. Bake 30 to 35 minutes, until deep golden and hollow sounding when knocked on the bottom. The inside should read about 190 degrees on a thermometer if you have one.\n8. Brush the hot top with a little butter for a soft, shiny crust. Cool in the pan 10 minutes, then turn it out and cool at least 30 minutes before slicing.",
+   "notes": "Total time: about 2 and a half hours, and your hands are busy for maybe 30 minutes of it.\n\nThis dough also makes 12 dinner rolls. Divide it into balls after the first rise, set them in a greased 9 by 13 inch pan, rise 30 minutes, and bake at 350 degrees for 18 to 20 minutes.\n\nStore the loaf in a bag or bread box at room temperature for 3 days. It freezes well sliced, so you can toast straight from the freezer.",
+   "goes": [],
+   "cat": "Guides & Basics",
+   "grp": "plain-From scratch",
+   "own": false
+  },
+  {
+   "n": 159,
+   "title": "The Bread Basket Kit: Pots, Pans and Devices for Bread",
+   "flag": "",
+   "place": "From scratch",
+   "status": "The equipment guide for this section: every pot, pan and device the from scratch breads call for, what each one does, and what to buy first if you are starting from nothing.",
+   "img": "/assets/cookbook/dish-159.svg",
+   "alt": "Illustration of bread tools on a counter: a Dutch oven, loaf pan, scale, jar and bench scraper",
+   "shopping": [
+    {
+     "heading": "The must haves, buy these first",
+     "rows": [
+      {
+       "item": "Enameled cast iron Dutch oven with lid, 5 and a half to 7 quart",
+       "amount": "1",
+       "whereToFind": "The sourdough pot. It traps steam for a crisp crust and holds oven heat like a bakery oven. Enameled needs no seasoning"
+      },
+      {
+       "item": "Loaf pan, 9 by 5 inch, metal",
+       "amount": "1",
+       "whereToFind": "For sandwich bread and rolls. Metal browns better than glass"
+      },
+      {
+       "item": "Big mixing bowl, at least 5 quart",
+       "amount": "1",
+       "whereToFind": "Room for dough to double. Glass lets you see the rise from the side"
+      },
+      {
+       "item": "Kitchen scale",
+       "amount": "1",
+       "whereToFind": "Bread by weight is bread that works every time. Flour scooped in cups can be off by a quarter from day to day. A basic scale is inexpensive and changes everything"
+      },
+      {
+       "item": "Instant read thermometer",
+       "amount": "1",
+       "whereToFind": "Tells you water temperature for yeast and the inside temperature of a finished loaf, about 190 degrees for sandwich bread"
+      }
+     ]
+    },
+    {
+     "heading": "The helpers, add these as you go",
+     "rows": [
+      {
+       "item": "Bench scraper, metal",
+       "amount": "1",
+       "whereToFind": "Cuts dough, lifts sticky dough off the counter, and scrapes the counter clean in seconds. Bakers use it constantly"
+      },
+      {
+       "item": "Banneton basket, or a bowl and a linen towel",
+       "amount": "1",
+       "whereToFind": "Holds shaped sourdough during its fridge rest and gives the loaf its pretty rings. A towel lined bowl does the same job for free"
+      },
+      {
+       "item": "Lame or a single edge razor, or a very sharp serrated knife",
+       "amount": "1",
+       "whereToFind": "For slashing the top of the loaf so it opens up in the oven instead of tearing where it wants"
+      },
+      {
+       "item": "Parchment paper",
+       "amount": "1 roll",
+       "whereToFind": "A sling for lowering dough into a screaming hot Dutch oven without burning your hands"
+      },
+      {
+       "item": "Stand mixer with a dough hook, optional",
+       "amount": "1",
+       "whereToFind": "Kneads sandwich dough while you do other things. Hands work just as well, the mixer is a luxury, not a need"
+      },
+      {
+       "item": "Proofing basket alternative: a colander and a towel",
+       "amount": "1",
+       "whereToFind": "If you already own a colander, you already own a proofing basket. Line it with a floured towel"
+      },
+      {
+       "item": "Spray bottle with water",
+       "amount": "1",
+       "whereToFind": "A mist of water on a shaped loaf helps seeds stick and helps crust in a home oven without a Dutch oven"
+      },
+      {
+       "item": "Cooling rack",
+       "amount": "1",
+       "whereToFind": "Bread finishes baking as it cools. A rack lets air under the loaf so the bottom crust stays crisp instead of going soft in its own steam"
+      }
+     ]
+    },
+    {
+     "heading": "Already in most kitchens, no need to buy",
+     "rows": [
+      {
+       "item": "Glass jar with a loose lid",
+       "amount": "1",
+       "whereToFind": "Your sourdough starter home. Quart size is right"
+      },
+      {
+       "item": "Rubber band",
+       "amount": "1",
+       "whereToFind": "Marks the starter level after feeding so you can see the rise"
+      },
+      {
+       "item": "Wooden spoon and a sturdy spatula",
+       "amount": "1 each",
+       "whereToFind": "For mixing stiff doughs. A Danish dough whisk is lovely but a spoon works"
+      },
+      {
+       "item": "Clean kitchen towels",
+       "amount": "Several",
+       "whereToFind": "Covering rising dough, lining baskets, handling hot pans in a pinch"
+      }
+     ]
+    }
+   ],
+   "meet": "Bread asks very little of a kitchen. Flour, water, salt and yeast do the magic. The tools in this guide exist to do three jobs: measure honestly, hold heat like a real oven, and keep your hands safe around hot pots. Start with the must haves and you can bake every recipe in this section.",
+   "origin": "This guide belongs with the from scratch recipes. The sourdough starter needs the jar and the scale. The sourdough loaf needs the Dutch oven, the basket and the blade. The sandwich bread needs the bowl and the loaf pan. Everything else is help, not requirement.",
+   "technique": "- **The Dutch oven does the most work.** If you buy one thing, buy that. It is also the best soup and braise pot in the kitchen, so it earns its shelf space every week of the year.\n- **A scale beats a measuring cup for flour.** Two bakers scooping the same flour can be a half cup apart. Weight never argues.\n- **Skip the bread machine.** It bakes a loaf, but it teaches you nothing and the crust never gets there. Your oven and a Dutch oven beat it at every step.\n- **Cast iron needs a little care.** If you choose raw cast iron instead of enameled, dry it on the stove after washing and rub in a whisper of oil. Enameled cast iron just needs soap and water.",
+   "method": "1. Start where you are. Read the must haves list and check your cabinets. Most kitchens already own the bowl, the jar and the towels.\n2. Buy the Dutch oven and the loaf pan first if you are missing them. Those two cover every bread in this book.\n3. Add the scale and thermometer next. Together they cost less than a few failed batches of wasted flour.\n4. Grow into the helpers slowly. The bench scraper and the basket are the two you will reach for most.\n5. Keep it all where you can see it. Bread tools that live in a dark cabinet do not get used. Bread tools on the counter become bread.",
+   "notes": "You do not need a bakery to bake like one. You need heat, steam, a scale, and a little patience.\n\nFor the wider kitchen beyond bread, see Pots, Pans and the Molcajete and Cast Iron and Dutch Oven Care in the Kitchen guides section of this book.",
+   "goes": [],
+   "cat": "Guides & Basics",
+   "grp": "plain-From scratch",
    "own": false
   }
  ]
