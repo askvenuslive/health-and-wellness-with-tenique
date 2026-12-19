@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of a bowl of creamy chicken tortilla soup with tortilla strips, melted cheese and a lime wedge">
+<rect width="1200" height="900" fill="#f6ead6"/>
+<rect y="690" width="1200" height="210" fill="#e8d3ae"/>
+<rect y="690" width="1200" height="14" fill="#d9bd8a"/>
+
+<ellipse cx="600" cy="730" rx="430" ry="42" fill="#cbb27f" opacity="0.55"/>
+<ellipse cx="600" cy="648" rx="350" ry="52" fill="#fdf6e9"/>
+<ellipse cx="600" cy="648" rx="350" ry="52" fill="none" stroke="#d9c9a3" stroke-width="8"/>
+<path d="M280 440 L920 440 L885 645 Q600 692 315 645 Z" fill="#b4471f"/>
+<ellipse cx="600" cy="440" rx="320" ry="78" fill="#e2703a"/>
+<ellipse cx="600" cy="440" rx="272" ry="60" fill="#eda25f"/>
+<g stroke="#f2c94c" stroke-width="13" stroke-linecap="round">
+<line x1="470" y1="416" x2="560" y2="452"/>
+<line x1="540" y1="408" x2="610" y2="458"/>
+<line x1="620" y1="414" x2="700" y2="446"/>
+<line x1="505" y1="452" x2="590" y2="420"/>
+<line x1="655" y1="452" x2="725" y2="420"/>
+</g>
+<g fill="#fdf6e9" opacity="0.85">
+<circle cx="520" cy="436" r="13"/><circle cx="585" cy="428" r="10"/><circle cx="648" cy="438" r="12"/><circle cx="700" cy="430" r="9"/>
+</g>
+<ellipse cx="600" cy="430" rx="34" ry="20" fill="#fffaf0"/>
+<path d="M905 560 L1015 505 L1035 560 L950 610 Z" fill="#8fbf4d"/>
+<path d="M905 560 L1015 505 L990 575 Z" fill="#cfe89a"/>
+</svg>

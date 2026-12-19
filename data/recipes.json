@@ -11329,6 +11329,216 @@
    "cat": "Desserts",
    "grp": "own",
    "own": true
+  },
+  {
+   "n": 142,
+   "title": "Creamy Chicken Tortilla Soup",
+   "flag": "🇺🇸",
+   "place": "United States",
+   "status": "Nikki version from Dec 15 and 16, 2026. Creamy like McAlister's Deli, made with what was in the house. No peppers. No corn. Two cans of marinara were the tomato base",
+   "img": "/assets/cookbook/dish-142.svg",
+   "alt": "Illustration of a bowl of creamy chicken tortilla soup with tortilla strips, melted cheese and a lime wedge",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Rotisserie chicken, meat pulled and shredded, about 3 cups",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "2 cans marinara sauce, 15 ounces each. Nikki used American Valley.",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 cup uncooked rice, rinsed",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "6 cups water",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Chicken bouillon, about 6 teaspoons, or broth",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 onion chopped, or about 1 and a half cups frozen mirepoix",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Garlic, fresh or 1 teaspoon garlic powder",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "2 teaspoons cumin",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 teaspoon Mexican oregano",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Half to 1 teaspoon crushed red pepper flakes",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Pinch of cayenne",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Salt or adobo, only at the end if needed",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 cup heavy cream or half and half",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 and a half cups shredded Monterey Jack or Mexican blend cheese, plus more for the top",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Juice of 1 lime, or lemon",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Tortilla strips or crushed tortilla chips for the top",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Sour cream for the top, if you have it",
+       "amount": "",
+       "whereToFind": ""
+      }
+     ]
+    }
+   ],
+   "meet": "Creamy like McAlister's Deli, made with what was in the house. No peppers. No corn. Two cans of marinara were the tomato base.\n\nAmerican Valley marinara is a plain tomato base with tomato paste, water, sugar, salt, cornstarch, garlic powder and onion powder. It has no basil or oregano, so nothing in it fights the cumin, chili flakes and lime. The lime balances the little bit of sugar, and the cornstarch helps it feel creamy.",
+   "origin": "Nikki version from Dec 15 and 16, 2026. Creamy like McAlister's Deli, made with what was in the house. This is her Tex Mex tortilla soup, filed with the United States recipes.",
+   "technique": "- **Taste before the cream goes in.** Taste it now, before the cream goes in. If it needs anything, it will be salt, lime or more chili flakes.\n- **Do not boil after the cream goes in.** Turn the heat low. Stir in the cream, then the cheese a handful at a time until melted. Do not boil after the cream goes in.\n- **Rice keeps soaking up broth as it sits.** Add a splash of water when reheating leftovers.\n- **If there is no cream,** 4 ounces of cream cheese melted in gets close.",
+   "method": "1. Cook the onion or mirepoix in a little oil for about 5 minutes until soft. Add garlic, cumin, oregano, chili flakes and cayenne for 30 seconds.\n2. Add both cans of marinara. Simmer 10 minutes, then blend smooth if you want that McAlister's style base. Pour it back in the pot.\n3. Add the water and bouillon. Bring to a boil, stir in the rice, then simmer about 18 minutes until the rice is tender.\n4. Stir in the shredded chicken and heat through about 5 minutes.\n5. Taste it now, before the cream goes in. If it needs anything, it will be salt, lime or more chili flakes.\n6. Turn the heat low. Stir in the cream, then the cheese a handful at a time until melted. Do not boil after the cream goes in.\n7. Stir in the lime juice. Taste again before adding salt or adobo, because the marinara is already salted.\n\nServe with tortilla strips, extra cheese and a lime wedge.",
+   "notes": "Two 15 ounce cans give about 30 ounces of tomato base, which is the amount this recipe was built for. That is why the liquid stays at 6 cups and the rice stays at a full cup.\n\nAmerican Valley marinara is a plain tomato base with tomato paste, water, sugar, salt, cornstarch, garlic powder and onion powder. It has no basil or oregano, so nothing in it fights the cumin, chili flakes and lime. The lime balances the little bit of sugar, and the cornstarch helps it feel creamy.\n\nRice keeps soaking up broth as it sits. Add a splash of water when reheating leftovers.\n\nIf there is no cream, 4 ounces of cream cheese melted in gets close.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "country-United States",
+   "own": true
+  },
+  {
+   "n": 143,
+   "title": "Sopa de Tortilla, brothy restaurant style",
+   "flag": "🇲🇽",
+   "place": "Mexico",
+   "status": "Nikki version, Dec 16, 2026. No canned chicken. This is the brothy kind served at most Mexican restaurants, kept separate from her creamy chicken tortilla soup",
+   "img": "/assets/cookbook/dish-143.svg",
+   "alt": "Illustration of a bowl of brothy sopa de tortilla with crisp tortilla strips, cheese, avocado and a lime wedge",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Rotisserie chicken meat, shredded, or 2 chicken breasts to poach in the broth",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Rotisserie chicken carcass if you have it, or 8 cups good chicken broth",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "4 to 5 ripe tomatoes, or one 28 oz can of tomatoes",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 onion, half for stock if making it and half for the base",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "4 garlic cloves, 2 for stock if making it and 2 for the base",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "1 bay leaf if making stock",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "2 dried pasilla or guajillo chiles, plus a few more if you want fried rings on top",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "2 tablespoons oil, plus more for the tortilla strips",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Epazote if you can find it, or a handful of cilantro",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Salt",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Lime, for the pot and for serving",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Corn tortillas",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Queso fresco or panela, or Monterey Jack",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Avocado",
+       "amount": "",
+       "whereToFind": ""
+      },
+      {
+       "item": "Mexican crema or sour cream",
+       "amount": "",
+       "whereToFind": ""
+      }
+     ]
+    }
+   ],
+   "meet": "Nikki version, Dec 16, 2026. No canned chicken. This is the brothy kind served at most Mexican restaurants, kept separate from her creamy chicken tortilla soup.\n\nNo canned chicken in Nikki version. Rotisserie chicken or chicken breast poached in the broth keeps a better texture.",
+   "origin": "Nikki version, Dec 16, 2026. No canned chicken. This is the brothy kind served at most Mexican restaurants, kept separate from her creamy chicken tortilla soup. Filed with the Mexico recipes.",
+   "technique": "- **This frying step is what makes it taste like the restaurant version.** Heat 2 tablespoons of oil in your pot until it shimmers. Pour in the blended tomato mixture. It will splatter. Cook it, stirring, for 8 to 10 minutes until it darkens a shade and thickens a little. Do not rush it.\n- **Keep the broth thin and brothy, not thick.** Add the rest of the stock, the epazote or cilantro, and salt. Simmer 15 minutes.\n- **If the broth tastes flat, it is almost always salt or lime, not more spice.** Taste and fix the salt. Add a squeeze of lime at the end.\n- **Never put the strips, cheese or avocado in the pot.** They go soggy and the cheese disappears into the broth.",
+   "method": "1. Make the stock if using a carcass. Cover it with 10 cups water. Add half an onion, 2 garlic cloves, a bay leaf and salt. Simmer 30 to 40 minutes, then strain. If using broth, use 8 cups.\n2. If using chicken breasts, poach them gently in the hot stock until cooked through, then lift them out and shred them fine. Poaching in the broth puts real chicken flavor into the soup. If using rotisserie chicken, shred the meat and set it aside.\n3. Toast the dried chiles in a dry pan about 30 seconds a side. Take out the stems and seeds, then soak the chiles in hot water for 15 minutes.\n4. Blend the tomatoes, half an onion, 2 garlic cloves and the soaked chiles smooth with 1 cup of the stock.\n5. Heat 2 tablespoons of oil in your pot until it shimmers. Pour in the blended tomato mixture. It will splatter. Cook it, stirring, for 8 to 10 minutes until it darkens a shade and thickens a little. This frying step is what makes it taste like the restaurant version. Do not rush it.\n6. Add the rest of the stock, the epazote or cilantro, and salt. Simmer 15 minutes. Keep the broth thin and brothy, not thick.\n7. Taste and fix the salt. Add a squeeze of lime at the end. If the broth tastes flat, it is almost always salt or lime, not more spice.\n8. Cut the corn tortillas in strips and fry them crisp, or bake them with oil and salt.\n\n**To serve:** Put everything in the bowl first, then pour the hot broth over it.\n\n- Shredded chicken\n- Crisp tortilla strips\n- Cubes of queso fresco or panela, or Monterey Jack\n- Avocado chunks\n- A spoon of Mexican crema or sour cream\n- Fried pasilla chile rings if you want it pretty\n- A lime wedge",
+   "notes": "Never put the strips, cheese or avocado in the pot. They go soggy and the cheese disappears into the broth.\n\nNo canned chicken in Nikki version. Rotisserie chicken or chicken breast poached in the broth keeps a better texture.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "country-Mexico",
+   "own": false
   }
  ]
 }
