@@ -129,6 +129,11 @@
    "key": "plain-From scratch",
    "label": "From scratch",
    "flag": null
+  },
+  {
+   "key": "plain-Acid reflux friendly",
+   "label": "Acid reflux friendly",
+   "flag": null
   }
  ],
  "recipes": [
@@ -12848,6 +12853,1825 @@
    "goes": [],
    "cat": "Guides & Basics",
    "grp": "plain-From scratch",
+   "own": false
+  },
+  {
+   "n": 160,
+   "title": "Herb Baked Salmon with Green Beans, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the salmon and green bean plate from recipe 144. The original stays in the book as written. This version builds all of its flavor from fresh herbs, ginger, and gentle roasting, with garlic arriving only through infused oil.",
+   "img": "/assets/cookbook/dish-160.svg",
+   "alt": "Illustration of a baked salmon fillet with green beans and fresh herbs on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Salmon fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Fresh green beans, ends trimmed",
+       "amount": "1 pound",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh basil leaves, torn",
+       "amount": "1 small handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Salmon brings rich flavor of its own, so this plate does not need sharp or hot seasoning to taste complete. Parsley and basil go on at the end, bright and green, and the green beans roast right alongside the fish.",
+   "origin": "This plate began as recipe 144 in this book, a diabetic friendly weeknight supper. This version keeps the same simple shape and changes the seasoning path so it sits easy in the evening.",
+   "technique": "• **Infused oil does the garlic work.** Garlic infused oil carries garlic flavor without pieces of garlic in the food. Keep the bottle sealed and use it within a few weeks of opening.\n• **Dry the salmon well.** Pat the fillets dry before the oil goes on. Dry fish browns in the oven. Wet fish steams.\n• **Do not overcook salmon.** It is done when it flakes at the thickest part and still looks a little glossy in the middle.",
+   "method": "1. Heat the oven to 400 degrees. Line a big sheet pan with parchment for easy cleanup.\n2. Toss the green beans with 1 tablespoon of the infused oil and a pinch of salt. Spread them on the pan in one layer.\n3. Rub the salmon with the rest of the infused oil, the grated ginger, and salt.\n4. Lay the salmon on top of the beans and scatter half the parsley over everything.\n5. Roast 12 to 15 minutes, until the salmon flakes and the beans are tender.\n6. Rest 2 minutes. Shower with the rest of the parsley and the basil, and serve.",
+   "notes": "This is the reflux friendly version of recipe 144, Herb Baked Salmon with Green Beans, and the original stays in the book as written.\n\nReflux friendly because the seasoning is herbs and ginger only, the garlic comes through infused oil in a modest amount, and the cooking is gentle roasting with no sharp or hot seasonings anywhere on the plate.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 2 days in the fridge. The salmon is also good cold, flaked over soft greens.",
+   "goes": [
+    {
+     "n": 172,
+     "label": "Rice and Peas, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 161,
+   "title": "Seasoned Chicken Plate with Cauliflower Rice and Greens, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the chicken plate from recipe 145. The original stays in the book as written. This version keeps the plate diabetic friendly as well, and seasons the chicken with ginger, turmeric, and herbs instead of anything sharp or hot.",
+   "img": "/assets/cookbook/dish-161.svg",
+   "alt": "Illustration of sliced seasoned chicken with cauliflower rice and cooked greens on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Cauliflower rice, fresh or frozen",
+       "amount": "4 cups",
+       "whereToFind": "Produce or freezer case"
+      },
+      {
+       "item": "Chopped collard greens or spinach",
+       "amount": "8 cups loose",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or sauce aisle"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is a steady plate: lean chicken, a big pile of greens, and cauliflower rice that soaks up the pan juices. Ginger and turmeric give the chicken warm color and depth, and the coconut aminos add a gentle savory note.",
+   "origin": "This plate began as recipe 145 in this book, built for steady energy. This version keeps the low carb shape that works well for Alisa and softens every seasoning so the plate is kind in the evening too.",
+   "technique": "• **Pound the chicken even.** Cover the chicken with parchment and pound the thick end gently until the pieces are one even thickness. Even chicken cooks evenly and stays juicy.\n• **Greens go in last.** Collard greens need a few minutes more than spinach. Add spinach at the very end and let it wilt in the warm pan.\n• **Rest the chicken.** Five minutes of rest before slicing keeps the juices in the meat.",
+   "method": "1. Stir the ginger, turmeric, coconut aminos, 1 tablespoon of the olive oil, and a pinch of salt together. Rub it all over the chicken and let it sit 15 minutes.\n2. Warm a large skillet over medium heat. Cook the chicken 6 to 7 minutes per side, until cooked through. Rest 5 minutes, then slice.\n3. In the same skillet, warm the rest of the olive oil. Add the cauliflower rice and a pinch of salt and cook 5 to 6 minutes, stirring now and then, until tender.\n4. Push the cauliflower rice to one side. Add the greens with 2 tablespoons of water, cover, and cook 3 to 5 minutes, until the greens are soft. Stir everything together.\n5. Serve the chicken over the cauliflower rice and greens, with parsley on top.",
+   "notes": "This is the reflux friendly version of recipe 145, Seasoned Chicken Plate with Cauliflower Rice and Greens, and the original stays in the book as written.\n\nReflux friendly because the chicken is lean and skinless, the seasoning is ginger and turmeric with herbs, and the whole plate is cooked gently with modest oil and no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nCarb note, for Alisa and for planning only: about 10 grams of carbohydrate per serving, nearly all of it from the cauliflower and greens. There is no added sugar in this recipe. These notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.",
+   "goes": [
+    {
+     "n": 178,
+     "label": "Fennel Herb Baked Chicken with Sweet Potato"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 162,
+   "title": "Ginger Herb Shrimp and Zucchini Skillet",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "Adapted from recipe 147, Garlic Shrimp and Zucchini Skillet, which stays in the book as written. This reflux friendly version keeps the fast skillet shape, swaps the garlic to infused oil, and leans on fresh ginger and basil for flavor. It is diabetic friendly as well.",
+   "img": "/assets/cookbook/dish-162.svg",
+   "alt": "Illustration of shrimp and zucchini rounds with fresh herbs in a skillet",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large shrimp, peeled and cleaned",
+       "amount": "1 pound",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Zucchini, cut in half moons",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh basil leaves, torn",
+       "amount": "1 small handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry or sauce aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Shrimp cook fast and taste sweet on their own, so a gentle hand works here. Ginger wakes the pan up, zucchini stays tender with a little bite, and basil at the end keeps the whole skillet tasting fresh.",
+   "origin": "This skillet began as recipe 147 in this book, a quick garlic shrimp supper. This version keeps the speed and changes the seasoning path so the plate is gentle enough for an evening meal.",
+   "technique": "• **Dry shrimp cook better.** Pat the shrimp dry before they go in the pan so they sear instead of steam.\n• **Shrimp need very little time.** They are done when they turn pink and curl into a loose C shape, about 2 minutes per side. More time makes them rubbery.\n• **Herbs go in off the heat.** Basil and parsley keep their color and flavor when they land after the pan leaves the stove.",
+   "method": "1. Warm the infused oil in a large skillet over medium heat. Add the ginger and stir 30 seconds.\n2. Add the zucchini with a pinch of salt. Cook 4 to 5 minutes, stirring now and then, until tender with a little bite.\n3. Push the zucchini to the sides. Add the shrimp in one layer and cook 2 minutes. Turn them, add the coconut aminos, and cook 1 to 2 minutes more, until pink all the way through.\n4. Take the pan off the heat. Stir in the basil and parsley.\n5. Serve right away, on its own or over plain rice.",
+   "notes": "This is the reflux friendly version of recipe 147, Garlic Shrimp and Zucchini Skillet, and the original stays in the book as written.\n\nReflux friendly because the garlic arrives only through infused oil, the heat of the pan stays gentle, and the flavor comes from ginger and fresh herbs with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nCarb note, for planning only: about 6 grams of carbohydrate per serving before any rice is added. There is no added sugar in this recipe.",
+   "goes": [
+    {
+     "n": 179,
+     "label": "Baked Cod with Herb Oil and Rice"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 163,
+   "title": "Chicken Korma, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the Chicken Korma at recipe 4. The original stays in the book as written. This version keeps the creamy, gentle spirit of korma and builds its flavor slowly with ginger, turmeric, a little cumin, and cilantro.",
+   "img": "/assets/cookbook/dish-163.svg",
+   "alt": "Illustration of a bowl of creamy golden chicken korma with cilantro on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken thighs or breasts, cut in chunks",
+       "amount": "1 and 1/2 pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Plain low fat yogurt",
+       "amount": "1 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1/2 cup",
+       "whereToFind": "Pantry or international aisle"
+      },
+      {
+       "item": "Onion infused oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked plain rice, for serving",
+       "amount": "3 cups",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Korma was always the gentle one among curries, rich and mild and built on patience. This version leans into that. Yogurt and a little coconut milk make the sauce silky, and slow simmering does the deep flavor work.",
+   "origin": "Korma comes from the royal kitchens of Mughal India, where yogurt based sauces and slow cooking made meat tender and rich. Recipe 4 in this book tells that story in full. This version keeps the method and softens the seasoning for sensitive evenings.",
+   "technique": "• **Yogurt goes in warm, not boiling.** Let the pan cool a minute before the yogurt goes in, and stir it in slowly. A hard boil can split the sauce.\n• **Low and slow wins.** A gentle simmer keeps the chicken tender and lets the ginger and turmeric bloom into the sauce.\n• **Rest the sauce.** Ten minutes off the heat lets the flavors settle together before serving.",
+   "method": "1. Warm the infused oil in a deep pan over medium heat. Add the ginger and stir 1 minute.\n2. Add the chicken with the turmeric, cumin, and a pinch of salt. Cook 5 to 6 minutes, stirring now and then, until the chicken is white on the outside.\n3. Lower the heat. Stir in the yogurt a spoonful at a time, then the coconut milk.\n4. Simmer very gently 15 to 20 minutes, until the chicken is tender and the sauce coats a spoon. Do not let it boil hard.\n5. Rest 10 minutes off the heat. Stir in the cilantro and serve over plain rice.",
+   "notes": "This is the reflux friendly version of recipe 4, Chicken Korma, and the original stays in the book as written.\n\nReflux friendly because the sauce is built on low fat yogurt and a modest amount of light coconut milk, the onion arrives only through infused oil, and the seasoning is ginger, turmeric, and a little cumin with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 3 days in the fridge and taste even better the next day, warmed gently.",
+   "goes": [
+    {
+     "n": 164,
+     "label": "Creamy Turmeric Chicken, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 164,
+   "title": "Creamy Turmeric Chicken, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A butter chicken style dish adapted from recipe 3, Butter Chicken, which stays in the book as written. This reflux friendly version keeps the creamy golden sauce and tender chicken, and builds the sauce with no red sauce base at all.",
+   "img": "/assets/cookbook/dish-164.svg",
+   "alt": "Illustration of creamy golden turmeric chicken in a bowl with rice",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts or thighs, cut in chunks",
+       "amount": "1 and 1/2 pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1 cup",
+       "whereToFind": "Pantry or international aisle"
+      },
+      {
+       "item": "Plain low fat yogurt",
+       "amount": "1/2 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked plain rice, for serving",
+       "amount": "3 cups",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the cozy bowl from recipe 3, rethought. The sauce is golden instead of red, creamy from coconut milk and yogurt, and warm with ginger and turmeric. The chicken poaches right in the sauce, so it stays soft.",
+   "origin": "Butter chicken was created in Delhi in the middle of the last century, a way to bring tandoor cooked chicken back to life in a rich sauce. Recipe 3 in this book keeps the classic form. This version keeps the comfort and changes the sauce base completely so it can sit easy.",
+   "technique": "• **Poach, do not sear hard.** Cooking the chicken gently in the sauce keeps it tender and keeps the pan juices in the bowl.\n• **Turmeric blooms in oil.** Stir the turmeric into the warm infused oil for 30 seconds before any liquid goes in. The color and flavor open right up.\n• **Finish off the boil.** Yogurt stirred in at the end, off the heat, keeps the sauce smooth and silky.",
+   "method": "1. Warm the infused oil in a deep pan over medium heat. Add the ginger and turmeric and stir 30 seconds.\n2. Add the chicken, cumin, and a pinch of salt. Stir to coat, then pour in the coconut milk.\n3. Simmer gently 15 to 18 minutes, until the chicken is cooked through and tender. Do not let it boil hard.\n4. Take the pan off the heat. Stir in the yogurt until the sauce turns creamy and golden.\n5. Rest 5 minutes. Scatter the cilantro on top and serve over plain rice.",
+   "notes": "This is the reflux friendly version of recipe 3, Butter Chicken, and the original stays in the book as written.\n\nReflux friendly because the sauce carries no red sauce base and no sharp or hot seasonings at all, the dairy is light, and the chicken cooks gently in the sauce instead of in a hot pan.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 3 days in the fridge. Warm them slowly on the stove with a spoonful of water.",
+   "goes": [
+    {
+     "n": 163,
+     "label": "Chicken Korma, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 165,
+   "title": "Chicken Shawarma, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the Chicken Shawarma at recipe 8. The original stays in the book as written. This version keeps the warm spiced chicken and serves it with a mild herb yogurt sauce instead of the garlic sauce.",
+   "img": "/assets/cookbook/dish-165.svg",
+   "alt": "Illustration of sliced herb seasoned chicken in a warm flatbread with yogurt sauce",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken thighs, fat trimmed",
+       "amount": "1 and 1/2 pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Plain low fat yogurt",
+       "amount": "3/4 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh cilantro, chopped fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Soft flatbreads",
+       "amount": "4",
+       "whereToFind": "Bakery"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Shawarma is about warm spice and juicy sliced chicken tucked into soft bread. This version gets there with turmeric, cumin, and ginger, and the cool herb yogurt sauce does the job the garlic sauce did, gently.",
+   "origin": "Shawarma traveled from the Levant all over the world, meat shaved from a turning spit and wrapped with sauce and pickles. Recipe 8 in this book tells the fuller story. This version bakes the chicken at home and keeps every flavor on the gentle side.",
+   "technique": "• **Marinating time is flavor time.** Even 30 minutes in the ginger and spice rub helps. Overnight in the fridge is better still.\n• **Slice after resting.** Rest the chicken 5 minutes, then slice it thin across the grain. The juices stay in the meat.\n• **Warm the bread.** A minute in a dry skillet makes flatbread soft and bendy again.",
+   "method": "1. Stir the infused oil, ginger, turmeric, cumin, and a pinch of salt into a paste. Rub it all over the chicken. Rest at least 30 minutes, or overnight in the fridge.\n2. Heat the oven to 400 degrees. Lay the chicken on a lined sheet pan in one layer.\n3. Bake 20 to 25 minutes, until cooked through and golden at the edges. Rest 5 minutes, then slice thin.\n4. Stir the yogurt with the parsley, cilantro, and a pinch of salt. This is the sauce.\n5. Warm the flatbreads. Fill each one with chicken and a spoonful of herb yogurt sauce, and serve.",
+   "notes": "This is the reflux friendly version of recipe 8, Chicken Shawarma Thighs with Garlic Sauce, and the original stays in the book as written.\n\nReflux friendly because the chicken is skinless and trimmed, the seasoning is turmeric, cumin, and ginger, and the sauce is cool low fat yogurt with fresh herbs and no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftover chicken keeps 3 days in the fridge and is good cold in a wrap the next day.",
+   "goes": [
+    {
+     "n": 172,
+     "label": "Rice and Peas, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 166,
+   "title": "Baked Tilapia with Oven Fries, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the fish supper at recipe 2, Tilapia Fish and Chips, which stays in the book as written. This version bakes both the fish and the potatoes, and serves a mild herb yogurt dip in place of the tartar sauce.",
+   "img": "/assets/cookbook/dish-166.svg",
+   "alt": "Illustration of baked tilapia with golden oven fries and a small bowl of herb yogurt dip",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Tilapia fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Plain fine breadcrumbs",
+       "amount": "3/4 cup",
+       "whereToFind": "Bakery or bread aisle"
+      },
+      {
+       "item": "Large potatoes, cut in wedges",
+       "amount": "3",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Plain low fat yogurt",
+       "amount": "1/2 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "3 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh basil, chopped fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1/2 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Fish and chips night, made gentle. The tilapia bakes up with a light golden crumb, the potato wedges roast in the same oven, and the cool herb yogurt dip gives you something creamy to drag everything through.",
+   "origin": "Recipe 2 in this book is the Southern original, with house tartar sauce. This version keeps the plate and the pleasure and moves all of the cooking into the oven, which is kinder in every way.",
+   "technique": "• **Dry fish, crisp crumb.** Pat the tilapia very dry before the oil and crumbs go on. Moisture is the enemy of a crisp baked coating.\n• **Wedges need space.** Spread the potatoes in one layer with room around them. Crowded wedges steam. Spaced wedges roast.\n• **The dip rests too.** Stir the herb yogurt dip together first and let it sit in the fridge while the fish bakes. The herbs settle into the yogurt.",
+   "method": "1. Heat the oven to 425 degrees. Line two sheet pans with parchment.\n2. Toss the potato wedges with 2 tablespoons of the olive oil and a pinch of salt. Spread them on one pan and roast 25 to 30 minutes, turning once, until golden and tender.\n3. Stir the yogurt, parsley, basil, and a pinch of salt together. Put the dip in the fridge.\n4. Brush the tilapia with the rest of the olive oil. Stir the breadcrumbs with the turmeric and a pinch of salt, then press the crumbs onto the fish.\n5. Lay the fish on the second pan and bake 10 to 12 minutes, until it flakes easily.\n6. Serve the fish and wedges with the cold herb yogurt dip alongside.",
+   "notes": "This is the reflux friendly version of recipe 2, Tilapia Fish and Chips, and the original stays in the book as written.\n\nReflux friendly because everything is baked instead of cooked in hot oil, the fish is lean, the dip is low fat yogurt with fresh herbs, and there are no sharp or hot seasonings on the plate.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nThis plate is at its best fresh from the oven. Leftovers keep 1 day in the fridge and warm best in the oven, not the microwave.",
+   "goes": [
+    {
+     "n": 160,
+     "label": "Herb Baked Salmon with Green Beans, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 167,
+   "title": "Ginger Chicken and Vegetable Stir Fry, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the fast chicken skillet at recipe 149, which stays in the book as written. This version cooks gently in the skillet with coconut aminos, fresh ginger, and herbs, and keeps every seasoning mild.",
+   "img": "/assets/cookbook/dish-167.svg",
+   "alt": "Illustration of chicken and vegetables with ginger in a wide skillet over rice",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts, sliced thin",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Broccoli florets",
+       "amount": "3 cups",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Carrots, cut in thin coins",
+       "amount": "2 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Zucchini, cut in half moons",
+       "amount": "1 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry or sauce aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked plain rice, for serving",
+       "amount": "3 cups",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the fast weeknight skillet from recipe 149 with a softer voice. Coconut aminos bring the savory depth, ginger brings the warmth, and the vegetables stay bright because they cook just until tender.",
+   "origin": "Skillet cooking of this kind comes from Chinese home kitchens, where high flavor and quick cooking go together. Recipe 149 in this book is the lively original. This version slows the pan down a little and changes the seasoning path for sensitive evenings.",
+   "technique": "• **Slice chicken thin and even.** Thin slices cook quickly and stay tender. Thick chunks dry out before they cook through.\n• **Hard vegetables first.** Carrots and broccoli go in before zucchini. Each vegetable gets the time it actually needs.\n• **Sauce at the end.** Coconut aminos go in during the last minute, so the flavor stays fresh and the pan does not dry out.",
+   "method": "1. Warm the infused oil in a large skillet over medium heat. Add the ginger and stir 30 seconds.\n2. Add the chicken with a pinch of salt. Cook 5 to 6 minutes, stirring now and then, until cooked through. Lift the chicken out onto a plate.\n3. Add the carrots and broccoli to the pan with 2 tablespoons of water. Cover and cook 3 minutes.\n4. Add the zucchini and cook 2 to 3 minutes more, until all the vegetables are tender with a little bite.\n5. Return the chicken to the pan. Pour in the coconut aminos and stir 1 minute, until everything glistens.\n6. Scatter the cilantro on top and serve over plain rice.",
+   "notes": "This is the reflux friendly version of recipe 149, and the original stays in the book as written.\n\nReflux friendly because the savory flavor comes from coconut aminos and fresh ginger, the garlic arrives only through infused oil, and the cooking stays gentle with modest oil and no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 2 days in the fridge. Warm them gently with a spoonful of water.",
+   "goes": [
+    {
+     "n": 180,
+     "label": "Ginger Chicken Rice Porridge"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 168,
+   "title": "Herb Shrimp Pasta, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the shrimp spaghetti at recipe 148, which stays in the book as written. This version keeps the twirly pasta supper Ezra loves, and builds the sauce from herbs, infused oil, and sweet blended vegetables.",
+   "img": "/assets/cookbook/dish-168.svg",
+   "alt": "Illustration of a bowl of pasta with shrimp and fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Spaghetti or other long pasta",
+       "amount": "12 ounces",
+       "whereToFind": "Pantry or pasta aisle"
+      },
+      {
+       "item": "Large shrimp, peeled and cleaned",
+       "amount": "1 pound",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Carrots, chopped small",
+       "amount": "2 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Zucchini, chopped small",
+       "amount": "1 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh basil leaves, torn",
+       "amount": "1 small handful",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "3 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Pasta night stays on the table. The sauce is silky and mild, the shrimp are tender, and the herbs do the bright work at the end. For Ezra, the vegetables can disappear right into the sauce, blended smooth, with no visible pieces at all.",
+   "origin": "Recipe 148 in this book is the lively shrimp spaghetti original. This version keeps the shape of the meal, pasta first for a kid who loves it, and changes the sauce so it is gentle enough for everyone at the table.",
+   "technique": "• **Save the pasta water.** A mug of the starchy cooking water loosens the sauce and helps it cling to every strand.\n• **Blend the sauce smooth when needed.** Cook the carrots and zucchini soft, then blend them with pasta water into a smooth, sweet sauce. No visible pieces remain, and the pasta still gets its vegetables.\n• **Shrimp go in last.** Two minutes in the warm sauce is enough. Shrimp cooked longer turn rubbery.",
+   "method": "1. Cook the pasta in well salted water until just tender. Save 1 and 1/2 cups of the pasta water, then drain the pasta.\n2. While the pasta cooks, simmer the carrots and zucchini in 1 cup of the pasta water 8 to 10 minutes, until very soft.\n3. Blend the vegetables with their cooking water and the ginger until smooth. This is the sauce.\n4. Warm the infused oil in a large skillet over medium heat. Cook the shrimp 1 to 2 minutes per side, until pink.\n5. Add the pasta and the blended sauce to the skillet. Toss 1 to 2 minutes, adding more pasta water a splash at a time, until the pasta glistens.\n6. Take the pan off the heat. Stir in the basil and parsley, and serve.",
+   "notes": "This is the reflux friendly version of recipe 148, and the original stays in the book as written.\n\nReflux friendly because the sauce is built from sweet cooked vegetables blended smooth, the garlic arrives only through infused oil, and the seasoning is ginger and fresh herbs with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nFor Ezra, serve his bowl plain and simple with extra pasta. The blended sauce option means the vegetables are in there with no visible pieces for him to pick around.",
+   "goes": [
+    {
+     "n": 177,
+     "label": "Baked Turkey Herb Meatballs with Pasta and Blended Vegetable Sauce"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 169,
+   "title": "Baked Chicken Bites for Little Cooks, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the chicken bites at recipe 154, which stays in the book as written. This version is written simply, for a kid cook working with a grown up, Ezra in mind, and the bites bake in the oven with gentle herb seasoning.",
+   "img": "/assets/cookbook/dish-169.svg",
+   "alt": "Illustration of golden baked chicken bites on a plate with herb yogurt dip",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breast",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Plain fine breadcrumbs",
+       "amount": "1 cup",
+       "whereToFind": "Bakery or bread aisle"
+      },
+      {
+       "item": "Egg",
+       "amount": "1",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Plain low fat yogurt",
+       "amount": "1/2 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1/2 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt",
+       "amount": "1/2 teaspoon",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Small bites, big job satisfaction. A little cook can stir the crumb mix, dip, and line the bites up on the pan. The bites come out golden and tender, and the cool yogurt with parsley is there for dipping.",
+   "origin": "Recipe 154 in this book is the original little cooks version, built to teach dipping, coating, and patience while the oven works. This version keeps the same steps and makes the seasoning gentle for the whole family.",
+   "technique": "• **A grown up does the cutting and the oven.** Little cooks do the stirring, dipping, and lining up. That split keeps everyone safe and busy.\n• **Wet hand, dry hand.** Use one hand for the egg and one hand for the crumbs. It keeps the coating neat and the fingers less messy.\n• **Space on the pan means golden bites.** Leave a little room between each bite so the hot air can move around them.",
+   "method": "1. Grown up job: heat the oven to 400 degrees. Line a sheet pan with parchment. Cut the chicken into bite size pieces, about 1 inch each.\n2. Little cook job: stir the breadcrumbs, turmeric, parsley, and salt together in a shallow bowl.\n3. Crack the egg into a second bowl and beat it with a fork.\n4. Dip each chicken piece in the egg, then roll it in the crumbs. Line the pieces up on the pan with space between them.\n5. Grown up job: drizzle the olive oil over the bites and bake 14 to 16 minutes, until golden and cooked through.\n6. Stir the yogurt with a pinch of salt and a little parsley. Serve the bites warm with the yogurt for dipping.",
+   "notes": "This is the reflux friendly version of recipe 154, Crispy Baked Chicken Bites for Little Cooks, and the original stays in the book as written.\n\nReflux friendly because the bites are baked with modest oil, the chicken is lean and skinless, and the seasoning is turmeric and parsley with no sharp or hot seasonings, so little stomachs and grown up stomachs can share them.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nThis is a good early supper recipe. Serve with plain rice or soft pasta and a simple cooked vegetable alongside.",
+   "goes": [
+    {
+     "n": 170,
+     "label": "Banana Oat Pancakes, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 170,
+   "title": "Banana Oat Pancakes, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the banana oat pancakes at recipe 152, which stays in the book as written. This version keeps the kid friendly pancakes soft and sweet from banana alone, with no added sugar at all.",
+   "img": "/assets/cookbook/dish-170.svg",
+   "alt": "Illustration of a small stack of banana oat pancakes with banana slices on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "2 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Rolled oats",
+       "amount": "1 and 1/2 cups",
+       "whereToFind": "Pantry or cereal aisle"
+      },
+      {
+       "item": "Eggs",
+       "amount": "2",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Oat milk or low fat milk",
+       "amount": "1/2 cup",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Baking powder",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry or baking aisle"
+      },
+      {
+       "item": "Fresh ginger, grated very fine",
+       "amount": "1/2 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil or light butter, for the pan",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry or dairy case"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 small pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "These pancakes taste like banana bread in pancake form. The oats make them hearty, the bananas make them sweet, and a whisper of ginger keeps them interesting for the grown ups too.",
+   "origin": "Recipe 152 in this book is the original little cooks pancake morning. This version keeps the simple batter and the small stack, and leaves out anything sharp so the pancakes can be an easy start or an early, gentle supper.",
+   "technique": "• **Ripe bananas do the sweetening.** Look for bananas with plenty of brown spots. They mash smooth and taste the sweetest, so no added sugar is needed.\n• **Rest the batter.** Ten minutes of rest lets the oats drink up the liquid, and the pancakes cook up thicker and softer.\n• **Low heat, patient flipping.** Cook these gently and flip once, when the tops look set at the edges. They are softer than flour pancakes.",
+   "method": "1. Mash the bananas in a big bowl until smooth. Beat in the eggs and the milk.\n2. Stir in the oats, baking powder, ginger, and salt. Rest the batter 10 minutes.\n3. Warm a nonstick skillet over medium low heat with a thin film of oil or butter.\n4. Drop the batter in small pancakes, about 1/4 cup each. Cook 2 to 3 minutes, until the edges look set.\n5. Flip once and cook 1 to 2 minutes more, until golden and cooked through.\n6. Serve warm, plain or with soft cooked pear or extra banana slices.",
+   "notes": "This is the reflux friendly version of recipe 152, Banana Oat Pancakes for Little Cooks, and the original stays in the book as written.\n\nReflux friendly because the sweetness comes from banana alone with no added sugar, the flavor is gentle ginger and oat, and the pancakes cook slowly in very little fat with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nThere is no added sugar in this recipe. The bananas carry all of the sweetness. Leftovers keep 2 days in the fridge and warm well in a low oven.",
+   "goes": [
+    {
+     "n": 183,
+     "label": "Baked Pear and Oat Crumble"
+    }
+   ],
+   "cat": "Breakfast",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 171,
+   "title": "Soft Herb Cheese Quesadillas, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of the quesadillas at recipe 153, which stays in the book as written. This version bakes the quesadillas instead of pan cooking them in butter, keeps the cheese modest, and adds soft greens and parsley inside.",
+   "img": "/assets/cookbook/dish-171.svg",
+   "alt": "Illustration of baked quesadilla triangles with melted cheese and greens",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large flour tortillas",
+       "amount": "4",
+       "whereToFind": "Bakery or bread aisle"
+      },
+      {
+       "item": "Part skim mozzarella, grated",
+       "amount": "1 and 1/2 cups",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Baby spinach leaves, chopped fine",
+       "amount": "2 cups loose",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 small pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Warm, melty, and mild. The spinach wilts right into the cheese so it reads as green flecks, not a salad, and baking the whole tray at once means everyone eats at the same time.",
+   "origin": "Recipe 153 in this book is the original little cooks quesadilla, cut in triangles for small hands. This version keeps the triangles and the fun, and makes the filling and the cooking method gentler.",
+   "technique": "• **Modest cheese melts better.** A thinner layer of cheese melts fully and holds the tortilla together. A thick layer slides out and makes the plate heavy.\n• **Chop the greens small.** Fine chopped spinach wilts fast and spreads evenly, so every bite tastes the same.\n• **Rest before cutting.** Two minutes of rest lets the cheese settle, and the triangles cut clean.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment and brush it with the olive oil.\n2. Lay two tortillas on the pan. Scatter half the cheese over each one.\n3. Scatter the spinach and parsley over the cheese, with a small pinch of salt.\n4. Cover each one with a second tortilla and press gently.\n5. Bake 8 to 10 minutes, turning once halfway, until the tortillas are golden and the cheese is melted.\n6. Rest 2 minutes. Cut each quesadilla into 4 triangles and serve warm.",
+   "notes": "This is the reflux friendly version of recipe 153, Cheesy Quesadilla Triangles for Little Cooks, and the original stays in the book as written.\n\nReflux friendly because the quesadillas are baked with almost no oil, the cheese is part skim and modest, and the filling is mild greens and parsley with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nPortions matter most with cheese. One quesadilla, which is two triangles per person from this batch, with a simple cooked vegetable or a small salad alongside, makes a comfortable plate.",
+   "goes": [
+    {
+     "n": 169,
+     "label": "Baked Chicken Bites for Little Cooks, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 172,
+   "title": "Rice and Peas, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of Rice and Peas at recipe 108, which stays in the book as written. This version keeps the coconut rice and tender beans, and seasons the pot with thyme, ginger, and infused oil only.",
+   "img": "/assets/cookbook/dish-172.svg",
+   "alt": "Illustration of a pot of coconut rice and peas with thyme on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Long grain white rice, rinsed",
+       "amount": "2 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked red kidney beans, or peas of choice",
+       "amount": "1 and 1/2 cups",
+       "whereToFind": "Pantry or produce"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1 cup",
+       "whereToFind": "Pantry or international aisle"
+      },
+      {
+       "item": "Water",
+       "amount": "1 and 1/2 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh thyme sprigs",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, sliced in coins",
+       "amount": "4 slices",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Rice and peas is the steady side that makes a plate feel like a meal. Coconut milk makes the rice soft and rich, thyme perfumes the whole pot, and the beans turn it into something that can nearly stand on its own.",
+   "origin": "Rice and peas is a Jamaican Sunday table staple, and recipe 108 in this book tells its story. This version keeps the coconut and thyme heart of the dish and softens the seasoning so it can sit beside the gentlest mains in this collection.",
+   "technique": "• **Rinse the rice.** Rinsing washes off loose starch, and the grains cook up separate and fluffy instead of sticky.\n• **Ginger coins come out at the end.** Big slices give flavor during cooking and lift right out before serving, so nobody bites into a piece.\n• **Rest with the lid on.** Ten minutes off the heat, lid closed, finishes the rice in its own steam.",
+   "method": "1. Put the rice, beans, coconut milk, water, thyme, ginger coins, infused oil, and salt in a pot with a tight lid. Stir once.\n2. Bring to a gentle boil over medium heat.\n3. Lower the heat to the smallest flame. Cover and cook 18 minutes. Do not lift the lid.\n4. Take the pot off the heat and rest, covered, 10 minutes.\n5. Lift out the thyme stems and ginger coins. Fluff the rice with a fork and serve.",
+   "notes": "This is the reflux friendly version of recipe 108, Rice and Peas, and the original stays in the book as written.\n\nReflux friendly because the pot is seasoned with thyme and ginger, the garlic arrives only through infused oil, the coconut milk is light and modest, and there are no sharp or hot seasonings in the pot.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 3 days in the fridge. Add a spoonful of water when you warm them so the rice stays soft.",
+   "goes": [
+    {
+     "n": 165,
+     "label": "Chicken Shawarma, Reflux Friendly"
+    }
+   ],
+   "cat": "Sides",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 173,
+   "title": "Golden Lentil Stew, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "Adapted from recipe 60, Misr Wot, which stays in the book as written. This reflux friendly version keeps the silky red lentils and the slow cooked comfort, and replaces the hot spice blend with fresh ginger and turmeric, so the stew is golden instead of fiery.",
+   "img": "/assets/cookbook/dish-173.svg",
+   "alt": "Illustration of a bowl of golden lentil stew with cilantro on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Red lentils, rinsed",
+       "amount": "1 and 1/2 cups",
+       "whereToFind": "Pantry or international aisle"
+      },
+      {
+       "item": "Onion infused oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Carrot, chopped small",
+       "amount": "1 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Water or plain light broth",
+       "amount": "4 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Red lentils cook down into their own sauce, soft and golden and filling. Ginger and turmeric give this stew its warmth, the carrot melts in for sweetness, and cilantro at the end keeps it tasting alive.",
+   "origin": "Misr Wot, at recipe 60 in this book, is the Ethiopian red lentil stew loved for its deep, hot berbere flavor. This version honors the lentils and the slow cooking, and takes the flavor in a golden, gentle direction instead.",
+   "technique": "• **Red lentils need no soaking.** They cook in about 25 minutes and fall apart into a thick stew on their own. Yellow or brown lentils will not do the same job.\n• **Stir near the end.** Lentils settle and can catch on the bottom as they thicken. A stir every few minutes in the last stretch keeps the pot safe.\n• **Salt at the end.** Salting after the lentils are soft keeps their texture tender.",
+   "method": "1. Warm the infused oil in a deep pot over medium heat. Add the ginger, turmeric, and cumin and stir 30 seconds.\n2. Add the carrot and stir 2 minutes.\n3. Add the lentils and the water or broth. Bring to a gentle boil.\n4. Lower the heat and simmer 22 to 25 minutes, stirring now and then near the end, until the lentils have fallen apart and the stew is thick.\n5. Stir in salt to taste. Rest 5 minutes.\n6. Serve in bowls with the cilantro scattered on top, with rice or soft flatbread alongside.",
+   "notes": "This is the reflux friendly version of recipe 60, Misr Wot, and the original stays in the book as written.\n\nReflux friendly because the hot spice blend of the original is replaced by ginger and turmeric, the onion arrives only through infused oil, and the lentils cook slowly in water with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 4 days in the fridge and thicken as they sit. Add a splash of water when you warm them.",
+   "goes": [
+    {
+     "n": 172,
+     "label": "Rice and Peas, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 174,
+   "title": "Soup Joumou, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of Soup Joumou at recipe 92, which stays in the book as written. This version keeps the golden squash soup, the tender beef, and the celebration feeling, and seasons the pot with thyme and ginger only.",
+   "img": "/assets/cookbook/dish-174.svg",
+   "alt": "Illustration of a golden squash soup with beef and vegetables in a wide bowl",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Lean beef stew meat, cut small",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Winter squash or pumpkin, peeled and cubed",
+       "amount": "4 cups",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Carrots, cut in coins",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Potatoes, peeled and cubed",
+       "amount": "2 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Cabbage, chopped in ribbons",
+       "amount": "2 cups",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh thyme sprigs",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, sliced in coins",
+       "amount": "4 slices",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Water or plain light broth",
+       "amount": "8 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Soup Joumou is a celebration in a bowl, golden with squash and full of good things. This version keeps the beef, the vegetables, and the slow simmer, so the soup still feels like an occasion.",
+   "origin": "Soup Joumou is the soup of Haitian independence, eaten on the first day of the year as a symbol of freedom. Recipe 92 in this book tells that history in full. This version keeps the soup and its meaning, and softens the seasoning for sensitive stomachs.",
+   "technique": "• **Blend part of the squash.** Blend about a third of the cooked squash with some broth and stir it back in. The soup turns golden and thick while the rest of the vegetables stay in pieces.\n• **Beef needs the full simmer.** Lean stew meat turns tender with time. Give it the full cooking time and it will reward you.\n• **Ginger coins come out at the end.** They flavor the pot during the long simmer and lift right out before serving.",
+   "method": "1. Put the beef, water or broth, thyme, ginger coins, infused oil, and a pinch of salt in a big pot. Bring to a gentle boil, then lower the heat and simmer 45 minutes.\n2. Add the squash and carrots. Simmer 20 minutes, until the squash is very soft.\n3. Lift out about a third of the squash with a slotted spoon. Blend it smooth with a ladle of broth and stir it back into the pot.\n4. Add the potatoes and cabbage. Simmer 15 to 20 minutes, until everything is tender.\n5. Lift out the thyme stems and ginger coins. Taste for salt, rest 10 minutes, and serve in wide bowls.",
+   "notes": "This is the reflux friendly version of recipe 92, Soup Joumou, and the original stays in the book as written.\n\nReflux friendly because the pot is seasoned with thyme and ginger, the garlic arrives only through infused oil, the beef is lean, and the long slow simmer builds the flavor with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nThis soup keeps 3 days in the fridge and freezes well. It is a good one to make on a quiet afternoon and eat early and unhurried.",
+   "goes": [
+    {
+     "n": 175,
+     "label": "Rice and Beans, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 175,
+   "title": "Rice and Beans, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "The reflux friendly version of Diri Kole ak Pwa at recipe 95, which stays in the book as written. This version keeps the beans cooked right into the rice, with thyme, ginger, and infused oil doing the seasoning work.",
+   "img": "/assets/cookbook/dish-175.svg",
+   "alt": "Illustration of a pot of rice and beans with thyme sprigs on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Long grain white rice, rinsed",
+       "amount": "2 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Cooked red kidney beans with their cooking liquid",
+       "amount": "2 cups",
+       "whereToFind": "Pantry or produce"
+      },
+      {
+       "item": "Water",
+       "amount": "2 and 1/2 cups, plus more as needed",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1/2 cup",
+       "whereToFind": "Pantry or international aisle"
+      },
+      {
+       "item": "Fresh thyme sprigs",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, sliced in coins",
+       "amount": "3 slices",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Onion infused oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Beans cooked into rice make the rice taste like more than rice. The grains take on the bean cooking liquid, the coconut milk softens everything, and thyme runs through the pot like a quiet thread.",
+   "origin": "Diri Kole ak Pwa is a Haitian everyday staple, rice and beans cooked together in one pot, and recipe 95 in this book tells its story. This version keeps the one pot method and softens the seasoning for the evenings when gentle matters most.",
+   "technique": "• **Bean liquid is flavor.** Use the liquid the beans cooked in as part of the pot liquid. It colors the rice and carries the bean flavor into every grain.\n• **Liquid level matters.** The liquid should stand about an inch above the rice and beans. Add a splash of water if your bean liquid runs short.\n• **Rest with the lid on.** Ten minutes off the heat finishes the pot in its own steam and keeps the bottom from scorching.",
+   "method": "1. Warm the infused oil in a pot with a tight lid over medium heat. Add the ginger coins and stir 30 seconds.\n2. Add the beans with their liquid, the water, coconut milk, thyme, and salt. Bring to a gentle boil.\n3. Stir in the rice. Lower the heat to the smallest flame, cover, and cook 18 minutes. Do not lift the lid.\n4. Take the pot off the heat and rest, covered, 10 minutes.\n5. Lift out the thyme stems and ginger coins. Fluff with a fork and serve.",
+   "notes": "This is the reflux friendly version of recipe 95, Diri Kole ak Pwa, Rice and Beans, and the original stays in the book as written.\n\nReflux friendly because the pot is seasoned with thyme and ginger, the onion arrives only through infused oil, the coconut milk is light and modest, and there are no sharp or hot seasonings in the pot.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 3 days in the fridge and make a fine, gentle lunch the next day with a cooked egg or a piece of baked chicken.",
+   "goes": [
+    {
+     "n": 174,
+     "label": "Soup Joumou, Reflux Friendly"
+    }
+   ],
+   "cat": "Sides",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 176,
+   "title": "Ginger Turmeric Chicken Soup",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new soup written for this collection. Clear golden broth, tender chicken, and plenty of fresh ginger, simmered slowly so the flavor tastes long cooked even though the seasoning list is short.",
+   "img": "/assets/cookbook/dish-176.svg",
+   "alt": "Illustration of a bowl of golden chicken soup with carrots and parsley",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Carrots, cut in coins",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Celery stalks, sliced",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, sliced in coins",
+       "amount": "6 slices",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Water or plain light broth",
+       "amount": "8 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Small pasta or plain rice",
+       "amount": "1 cup, optional",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the soup for the days when only soup will do. The broth is clear and golden, the ginger is generous, and the chicken poaches in the pot so it stays soft enough to cut with a spoon.",
+   "origin": "Ginger chicken soups appear in home kitchens all over the world wherever someone needs feeding back to strength. This one is written new for this collection, in that same spirit, with slow cooking doing the work that strong seasoning usually does.",
+   "technique": "• **Poach the chicken whole.** Whole breasts poached in the broth stay tender. Shred or slice them after cooking, never before.\n• **Skim for a clear broth.** A spoon across the top in the first 15 minutes lifts off the foam and keeps the broth clear and golden.\n• **Ginger coins come out at the end.** They give their flavor to the pot during the simmer and lift right out before serving.",
+   "method": "1. Put the water or broth, ginger coins, turmeric, and a pinch of salt in a big pot. Bring to a gentle boil.\n2. Add the whole chicken breasts. Lower the heat and simmer gently 20 minutes, skimming the top now and then. Do not let it boil hard.\n3. Lift the chicken out. Add the carrots and celery to the pot and simmer 12 to 15 minutes, until tender.\n4. If you are using pasta or rice, cook it in the soup during the last 10 minutes.\n5. Slice or shred the chicken and return it to the pot. Warm 2 minutes.\n6. Lift out the ginger coins. Stir in the parsley, taste for salt, and serve in warm bowls.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the flavor is built from fresh ginger, turmeric, and slow poaching, the chicken is lean and skinless, and the broth is light with no sharp or hot seasonings and almost no fat.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. Warm small bowls through the afternoon and early evening often sit easier than one large late meal.\n\nThis soup keeps 3 days in the fridge. On the hardest days, a small warm bowl of just the broth and a little chicken is a kind place to start.",
+   "goes": [
+    {
+     "n": 180,
+     "label": "Ginger Chicken Rice Porridge"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 177,
+   "title": "Baked Turkey Herb Meatballs with Pasta and Blended Vegetable Sauce",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new recipe written for this collection, for Ezra. Lean turkey meatballs baked in the oven, plain pasta he loves, and a smooth broth and carrot based sauce with every vegetable blended in, so there are no visible pieces and no red sauce at all.",
+   "img": "/assets/cookbook/dish-177.svg",
+   "alt": "Illustration of turkey meatballs with pasta and a smooth golden vegetable sauce",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ground turkey, lean",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Plain fine breadcrumbs",
+       "amount": "1/2 cup",
+       "whereToFind": "Bakery or bread aisle"
+      },
+      {
+       "item": "Egg",
+       "amount": "1",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "3 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Pasta of choice",
+       "amount": "12 ounces",
+       "whereToFind": "Pantry or pasta aisle"
+      },
+      {
+       "item": "Carrots, chopped small",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Zucchini, chopped small",
+       "amount": "1 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Winter squash, peeled and cubed",
+       "amount": "2 cups",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Plain light broth",
+       "amount": "2 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1/2 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Meatballs and pasta, made completely gentle. The sauce looks like a smooth golden sauce and tastes sweet from carrots and squash, and every vegetable in it is blended until no pieces can be seen or found.",
+   "origin": "Meatballs with pasta is a table where kids and grown ups meet happily. This version is written new for this collection, with Ezra at the center of it: pasta as the anchor, tender baked meatballs, and a sauce that carries its vegetables invisibly.",
+   "technique": "• **Blend the sauce very smooth.** Cook the vegetables until they are completely soft, then blend long enough that the sauce pours like a cream sauce. Check it with a spoon. No pieces should remain.\n• **A little pasta water silks the sauce.** A splash of the starchy water helps the blended sauce coat the pasta instead of pooling under it.\n• **Small meatballs cook evenly.** Roll them all about the size of a walnut, and they will bake through at the same time.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment.\n2. Stir the turkey, breadcrumbs, egg, parsley, and a pinch of salt together gently. Roll into walnut size balls and line them up on the pan.\n3. Bake 16 to 18 minutes, until cooked through and lightly golden.\n4. While the meatballs bake, simmer the carrots, zucchini, and squash in the broth 12 to 15 minutes, until completely soft.\n5. Blend the vegetables and broth with the infused oil and turmeric until perfectly smooth. This is the sauce. Warm it in a wide pan.\n6. Cook the pasta in well salted water until just tender. Drain, saving a mug of the pasta water.\n7. Toss the pasta in the sauce, adding pasta water a splash at a time until it coats well. Serve in bowls with the meatballs on top.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the sauce is built from broth and carrots with every vegetable blended smooth and no red sauce base, the meatballs are lean turkey baked with modest oil, and the seasoning is parsley and turmeric with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nFor Ezra, keep his serving simple: pasta, sauce, and meatballs, nothing extra on top. The sauce freezes well in small portions for an easy pasta night later.",
+   "goes": [
+    {
+     "n": 168,
+     "label": "Herb Shrimp Pasta, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 178,
+   "title": "Fennel Herb Baked Chicken with Sweet Potato",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new recipe written for this collection. Chicken baked with fennel and sweet potato in one pan, seasoned with fennel seed, rosemary, and thyme. It is diabetic friendly as well, with a carb note for Alisa below.",
+   "img": "/assets/cookbook/dish-178.svg",
+   "alt": "Illustration of baked chicken with fennel wedges and sweet potato on a sheet pan",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken thighs or breasts",
+       "amount": "1 and 1/2 pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Sweet potatoes, peeled and cut in wedges",
+       "amount": "2 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fennel bulb, cut in wedges",
+       "amount": "1 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fennel seed",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh rosemary leaves, chopped",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh thyme leaves",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Fennel is the quiet star here. The bulb roasts soft and sweet, the seed gives the chicken a gentle, almost sweet spice flavor, and sweet potato rounds the pan out with color and comfort.",
+   "origin": "Fennel has flavored Mediterranean home cooking for centuries, valued as much for how kindly it sits as for its taste. This pan is written new for this collection, built around that kindness, with rosemary and thyme from the same garden tradition.",
+   "technique": "• **Cut the fennel in wedges with the core on.** A sliver of core in each wedge holds the layers together while it roasts.\n• **Sweet potato wedges need a head start.** They take longer than the chicken pieces. Give them 10 minutes alone in the oven first.\n• **Crush the fennel seed.** A quick crush with the flat of a knife wakes the seed up before it goes on the chicken.",
+   "method": "1. Heat the oven to 400 degrees. Line a big sheet pan with parchment.\n2. Toss the sweet potato and fennel wedges with 1 tablespoon of the olive oil and a pinch of salt. Spread them on the pan and roast 10 minutes.\n3. Rub the chicken with the rest of the olive oil, the crushed fennel seed, rosemary, thyme, ginger, and a pinch of salt.\n4. Add the chicken to the pan in one layer, among the vegetables.\n5. Roast 20 to 25 minutes more, until the chicken is cooked through and the vegetables are tender and golden at the edges.\n6. Rest 5 minutes and serve straight from the pan.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the flavor comes from fennel, rosemary, thyme, and ginger, the chicken is skinless, and the roasting uses modest oil with no sharp or hot seasonings anywhere in the pan.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nCarb note, for Alisa and for planning only: about 22 grams of carbohydrate per serving, nearly all of it from the sweet potato. A smaller wedge portion brings that down. There is no added sugar in this recipe. These notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.",
+   "goes": [
+    {
+     "n": 161,
+     "label": "Seasoned Chicken Plate with Cauliflower Rice and Greens, Reflux Friendly"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 179,
+   "title": "Baked Cod with Herb Oil and Rice",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new recipe written for this collection. Mild cod baked under a blanket of herb oil, served with plain rice and green beans. Light, clean, and quick enough for a weeknight.",
+   "img": "/assets/cookbook/dish-179.svg",
+   "alt": "Illustration of a baked cod fillet with herb oil, rice, and green beans on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cod fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter or freezer case"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "1/4 cup",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh basil, chopped fine",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger, grated very fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh green beans, ends trimmed",
+       "amount": "1 pound",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Cooked plain rice, for serving",
+       "amount": "3 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Cod is the mildest fish at the counter, flaky and clean tasting, which makes it perfect for an herb oil with a strong personality. The oil is stirred together raw and warmed only by the fish, so the herbs stay bright green.",
+   "origin": "Baked white fish with herb oil is simple coastal home cooking, the kind built on good fish and whatever herbs are growing. This version is written new for this collection, with ginger folded into the herb oil for warmth.",
+   "technique": "• **Herb oil is made first.** Stir the oil, herbs, and ginger together and let it sit while the fish bakes. The flavors marry before they ever meet the heat.\n• **Cod tells you when it is done.** The flakes separate under gentle pressure and the center turns opaque. That takes 10 to 12 minutes for most fillets.\n• **Beans roast on the same pan.** Put the beans around the fish and one pan does the whole supper.",
+   "method": "1. Heat the oven to 400 degrees. Line a big sheet pan with parchment.\n2. Stir the olive oil, parsley, basil, ginger, and a pinch of salt together in a small bowl. Set the herb oil aside.\n3. Toss the green beans with a drizzle of the herb oil and spread them on the pan.\n4. Lay the cod on top of the beans. Spoon half the herb oil over the fish.\n5. Bake 10 to 12 minutes, until the cod flakes and the beans are tender.\n6. Serve the fish and beans over plain rice, with the rest of the herb oil spooned over everything.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because cod is a mild and lean fish, the flavor is fresh herbs and a little ginger in olive oil, and the cooking is gentle baking with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 1 day in the fridge. Warm them gently in a low oven so the fish stays tender.",
+   "goes": [
+    {
+     "n": 162,
+     "label": "Ginger Herb Shrimp and Zucchini Skillet"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 180,
+   "title": "Ginger Chicken Rice Porridge",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new recipe written for this collection, for bad reflux days. Rice cooked down soft in ginger broth with tender chicken, in the style of congee. Very gentle, warm, and plain in the best way.",
+   "img": "/assets/cookbook/dish-180.svg",
+   "alt": "Illustration of a bowl of soft ginger chicken rice porridge with parsley",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Long grain white rice, rinsed",
+       "amount": "3/4 cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Boneless skinless chicken breast",
+       "amount": "1 piece, about 8 ounces",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Fresh ginger, sliced in coins",
+       "amount": "6 slices, plus 1 tablespoon grated fine",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Water or plain light broth",
+       "amount": "8 cups",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley or cilantro, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Porridge is what rice becomes when you give it time and plenty of water: soft, silky, and easy to eat a spoonful at a time. Ginger runs all through it, and the chicken poaches in the pot until it can be shredded with a spoon.",
+   "origin": "Rice porridge in this style is called congee across China and jook in Cantonese home cooking, where it is the food of comfort and recovery. This version is written new for this collection, kept very plain on purpose, for the days when gentle matters most.",
+   "technique": "• **The ratio is the recipe.** Plenty of water to rice, about ten parts water to one part rice, is what turns rice into porridge. Measure loosely and add water if it thickens too far.\n• **Stir now and then.** Rice settles as it breaks down. A stir every 10 minutes keeps the bottom of the pot safe.\n• **Thickness is a choice.** Serve it loose and brothy on the hardest days, or let it cook a little longer for a thicker, softer bowl.",
+   "method": "1. Put the rice, water or broth, ginger coins, and a pinch of salt in a big pot. Bring to a gentle boil.\n2. Lower the heat to a slow simmer, partly covered. Cook 45 minutes, stirring now and then, until the rice has broken down and the pot looks silky.\n3. Add the whole chicken breast and simmer 15 minutes more, until the chicken is cooked through.\n4. Lift the chicken out, shred it with two forks, and stir it back in with the grated ginger.\n5. Lift out the ginger coins. Taste for salt.\n6. Serve in small warm bowls with a little parsley or cilantro on top.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the rice cooks down completely soft, the ginger flavor is gentle because most of it cooks in coins that come out, the chicken is lean and poached, and there is almost no fat and no sharp or hot seasonings in the bowl.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. On bad days, small bowls earlier in the day and early evening sit far easier than a full meal late.\n\nThis porridge keeps 3 days in the fridge and thickens as it sits. Add water when you warm it, a little at a time, until it pours like soup again. Small warm bowls, eaten slowly and early, are the kindest way to serve it.",
+   "goes": [
+    {
+     "n": 176,
+     "label": "Ginger Turmeric Chicken Soup"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 181,
+   "title": "Herb Roasted Chicken and Root Vegetables",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new one pan recipe written for this collection. Chicken roasts over carrots, parsnips, and sweet potato with rosemary and thyme, and the vegetables catch the pan juices as everything cooks.",
+   "img": "/assets/cookbook/dish-181.svg",
+   "alt": "Illustration of roasted chicken pieces with root vegetables on a sheet pan",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken thighs, fat trimmed",
+       "amount": "1 and 1/2 pounds",
+       "whereToFind": "Meat counter"
+      },
+      {
+       "item": "Carrots, cut in thick coins",
+       "amount": "3 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Parsnips, peeled and cut in chunks",
+       "amount": "2 medium",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sweet potato, peeled and cut in chunks",
+       "amount": "1 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh rosemary leaves, chopped",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh thyme leaves",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "One pan, one oven, and supper is handled. Root vegetables roast sweet and soft under the chicken, the herbs perfume the whole pan, and there is almost nothing to wash at the end.",
+   "origin": "Roasting meat over vegetables is one of the oldest home cooking arrangements there is, because the vegetables season themselves in the pan juices. This version is written new for this collection, with the herb path kept gentle from start to finish.",
+   "technique": "• **Chunks of a size.** Cut the vegetables in pieces about the same size and they will finish together. Small pieces burn while big ones stay hard.\n• **Chicken on top.** The chicken roasts above the vegetables, and its juices season the pan as they drip down.\n• **Rest the pan.** Five minutes out of the oven lets the juices settle back into the chicken before serving.",
+   "method": "1. Heat the oven to 400 degrees. Line a big sheet pan with parchment.\n2. Toss the carrots, parsnips, and sweet potato with 1 tablespoon of the infused oil and a pinch of salt. Spread them on the pan.\n3. Rub the chicken with the rest of the infused oil, the rosemary, thyme, ginger, and a pinch of salt.\n4. Lay the chicken on top of the vegetables in one layer.\n5. Roast 30 to 35 minutes, until the chicken is cooked through and the vegetables are tender and golden at the edges.\n6. Rest 5 minutes and serve straight from the pan.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the flavor comes from rosemary, thyme, and ginger with slow roasting, the garlic arrives only through infused oil, the chicken is skinless and trimmed, and the oil is modest with no sharp or hot seasonings.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. This one fits best earlier in the evening, so supper stays light and settled before bed.\n\nLeftovers keep 3 days in the fridge and make an easy, gentle lunch. This pan also welcomes turnips or squash in place of the parsnips.",
+   "goes": [
+    {
+     "n": 178,
+     "label": "Fennel Herb Baked Chicken with Sweet Potato"
+    }
+   ],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 182,
+   "title": "Warm Turmeric Oat Milk Drink",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new evening drink written for this collection. Warm oat milk with turmeric and ginger, golden and soothing, with nothing sharp in the cup and nothing to keep anybody awake.",
+   "img": "/assets/cookbook/dish-182.svg",
+   "alt": "Illustration of a warm golden turmeric oat milk drink in a mug with steam",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Oat milk",
+       "amount": "2 cups",
+       "whereToFind": "Dairy case"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fresh ginger, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 tiny pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the warm cup for the end of the day, golden from turmeric and gently warm from ginger. It tastes like a quiet ritual and it will not keep anybody awake.",
+   "origin": "Warm spiced milk drinks have a long history in South Asian home kitchens, where turmeric milk is the classic cup for rest and recovery. This version is written new for this collection, made with oat milk and kept completely gentle.",
+   "technique": "• **Warm it, do not boil it.** Oat milk can split and turn grainy at a hard boil. Keep the heat low and take the pot off as soon as steam rises.\n• **Whisk as it warms.** Turmeric settles. A steady whisk keeps the color even and the cup smooth.\n• **Strain if you like it silky.** Pouring the drink through a small strainer catches the ginger fibers for the smoothest cup.",
+   "method": "1. Put the oat milk, turmeric, ginger, and salt in a small pot.\n2. Warm over low heat, whisking often, 4 to 5 minutes, until steaming and golden. Do not let it boil.\n3. Take the pot off the heat and rest 1 minute.\n4. Pour into mugs, straining if you like, and serve warm.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the cup holds nothing sharp or hot and nothing to keep anybody awake, the flavor is turmeric and gentle ginger in warm oat milk, and it is made to be sipped slowly.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. As an evening cup, it fits best a little while after supper rather than right before lying down.\n\nThere is no added sugar in this drink. If a touch of sweetness is wanted on a good day, the smallest spoon of honey can be stirred in at the table, by choice, one cup at a time.",
+   "goes": [
+    {
+     "n": 183,
+     "label": "Baked Pear and Oat Crumble"
+    }
+   ],
+   "cat": "Drinks",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 183,
+   "title": "Baked Pear and Oat Crumble",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new dessert written for this collection. Soft baked pears under a golden oat crumble, sweet from the fruit itself, with warm ginger in the topping and no added sugar needed.",
+   "img": "/assets/cookbook/dish-183.svg",
+   "alt": "Illustration of baked pear and oat crumble in a small baking dish",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe pears, peeled, halved, and cored",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Rolled oats",
+       "amount": "1 cup",
+       "whereToFind": "Pantry or cereal aisle"
+      },
+      {
+       "item": "Oat flour or plain flour",
+       "amount": "1/4 cup",
+       "whereToFind": "Pantry or baking aisle"
+      },
+      {
+       "item": "Light butter or coconut oil, melted",
+       "amount": "3 tablespoons",
+       "whereToFind": "Dairy case or pantry"
+      },
+      {
+       "item": "Fresh ginger, grated very fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 small pinch",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Water",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Dessert stays at the table. Pears bake down soft and honeyed all on their own, and the oat crumble on top turns golden and crisp at the edges, with ginger keeping the whole dish awake.",
+   "origin": "Fruit crumbles come from British home baking, a thrifty way to turn orchard fruit into pudding with a rubble of flour, fat, and oats. This version is written new for this collection, built on pears, which bake sweet without help and sit kindly.",
+   "technique": "• **Ripe pears do the sweetening.** Choose pears that give a little when pressed. Ripe fruit bakes soft and sweet, so no added sugar is needed in this dish.\n• **Rub the crumble by hand.** Work the melted butter or oil into the oats and flour with your fingers until it looks like coarse crumbs. Big crumbs bake up the best.\n• **Rest before serving.** Ten minutes out of the oven lets the pear juices thicken so the crumble stays crisp on top.",
+   "method": "1. Heat the oven to 375 degrees. Lay the pear halves cut side up in a small baking dish and add the water.\n2. Stir the oats, flour, ginger, and salt together. Pour in the melted butter or oil and rub the mix with your fingers until it forms coarse crumbs.\n3. Scatter the crumble evenly over the pears.\n4. Bake 28 to 32 minutes, until the pears are completely soft and the crumble is golden.\n5. Rest 10 minutes and serve warm, in small bowls.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because the sweetness comes from ripe pears alone with no added sugar, there is nothing sharp or rich and heavy in the dish, the fat is modest, and the flavor is gentle ginger and baked fruit.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. As a dessert, a small bowl earlier in the evening, after an early supper, sits easiest.\n\nThere is no added sugar in this recipe. Leftovers keep 2 days in the fridge and are good cold for breakfast with a spoonful of plain yogurt.",
+   "goes": [
+    {
+     "n": 182,
+     "label": "Warm Turmeric Oat Milk Drink"
+    }
+   ],
+   "cat": "Desserts",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 184,
+   "title": "Reflux Friendly Kitchen Guide",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A new guide written for this collection. The plain rules behind every recipe in the Acid reflux friendly group, how flavor gets built without triggers, and the portion and timing habits that make these meals sit easy.",
+   "img": "/assets/cookbook/dish-184.svg",
+   "alt": "Illustration of a kitchen counter with fresh ginger, herbs, turmeric, and a bottle of infused oil",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 bottle",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Onion infused oil",
+       "amount": "1 bottle",
+       "whereToFind": "Pantry or oil aisle"
+      },
+      {
+       "item": "Fresh ginger root",
+       "amount": "1 hand",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 jar",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Fennel seed",
+       "amount": "1 small jar",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 small jar",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "1 bottle",
+       "whereToFind": "Pantry or sauce aisle"
+      },
+      {
+       "item": "Fresh soft herbs, parsley, cilantro, and basil",
+       "amount": "1 bunch each",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Dried thyme and rosemary",
+       "amount": "1 small jar each",
+       "whereToFind": "Spice aisle"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This guide is the whole collection on one page. Keep these few flavor builders in the kitchen and almost any plain protein or vegetable can become a reflux friendly meal, because the flavor system stays the same even when the dish changes.",
+   "origin": "This guide was written new for this collection, in Nikki kitchen, after the reflux friendly adaptations of family favorites showed a pattern: the meals that sat easiest all built flavor the same few ways, and all skipped the same few things.",
+   "technique": "• **Flavor comes from a short list.** Fresh or ground ginger, turmeric, basil, parsley, cilantro, fennel seed or bulb, thyme, rosemary, a little cumin, coconut aminos, and salt. Herbs can be generous. Slow cooking does the rest.\n• **Infused oils carry the allium flavor.** Garlic and onion appear only in small cooked amounts, or as garlic infused oil and onion infused oil, which give the flavor without the pieces. Making your own: warm 1 cup of olive oil with 4 crushed garlic cloves or half an onion, sliced, on the lowest heat 20 minutes, never letting it bubble hard. Strain out every piece, bottle the oil, keep it in the fridge, and use it within a week.\n• **What stays out, and why it matters less than you fear.** No red sauce bases, nothing sharp or acidic as a seasoning, no hot or sharp spices, no rich and heavy fats, nothing cooked in deep hot oil, and no evening cups that keep anybody awake. The flavor list above is wide enough that plates still taste like themselves.",
+   "method": "1. Start with a lean protein or a gentle vegetable base. Skinless chicken, lean fish, shrimp, turkey, lentils, beans, and eggs all take this flavor system well.\n2. Choose two or three flavor builders from the list. Ginger and turmeric together, or rosemary and thyme, or fennel and parsley. Two or three at a time keeps the plate clear and balanced.\n3. Cook gently. Bake, roast, simmer, steam, poach, or grill gently, with modest oil. Slow cooking builds the deep flavor that strong seasoning usually provides.\n4. Keep portions moderate. A comfortable plate, eaten slowly, sits easier than a large one. Seconds can wait 20 minutes to see whether the first plate was enough.\n5. Mind the timing. These meals fit best earlier in the evening. Finish eating at least 3 hours before lying down, and stay sitting or standing upright after a meal rather than stretching out.\n6. Finish with fresh herbs. A handful of parsley, cilantro, or basil at the end makes a gentle plate taste bright and finished, with nothing sharp required.",
+   "notes": "This is a new recipe written for the Acid reflux friendly collection.\n\nReflux friendly because this guide gathers the rules the whole collection cooks by, in plain words, so any future recipe can be adapted the same way.\n\nPortion note: keep portions moderate, eat slowly, and stop at comfortable and full rather than stuffed. Earlier eating is the single kindest timing habit in this guide.\n\nThese notes are general kitchen information, not medical advice. Bodies differ, and personal triggers differ too. Keep note of which gentle meals sit best for you, and bring that list to your own care team.",
+   "goes": [
+    {
+     "n": 160,
+     "label": "Herb Baked Salmon with Green Beans, Reflux Friendly"
+    },
+    {
+     "n": 176,
+     "label": "Ginger Turmeric Chicken Soup"
+    }
+   ],
+   "cat": "Guides & Basics",
+   "grp": "plain-Acid reflux friendly",
    "own": false
   }
  ]
