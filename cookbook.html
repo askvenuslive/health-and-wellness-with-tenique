@@ -5,8 +5,8 @@
 <title>Cooking with Tenique</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f7f5ee;color:#203c32;font:16px system-ui}
-header{background:#183b30;color:#f3e3bd;padding:45px 6%}
+body{margin:0;background:#fff8ec;color:#203c32;font:16px system-ui}
+header{background:radial-gradient(circle at 12% 20%,#ffd16666 0 90px,transparent 91px),radial-gradient(circle at 88% 12%,#ffffff2e 0 60px,transparent 61px),radial-gradient(circle at 78% 88%,#ffd16640 0 110px,transparent 111px),#0f766e;color:#fff7e0;padding:38px 6%}
 h1{font:clamp(30px,5vw,52px) Georgia;margin:8px 0}
 header p{color:#e0e9dd}
 header nav a,main nav a{color:#245340}
@@ -41,17 +41,48 @@ details.groupfold>summary::-webkit-details-marker{display:none}
 details.groupfold>summary .n{font-family:system-ui;font-size:14px;color:#52735f;font-weight:400}
 table{border-collapse:collapse;width:100%;font-size:14px}
 td,th{border-bottom:1px solid #e0e3d8;padding:5px 6px;text-align:left;vertical-align:top}
+
+.hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.hero .photos{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.hero img.real{width:210px;height:210px;object-fit:cover;border-radius:50% 46% 52% 48%/48% 52% 46% 54%;border:5px solid #ffd166;box-shadow:0 8px 24px #00000038;transform:rotate(-2deg)}
+.hero img.toon{width:170px;height:170px;object-fit:cover;border-radius:24px;border:5px solid #fff7e0;box-shadow:0 8px 24px #00000030;transform:rotate(2.5deg)}
+.hero .welcome{flex:1;min-width:min(100%,300px)}
+.hero .welcome p{color:#fff7e0;font-size:18px;max-width:560px}
+.mark{display:inline-block;background:#ffd166;color:#134e4a;border-radius:999px;padding:5px 14px;font-weight:700;letter-spacing:.4px}
+.funheads{font-family:"Comic Sans MS","Segoe Print",Georgia,cursive}
+.favs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:16px;margin:14px 0 6px}
+.fav{background:#fff;border:3px solid #ffd166;border-radius:18px;padding:10px;text-align:center;box-shadow:0 4px 14px #203c3214;cursor:pointer}
+.fav:nth-child(odd){transform:rotate(-1deg)}
+.fav:nth-child(even){transform:rotate(1deg)}
+.fav img{width:100%;height:130px;object-fit:cover;border-radius:12px}
+.fav strong{display:block;margin-top:8px;color:#0f766e}
+.fav small{color:#203c32}
+.banner{background:#fff3cf;border:3px dashed #0f766e;border-radius:18px;padding:16px 20px;margin:18px 0}
+.banner a{color:#0f766e;font-weight:700}
+.flag{background:#0f766e;color:#ffd166}
+article{border-top:6px solid #ffd166}
+details.groupfold{border:2px solid #0f766e}
+@media (max-width:520px){.hero img.real{width:150px;height:150px}.hero img.toon{width:120px;height:120px}.hero .welcome p{font-size:16px}}
 footer{padding:30px;text-align:center}
 .msg{font-size:14px;color:#245340;min-height:18px}
 </style>
 <header>
-  <small style="color:#d8c395">COOKING WITH TENIQUE</small>
-  <h1>Cooking with Tenique</h1>
-  <p>Welcome to my kitchen. These are my favorite things to eat and cook, and I will keep adding as I go.</p>
-  <nav>
-    <a href="/index.html">Health and Wellness home</a>
-    <a href="/perfume.html">Perfume and Cologne 101</a>
-  </nav>
+  <div class="hero">
+    <div class="photos">
+      <img class="real" src="/assets/cookbook/tenique-navy-blazer.jpg" alt="Tenique smiling in a navy blazer">
+      <img class="toon" src="/assets/cookbook/tenique-caricature.jpg" alt="A playful caricature of Tenique as a cook, holding a gold whisk, wearing a teal apron with a gold heart">
+    </div>
+    <div class="welcome">
+      <span class="mark">♥ ★ Tenique ★ ♥</span>
+      <h1 class="funheads">Cooking with Tenique</h1>
+      <p>Welcome to my kitchen, pull up a chair and stay a while. These are my favorite things to eat and cook, the plates I make for the people I love, and I will keep adding to this book as I go. Cooking is fun here. We taste as we go, we laugh a lot, we make a little art on every plate, and everybody eats.</p>
+      <nav>
+        <a href="/index.html">Health and Wellness home</a>
+        <a href="/perfume.html">Perfume and Cologne 101</a>
+        <a href="/grocery-lists.html">Grocery lists</a>
+      </nav>
+    </div>
+  </div>
 </header>
 <main>
   <div class="notice" id="savenote">Recipes load right away. Saving edits, notes, photos, comments, and requests turns on with the full site service.</div>
@@ -59,6 +90,19 @@ footer{padding:30px;text-align:center}
   <p><input id="q" type="search" placeholder="Search recipes or places"></p>
   <p id="count"><small>Loading recipes…</small></p>
   <p><small>Tap a flag to jump to that country. Every country is folded up, tap its name to open it.</small></p>
+  <section>
+    <h2 class="funheads" style="color:#0f766e">Tenique Favorites ♥</h2>
+    <p>Start right here, friend. These are the ones I brag about, the plates people ask me for again and again. Tap one and I will take you straight to it.</p>
+    <div class="favs" id="favs"></div>
+  </section>
+
+  <section class="banner">
+    <h2 class="funheads" style="margin-top:0;color:#0f766e">Eating gentle, or counting carbs?</h2>
+    <p>I have whole collections in this book built gentle for acid reflux, measured for diabetic friendly eating, and a set that does both at once for Alisa. There is a Fully Raw collection too, all fresh and uncooked, and a Herb Hacks guide waiting in the kitchen guides. Look for those collection names as you scroll, they are folded up waiting for you. And when it is time to shop, my <a href="/grocery-lists.html">grocery lists</a> are ready, one list for each way we eat.</p>
+  </section>
+
+  <h2 class="funheads" style="color:#0f766e">The Collections</h2>
+  <p>Every collection is a little trip or a little mood. Tap a flag up top to hop to a country, or open a collection below and start tasting with your eyes.</p>
   <nav class="chooser" id="chooser"></nav>
 
   <section id="book"></section>
@@ -116,7 +160,7 @@ function recipeHtml(r) {
   var html = '<article data-title="' + esc((r.title + ' ' + (r.place || '')).toLowerCase()) + '">';
   if (r.img) html += '<img src="' + esc(r.img) + '" alt="' + esc(r.alt || r.title) + '" loading="lazy">';
   html += '<h3>' + esc(r.flag || '') + ' ' + esc(r.title) + '</h3>';
-  if (r.own) html += '<span class="flag">From my kitchen</span>';
+  if (r.own) html += '<span class="flag">♥ From my kitchen</span>';
   html += '<p><small>' + esc(r.place || '') + (r.cat ? ' · ' + esc(r.cat) : '') + '</small></p>';
   if (r.status) html += '<p><small>' + esc(r.status) + '</small></p>';
   if (r.origin) html += '<details><summary>About this dish</summary><p>' + md(r.origin) + '</p></details>';
@@ -168,6 +212,28 @@ function render(data) {
   document.getElementById('book').innerHTML = html;
   document.getElementById('chooser').innerHTML = chips;
   document.getElementById('count').innerHTML = '<small>' + shown + ' of ' + data.recipes.length + ' recipes</small>';
+  renderFavs(data);
+}
+
+
+var FAVS = [33, 12, 137, 138];
+function renderFavs(data) {
+  var box = document.getElementById('favs');
+  if (!box || !data) return;
+  var html = '';
+  FAVS.forEach(function (n) {
+    var r = (data.recipes || []).find(function (x) { return x.n === n; });
+    if (!r) return;
+    html += '<div class="fav" onclick="jumpToRecipe(' + n + ')"><img src="' + esc(r.img) + '" alt="' + esc(r.alt || r.title) + '" loading="lazy"><strong>' + esc(r.title) + '</strong><small>Tap to jump to the recipe</small></div>';
+  });
+  box.innerHTML = html;
+}
+function jumpToRecipe(n) {
+  var el = document.getElementById('recipe-' + n);
+  if (!el) return;
+  var fold = el.closest('details.groupfold');
+  if (fold) fold.open = true;
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function jumpTo(id) {

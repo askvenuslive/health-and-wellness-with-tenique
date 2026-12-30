@@ -134,6 +134,16 @@
    "key": "plain-Acid reflux friendly",
    "label": "Acid reflux friendly",
    "flag": null
+  },
+  {
+   "key": "plain-Reflux and diabetic friendly",
+   "label": "Reflux and diabetic friendly",
+   "flag": null
+  },
+  {
+   "key": "plain-Fully Raw",
+   "label": "Fully Raw",
+   "flag": null
   }
  ],
  "recipes": [
@@ -10664,7 +10674,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "My own banana pudding, built from scratch: a real stovetop vanilla custard over ladyfingers, banana and strawberry layered inside, chilled firm, then a torched sugar crust with fresh strawberries arranged over the top",
-   "img": "/assets/cookbook/dish-135.svg",
+   "img": "/assets/cookbook/dish-135.jpg",
    "alt": "Illustration of strawberry banana pudding in a glass dish, layered custard, ladyfingers, banana and strawberry inside, a golden torched crust and fresh strawberries on top",
    "shopping": [
     {
@@ -10893,7 +10903,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "The baked version of my famous pasta: the same roux based Parmesan cheese sauce with sun dried tomato pesto folded in, pasta mixed through with broccolini, covered with cheese and baked until bubbling and golden on top.",
-   "img": "/assets/cookbook/dish-137.svg",
+   "img": "/assets/cookbook/dish-137.jpg",
    "alt": "Illustration of a baked pasta dish with a golden cheese top, broccolini stems and sun dried tomatoes",
    "shopping": [
     {
@@ -10987,7 +10997,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "My salmon in the same sauce as my famous pasta: a roux based Parmesan cheese sauce with sun dried tomato pesto folded in, spooned over seared salmon, with broccolini or spinach alongside.",
-   "img": "/assets/cookbook/dish-138.svg",
+   "img": "/assets/cookbook/dish-138.jpg",
    "alt": "Illustration of a salmon fillet in a creamy pesto Parmesan sauce with broccolini and sun dried tomatoes",
    "shopping": [
     {
@@ -11081,7 +11091,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "My take on chicken and waffles, with pancakes: fluffy, sweet and creamy pancakes cooked in coconut oil only, served with crisp fried chicken wings and warm syrup poured over everything.",
-   "img": "/assets/cookbook/dish-139.svg",
+   "img": "/assets/cookbook/dish-139.jpg",
    "alt": "Illustration of a stack of fluffy pancakes beside crisp fried chicken wings",
    "shopping": [
     {
@@ -11171,7 +11181,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "Cast iron cornbread two ways. First, mine: very moist, soft like cake, kind of salty, the one I reach for. Second, the crumbly kind, still a little moist and never dry, for the people at the table who like it that way.",
-   "img": "/assets/cookbook/dish-140.svg",
+   "img": "/assets/cookbook/dish-140.jpg",
    "alt": "Illustration of golden cornbread baked in a cast iron skillet",
    "shopping": [
     {
@@ -11281,7 +11291,7 @@
    "flag": "",
    "place": "From my kitchen",
    "status": "A golden butter cake baked over caramel, pineapple rings and cherries, then flipped warm so the fruit comes out shining on top. Soft, moist and sweet with crisp caramel edges.",
-   "img": "/assets/cookbook/dish-141.svg",
+   "img": "/assets/cookbook/dish-141.jpg",
    "alt": "Illustration of a pineapple upside down cake with caramel, pineapple rings and cherries",
    "shopping": [
     {
@@ -11361,7 +11371,7 @@
    "flag": "🇺🇸",
    "place": "United States",
    "status": "Nikki version from Dec 15 and 16, 2026. Creamy like McAlister's Deli, made with what was in the house. No peppers. No corn. Two cans of marinara were the tomato base",
-   "img": "/assets/cookbook/dish-142.svg",
+   "img": "/assets/cookbook/dish-142.jpg",
    "alt": "Illustration of a bowl of creamy chicken tortilla soup with tortilla strips, melted cheese and a lime wedge",
    "shopping": [
     {
@@ -11471,7 +11481,7 @@
    "flag": "🇲🇽",
    "place": "Mexico",
    "status": "Nikki version, Dec 16, 2026. No canned chicken. This is the brothy kind served at most Mexican restaurants, kept separate from her creamy chicken tortilla soup",
-   "img": "/assets/cookbook/dish-143.svg",
+   "img": "/assets/cookbook/dish-143.jpg",
    "alt": "Illustration of a bowl of brothy sopa de tortilla with crisp tortilla strips, cheese, avocado and a lime wedge",
    "shopping": [
     {
@@ -11571,7 +11581,7 @@
    "flag": "",
    "place": "Diabetic friendly",
    "status": "A diabetic friendly plate built the simple way: rich protein, vegetables that are not starchy, bright lemon, and no added sugar anywhere.",
-   "img": "/assets/cookbook/dish-144.svg",
+   "img": "/assets/cookbook/dish-144.jpg",
    "alt": "Illustration of a baked salmon fillet with green beans and a lemon wedge on a plate",
    "shopping": [
     {
@@ -11646,7 +11656,7 @@
    "flag": "",
    "place": "Diabetic friendly",
    "status": "A diabetic friendly plate with big seasoning: juicy chicken, cauliflower rice that soaks up the pan juices, and a pile of garlicky greens.",
-   "img": "/assets/cookbook/dish-145.svg",
+   "img": "/assets/cookbook/dish-145.jpg",
    "alt": "Illustration of sliced seasoned chicken over cauliflower rice with a pile of dark greens",
    "shopping": [
     {
@@ -11731,7 +11741,7 @@
    "flag": "",
    "place": "Diabetic friendly",
    "status": "A diabetic friendly one pan dinner: lean turkey, fiber rich black beans, sweet peppers and bold seasoning, with the beans measured so the carbs stay planned, not a surprise.",
-   "img": "/assets/cookbook/dish-146.svg",
+   "img": "/assets/cookbook/dish-146.jpg",
    "alt": "Illustration of a skillet of seasoned ground turkey with black beans and bright peppers",
    "shopping": [
     {
@@ -11826,7 +11836,7 @@
    "flag": "",
    "place": "Diabetic friendly",
    "status": "A diabetic friendly skillet that tastes like a treat: plump shrimp, golden zucchini, lots of garlic and lemon, and almost no carbs to count.",
-   "img": "/assets/cookbook/dish-147.svg",
+   "img": "/assets/cookbook/dish-147.jpg",
    "alt": "Illustration of garlic shrimp with golden zucchini half moons in a skillet with lemon",
    "shopping": [
     {
@@ -11906,7 +11916,7 @@
    "flag": "",
    "place": "Under 30 minutes",
    "status": "Total time: 25 minutes, start to table. Bright lemon, plenty of garlic, and shrimp that cook while the pasta boils.",
-   "img": "/assets/cookbook/dish-148.svg",
+   "img": "/assets/cookbook/dish-148.jpg",
    "alt": "Illustration of a bowl of spaghetti with shrimp, lemon and parsley",
    "shopping": [
     {
@@ -11986,7 +11996,7 @@
    "flag": "",
    "place": "Under 30 minutes",
    "status": "Total time: 20 minutes, start to table. Fresh chicken, a bag of frozen stir fry vegetables, and a bold ginger garlic sauce.",
-   "img": "/assets/cookbook/dish-149.svg",
+   "img": "/assets/cookbook/dish-149.jpg",
    "alt": "Illustration of a wok of chicken stir fry with bright vegetables",
    "shopping": [
     {
@@ -12066,7 +12076,7 @@
    "flag": "",
    "place": "Under 30 minutes",
    "status": "Total time: 15 minutes, start to table. Crisp tortillas, melty cheese, and beans seasoned like they mean it.",
-   "img": "/assets/cookbook/dish-150.svg",
+   "img": "/assets/cookbook/dish-150.jpg",
    "alt": "Illustration of golden quesadilla triangles with a small bowl of salsa",
    "shopping": [
     {
@@ -12136,7 +12146,7 @@
    "flag": "",
    "place": "Under 30 minutes",
    "status": "Total time: 20 minutes, start to table. Eggs poached right in a bold tomato sauce, made for tearing bread and dipping.",
-   "img": "/assets/cookbook/dish-151.svg",
+   "img": "/assets/cookbook/dish-151.jpg",
    "alt": "Illustration of a skillet of eggs poached in red tomato sauce with herbs",
    "shopping": [
     {
@@ -12226,7 +12236,7 @@
    "flag": "",
    "place": "For kids",
    "status": "A first pancake recipe written for kids, step by step, with the getting ready part first. A grown up stays close for the hot pan part.",
-   "img": "/assets/cookbook/dish-152.svg",
+   "img": "/assets/cookbook/dish-152.jpg",
    "alt": "Illustration of a small stack of banana oat pancakes with banana slices on top",
    "shopping": [
     {
@@ -12321,7 +12331,7 @@
    "flag": "",
    "place": "For kids",
    "status": "A melty cheese quesadilla recipe written for kids. Mild, buttery and crisp, with the getting ready part first and clear hot pan rules.",
-   "img": "/assets/cookbook/dish-153.svg",
+   "img": "/assets/cookbook/dish-153.jpg",
    "alt": "Illustration of quesadilla triangles on a plate with a little bowl of mild salsa",
    "shopping": [
     {
@@ -12396,7 +12406,7 @@
    "flag": "",
    "place": "For kids",
    "status": "Real chicken bites with a crunchy coat, baked in the oven. Written for kids: kids do the fun breading part, grown ups do every knife and oven part.",
-   "img": "/assets/cookbook/dish-154.svg",
+   "img": "/assets/cookbook/dish-154.jpg",
    "alt": "Illustration of golden baked chicken bites on a tray with a small bowl of ketchup",
    "shopping": [
     {
@@ -12496,7 +12506,7 @@
    "flag": "",
    "place": "For kids",
    "status": "A no cooking recipe written for kids: layers of creamy yogurt, fruit and crunchy granola in a clear cup, so you can see every stripe you built.",
-   "img": "/assets/cookbook/dish-155.svg",
+   "img": "/assets/cookbook/dish-155.jpg",
    "alt": "Illustration of a clear cup layered with yogurt, berries and granola",
    "shopping": [
     {
@@ -12581,7 +12591,7 @@
    "flag": "",
    "place": "From scratch",
    "status": "Your own sourdough starter from nothing but flour and water, day by day, with feeding times and the signs that tell you it is ready to bake with.",
-   "img": "/assets/cookbook/dish-156.svg",
+   "img": "/assets/cookbook/dish-156.jpg",
    "alt": "Illustration of a glass jar of bubbly sourdough starter with a cloth cover",
    "shopping": [
     {
@@ -12631,7 +12641,7 @@
    "flag": "",
    "place": "From scratch",
    "status": "A real sourdough loaf from your own starter: crisp crust, open crumb, deep flavor, and a timeline that does most of the work while you do other things.",
-   "img": "/assets/cookbook/dish-157.svg",
+   "img": "/assets/cookbook/dish-157.jpg",
    "alt": "Illustration of a round sourdough loaf with a scored top on a wooden board",
    "shopping": [
     {
@@ -12681,7 +12691,7 @@
    "flag": "",
    "place": "From scratch",
    "status": "A soft, golden sandwich loaf from scratch with packet yeast: the everyday bread for toast, sandwiches and grilled cheese, with a full timeline.",
-   "img": "/assets/cookbook/dish-158.svg",
+   "img": "/assets/cookbook/dish-158.jpg",
    "alt": "Illustration of a sliced sandwich loaf with soft golden crust",
    "shopping": [
     {
@@ -12741,7 +12751,7 @@
    "flag": "",
    "place": "From scratch",
    "status": "The equipment guide for this section: every pot, pan and device the from scratch breads call for, what each one does, and what to buy first if you are starting from nothing.",
-   "img": "/assets/cookbook/dish-159.svg",
+   "img": "/assets/cookbook/dish-159.jpg",
    "alt": "Illustration of bread tools on a counter: a Dutch oven, loaf pan, scale, jar and bench scraper",
    "shopping": [
     {
@@ -12861,7 +12871,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the salmon and green bean plate from recipe 144. The original stays in the book as written. This version builds all of its flavor from fresh herbs, ginger, and gentle roasting, with garlic arriving only through infused oil.",
-   "img": "/assets/cookbook/dish-160.svg",
+   "img": "/assets/cookbook/dish-160.jpg",
    "alt": "Illustration of a baked salmon fillet with green beans and fresh herbs on a plate",
    "shopping": [
     {
@@ -12926,7 +12936,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the chicken plate from recipe 145. The original stays in the book as written. This version keeps the plate diabetic friendly as well, and seasons the chicken with ginger, turmeric, and herbs instead of anything sharp or hot.",
-   "img": "/assets/cookbook/dish-161.svg",
+   "img": "/assets/cookbook/dish-161.jpg",
    "alt": "Illustration of sliced seasoned chicken with cauliflower rice and cooked greens on a plate",
    "shopping": [
     {
@@ -13001,7 +13011,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "Adapted from recipe 147, Garlic Shrimp and Zucchini Skillet, which stays in the book as written. This reflux friendly version keeps the fast skillet shape, swaps the garlic to infused oil, and leans on fresh ginger and basil for flavor. It is diabetic friendly as well.",
-   "img": "/assets/cookbook/dish-162.svg",
+   "img": "/assets/cookbook/dish-162.jpg",
    "alt": "Illustration of shrimp and zucchini rounds with fresh herbs in a skillet",
    "shopping": [
     {
@@ -13071,7 +13081,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the Chicken Korma at recipe 4. The original stays in the book as written. This version keeps the creamy, gentle spirit of korma and builds its flavor slowly with ginger, turmeric, a little cumin, and cilantro.",
-   "img": "/assets/cookbook/dish-163.svg",
+   "img": "/assets/cookbook/dish-163.jpg",
    "alt": "Illustration of a bowl of creamy golden chicken korma with cilantro on top",
    "shopping": [
     {
@@ -13151,7 +13161,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A butter chicken style dish adapted from recipe 3, Butter Chicken, which stays in the book as written. This reflux friendly version keeps the creamy golden sauce and tender chicken, and builds the sauce with no red sauce base at all.",
-   "img": "/assets/cookbook/dish-164.svg",
+   "img": "/assets/cookbook/dish-164.jpg",
    "alt": "Illustration of creamy golden turmeric chicken in a bowl with rice",
    "shopping": [
     {
@@ -13231,7 +13241,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the Chicken Shawarma at recipe 8. The original stays in the book as written. This version keeps the warm spiced chicken and serves it with a mild herb yogurt sauce instead of the garlic sauce.",
-   "img": "/assets/cookbook/dish-165.svg",
+   "img": "/assets/cookbook/dish-165.jpg",
    "alt": "Illustration of sliced herb seasoned chicken in a warm flatbread with yogurt sauce",
    "shopping": [
     {
@@ -13311,7 +13321,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the fish supper at recipe 2, Tilapia Fish and Chips, which stays in the book as written. This version bakes both the fish and the potatoes, and serves a mild herb yogurt dip in place of the tartar sauce.",
-   "img": "/assets/cookbook/dish-166.svg",
+   "img": "/assets/cookbook/dish-166.jpg",
    "alt": "Illustration of baked tilapia with golden oven fries and a small bowl of herb yogurt dip",
    "shopping": [
     {
@@ -13386,7 +13396,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the fast chicken skillet at recipe 149, which stays in the book as written. This version cooks gently in the skillet with coconut aminos, fresh ginger, and herbs, and keeps every seasoning mild.",
-   "img": "/assets/cookbook/dish-167.svg",
+   "img": "/assets/cookbook/dish-167.jpg",
    "alt": "Illustration of chicken and vegetables with ginger in a wide skillet over rice",
    "shopping": [
     {
@@ -13466,7 +13476,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the shrimp spaghetti at recipe 148, which stays in the book as written. This version keeps the twirly pasta supper Ezra loves, and builds the sauce from herbs, infused oil, and sweet blended vegetables.",
-   "img": "/assets/cookbook/dish-168.svg",
+   "img": "/assets/cookbook/dish-168.jpg",
    "alt": "Illustration of a bowl of pasta with shrimp and fresh herbs",
    "shopping": [
     {
@@ -13541,7 +13551,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the chicken bites at recipe 154, which stays in the book as written. This version is written simply, for a kid cook working with a grown up, Ezra in mind, and the bites bake in the oven with gentle herb seasoning.",
-   "img": "/assets/cookbook/dish-169.svg",
+   "img": "/assets/cookbook/dish-169.jpg",
    "alt": "Illustration of golden baked chicken bites on a plate with herb yogurt dip",
    "shopping": [
     {
@@ -13611,7 +13621,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the banana oat pancakes at recipe 152, which stays in the book as written. This version keeps the kid friendly pancakes soft and sweet from banana alone, with no added sugar at all.",
-   "img": "/assets/cookbook/dish-170.svg",
+   "img": "/assets/cookbook/dish-170.jpg",
    "alt": "Illustration of a small stack of banana oat pancakes with banana slices on top",
    "shopping": [
     {
@@ -13681,7 +13691,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of the quesadillas at recipe 153, which stays in the book as written. This version bakes the quesadillas instead of pan cooking them in butter, keeps the cheese modest, and adds soft greens and parsley inside.",
-   "img": "/assets/cookbook/dish-171.svg",
+   "img": "/assets/cookbook/dish-171.jpg",
    "alt": "Illustration of baked quesadilla triangles with melted cheese and greens",
    "shopping": [
     {
@@ -13741,7 +13751,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of Rice and Peas at recipe 108, which stays in the book as written. This version keeps the coconut rice and tender beans, and seasons the pot with thyme, ginger, and infused oil only.",
-   "img": "/assets/cookbook/dish-172.svg",
+   "img": "/assets/cookbook/dish-172.jpg",
    "alt": "Illustration of a pot of coconut rice and peas with thyme on top",
    "shopping": [
     {
@@ -13811,7 +13821,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "Adapted from recipe 60, Misr Wot, which stays in the book as written. This reflux friendly version keeps the silky red lentils and the slow cooked comfort, and replaces the hot spice blend with fresh ginger and turmeric, so the stew is golden instead of fiery.",
-   "img": "/assets/cookbook/dish-173.svg",
+   "img": "/assets/cookbook/dish-173.jpg",
    "alt": "Illustration of a bowl of golden lentil stew with cilantro on top",
    "shopping": [
     {
@@ -13886,7 +13896,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of Soup Joumou at recipe 92, which stays in the book as written. This version keeps the golden squash soup, the tender beef, and the celebration feeling, and seasons the pot with thyme and ginger only.",
-   "img": "/assets/cookbook/dish-174.svg",
+   "img": "/assets/cookbook/dish-174.jpg",
    "alt": "Illustration of a golden squash soup with beef and vegetables in a wide bowl",
    "shopping": [
     {
@@ -13966,7 +13976,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "The reflux friendly version of Diri Kole ak Pwa at recipe 95, which stays in the book as written. This version keeps the beans cooked right into the rice, with thyme, ginger, and infused oil doing the seasoning work.",
-   "img": "/assets/cookbook/dish-175.svg",
+   "img": "/assets/cookbook/dish-175.jpg",
    "alt": "Illustration of a pot of rice and beans with thyme sprigs on top",
    "shopping": [
     {
@@ -14036,7 +14046,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new soup written for this collection. Clear golden broth, tender chicken, and plenty of fresh ginger, simmered slowly so the flavor tastes long cooked even though the seasoning list is short.",
-   "img": "/assets/cookbook/dish-176.svg",
+   "img": "/assets/cookbook/dish-176.jpg",
    "alt": "Illustration of a bowl of golden chicken soup with carrots and parsley",
    "shopping": [
     {
@@ -14111,7 +14121,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new recipe written for this collection, for Ezra. Lean turkey meatballs baked in the oven, plain pasta he loves, and a smooth broth and carrot based sauce with every vegetable blended in, so there are no visible pieces and no red sauce at all.",
-   "img": "/assets/cookbook/dish-177.svg",
+   "img": "/assets/cookbook/dish-177.jpg",
    "alt": "Illustration of turkey meatballs with pasta and a smooth golden vegetable sauce",
    "shopping": [
     {
@@ -14201,7 +14211,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new recipe written for this collection. Chicken baked with fennel and sweet potato in one pan, seasoned with fennel seed, rosemary, and thyme. It is diabetic friendly as well, with a carb note for Alisa below.",
-   "img": "/assets/cookbook/dish-178.svg",
+   "img": "/assets/cookbook/dish-178.jpg",
    "alt": "Illustration of baked chicken with fennel wedges and sweet potato on a sheet pan",
    "shopping": [
     {
@@ -14276,7 +14286,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new recipe written for this collection. Mild cod baked under a blanket of herb oil, served with plain rice and green beans. Light, clean, and quick enough for a weeknight.",
-   "img": "/assets/cookbook/dish-179.svg",
+   "img": "/assets/cookbook/dish-179.jpg",
    "alt": "Illustration of a baked cod fillet with herb oil, rice, and green beans on a plate",
    "shopping": [
     {
@@ -14346,7 +14356,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new recipe written for this collection, for bad reflux days. Rice cooked down soft in ginger broth with tender chicken, in the style of congee. Very gentle, warm, and plain in the best way.",
-   "img": "/assets/cookbook/dish-180.svg",
+   "img": "/assets/cookbook/dish-180.jpg",
    "alt": "Illustration of a bowl of soft ginger chicken rice porridge with parsley",
    "shopping": [
     {
@@ -14406,7 +14416,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new one pan recipe written for this collection. Chicken roasts over carrots, parsnips, and sweet potato with rosemary and thyme, and the vegetables catch the pan juices as everything cooks.",
-   "img": "/assets/cookbook/dish-181.svg",
+   "img": "/assets/cookbook/dish-181.jpg",
    "alt": "Illustration of roasted chicken pieces with root vegetables on a sheet pan",
    "shopping": [
     {
@@ -14481,7 +14491,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new evening drink written for this collection. Warm oat milk with turmeric and ginger, golden and soothing, with nothing sharp in the cup and nothing to keep anybody awake.",
-   "img": "/assets/cookbook/dish-182.svg",
+   "img": "/assets/cookbook/dish-182.jpg",
    "alt": "Illustration of a warm golden turmeric oat milk drink in a mug with steam",
    "shopping": [
     {
@@ -14531,7 +14541,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new dessert written for this collection. Soft baked pears under a golden oat crumble, sweet from the fruit itself, with warm ginger in the topping and no added sugar needed.",
-   "img": "/assets/cookbook/dish-183.svg",
+   "img": "/assets/cookbook/dish-183.jpg",
    "alt": "Illustration of baked pear and oat crumble in a small baking dish",
    "shopping": [
     {
@@ -14596,7 +14606,7 @@
    "flag": "",
    "place": "Acid reflux friendly",
    "status": "A new guide written for this collection. The plain rules behind every recipe in the Acid reflux friendly group, how flavor gets built without triggers, and the portion and timing habits that make these meals sit easy.",
-   "img": "/assets/cookbook/dish-184.svg",
+   "img": "/assets/cookbook/dish-184.jpg",
    "alt": "Illustration of a kitchen counter with fresh ginger, herbs, turmeric, and a bottle of infused oil",
    "shopping": [
     {
@@ -14672,6 +14682,3041 @@
    ],
    "cat": "Guides & Basics",
    "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 185,
+   "title": "Herb Crusted Baked Chicken with Fennel",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A reflux friendly chicken supper with maximum flavor from fennel, thyme, rosemary, and parsley, baked gently until golden.",
+   "img": "/assets/cookbook/dish-185.jpg",
+   "alt": "A plate of herb crusted baked chicken beside roasted fennel wedges and fresh parsley",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Fresh fennel bulb",
+       "amount": "1 large bulb",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Rolled oats, ground fine",
+       "amount": "Half cup",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Dried rosemary, crushed",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fennel seed",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Fennel tastes mild and a little sweet, almost like a gentle licorice, and it softens beautifully in the oven. Oats ground fine make a light crust that holds the herbs against the chicken while it bakes.",
+   "origin": "This is weeknight cooking from Tenique kitchen, built for evenings when supper needs to taste like something and still sit easy. Fennel and herbs do the work that sharp seasoning usually does.",
+   "technique": "• **Grind the oats fine.** A blender or food processor turns rolled oats into a soft flour in seconds. Fine crumbs coat evenly and brown gently.\n• **Dry the chicken well.** Pat the pieces dry before the oil goes on. Dry chicken takes the crust. Wet chicken sheds it.\n• **Slice fennel in wedges.** Keep a thin piece of the core on each wedge so the layers hold together in the oven.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment.\n2. Cut the fennel bulb into wedges. Toss with 1 tablespoon of the infused oil and a pinch of salt. Spread on the pan.\n3. Stir the ground oats with the thyme, rosemary, fennel seed, half the parsley, and salt.\n4. Rub the chicken with the rest of the infused oil, then press the oat and herb mix all over each piece.\n5. Lay the chicken on the pan with the fennel. Bake 22 to 28 minutes, until the chicken is cooked through and the crust is golden.\n6. Rest 5 minutes. Shower with the rest of the parsley and serve with the soft fennel wedges.",
+   "notes": "Reflux friendly because the flavor comes from fennel, herbs, and gentle baking, the garlic arrives only through infused oil, and nothing on the plate is sharp, hot, or rich.\n\nPortion note: keep portions moderate, eat slowly, and finish eating at least 3 hours before lying down.\n\nLeftovers keep 3 days in the fridge and slice nicely over soft greens.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 186,
+   "title": "Ginger Salmon with Bok Choy",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A reflux friendly salmon plate where fresh ginger and slow gentle heat do all the flavor work.",
+   "img": "/assets/cookbook/dish-186.jpg",
+   "alt": "A baked salmon fillet with tender bok choy and fresh herbs on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Salmon fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Baby bok choy",
+       "amount": "1 pound",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or an international market; a small green cabbage works in its place"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "1 tablespoon",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh cilantro or parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Bok choy is a mild Chinese cabbage with crisp white stems and soft green leaves. It cooks fast and tastes gentle and fresh, which makes it a kind partner for rich salmon. If bok choy is hard to find, a small green cabbage cut in wedges cooks the same way.",
+   "origin": "Salmon and ginger are old friends in kitchens all along the Pacific coast of Asia, where fish is often steamed or gently baked with ginger to keep its flavor clean. This plate borrows that gentle idea for a reflux friendly table.",
+   "technique": "• **Grate ginger fine.** Fine ginger spreads its warmth through the whole dish instead of landing in strong bites.\n• **Halve the bok choy lengthwise.** The stems and leaves stay together and cook evenly.\n• **Do not overcook salmon.** It is done when it flakes at the thickest part and still looks a little glossy in the middle.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment.\n2. Halve the bok choy lengthwise. Toss with half the infused oil and a pinch of salt and lay it cut side up on the pan.\n3. Rub the salmon with the rest of the infused oil, the grated ginger, the coconut aminos, and salt.\n4. Lay the salmon over the bok choy.\n5. Bake 12 to 15 minutes, until the salmon flakes and the bok choy stems are tender.\n6. Rest 2 minutes, scatter the cilantro or parsley over the top, and serve.",
+   "notes": "Reflux friendly because ginger and herbs carry the flavor, the garlic arrives only through infused oil, and the cooking is gentle baking with modest oil.\n\nPortion note: a moderate portion, eaten slowly and earlier in the evening, sits easiest.\n\nLeftovers keep 2 days in the fridge. The salmon is also good cold, flaked over soft greens.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 187,
+   "title": "Turkey and Herb Stuffed Peppers, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "Sweet bell peppers filled with lean turkey, rice, and herbs, baked in broth until tender. No sauce needed, the peppers make their own juices.",
+   "img": "/assets/cookbook/dish-187.jpg",
+   "alt": "Sweet bell peppers stuffed with turkey and rice, topped with fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Sweet bell peppers, red, yellow, or orange",
+       "amount": "4 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lean ground turkey",
+       "amount": "1 pound",
+       "whereToFind": "Meat counter at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Cooked brown or white rice",
+       "amount": "2 cups",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Low sodium chicken broth",
+       "amount": "1 and a half cups",
+       "whereToFind": "Soup aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Sweet bell peppers are the gentle members of their family. They bring color and a soft sweetness with none of the heat of their hot cousins, and when they bake they turn silky and sweet enough to be their own sauce.",
+   "origin": "Stuffed peppers show up in kitchens all around the Mediterranean and across the United States, each home with its own filling. This version keeps the cozy shape and builds the filling from turkey, rice, and herbs, with broth in the pan to keep everything moist.",
+   "technique": "• **Choose peppers that stand up.** Look for peppers with flat bottoms, or trim a thin slice off the base so they sit steady.\n• **Cook the filling first.** Turkey and rice go in already cooked, so the peppers only need to soften and marry in the oven.\n• **Broth in the pan, not sauce on top.** A shallow pool of broth steams the peppers tender and becomes a light pan juice to spoon over at the table.",
+   "method": "1. Heat the oven to 375 degrees. Cut the tops off the bell peppers and lift out the seeds and white ribs.\n2. Warm the infused oil in a skillet. Cook the ground turkey, breaking it up, until no pink remains, about 8 minutes.\n3. Stir in the cooked rice, thyme, turmeric, half the parsley, and salt. Add a quarter cup of the broth and stir until moist.\n4. Fill the peppers firmly with the turkey mix and stand them in a baking dish.\n5. Pour the rest of the broth around the peppers. Cover the dish with foil.\n6. Bake 35 minutes covered, then 10 minutes uncovered, until the peppers are tender.\n7. Rest 5 minutes. Spoon the pan juices over the top, scatter the rest of the parsley, and serve.",
+   "notes": "Reflux friendly because sweet bell peppers are gentle, the filling is lean, and broth does the work a rich sauce usually does. The garlic arrives only through infused oil.\n\nPortion note: one stuffed pepper with a small side is a comfortable plate. Eat slowly and finish well before bedtime.\n\nLeftovers keep 3 days in the fridge and reheat well with a spoon of water in the pan.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 188,
+   "title": "Creamy Coconut Herb Chicken Soup",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A gentle chicken soup made creamy with a modest amount of light coconut milk, loaded with herbs, carrots, and slow simmered flavor.",
+   "img": "/assets/cookbook/dish-188.jpg",
+   "alt": "A bowl of creamy coconut herb chicken soup with carrots and fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts or thighs",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1 can, about 13 ounces",
+       "whereToFind": "International aisle at Kroger, Walmart, or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Low sodium chicken broth",
+       "amount": "5 cups",
+       "whereToFind": "Soup aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Carrots, sliced in coins",
+       "amount": "3 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Celery stalks, sliced",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley and cilantro, chopped",
+       "amount": "1 small bunch each",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Light coconut milk brings a soft, round creaminess without heavy cream or a lot of fat. A modest can stretched through a whole pot of soup gives every spoonful a gentle richness while the soup stays light.",
+   "origin": "Coconut milk soups are beloved across Southeast Asia and the Caribbean, where coconut, ginger, and herbs simmer together into something soothing. This version keeps the soothing part and leaves out everything sharp or hot.",
+   "technique": "• **Simmer, never boil hard.** A lazy simmer keeps chicken tender and coconut milk smooth. A hard boil can make both go grainy.\n• **Add the coconut milk late.** It goes in after the chicken and vegetables are tender, so its flavor stays fresh and soft.\n• **Shred the chicken in the pot.** Lift the pieces out, shred with two forks, and slide the meat back in for the last few minutes.",
+   "method": "1. Warm the infused oil in a large pot. Add the carrots, celery, and ginger and cook 4 minutes, stirring now and then.\n2. Add the broth, turmeric, and salt. Lay the chicken pieces in the pot.\n3. Bring to a gentle simmer. Cook 18 to 22 minutes, until the chicken is cooked through and the carrots are tender.\n4. Lift the chicken out, shred it, and return it to the pot.\n5. Stir in the coconut milk. Simmer 5 minutes more, never letting it boil hard.\n6. Stir in the parsley and cilantro. Rest 5 minutes and serve warm.",
+   "notes": "Reflux friendly because the creaminess comes from a modest amount of light coconut milk, the flavor is ginger, turmeric, and herbs, and the garlic arrives only through infused oil.\n\nPortion note: a moderate bowl, eaten slowly and earlier in the evening, sits easiest.\n\nLeftovers keep 3 days in the fridge. The soup thickens a little as it sits, so add a splash of water when reheating.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 189,
+   "title": "Baked Shrimp with Ginger Herb Butter Style Sauce",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "Plump baked shrimp glossed with a light sauce of olive oil, ginger, and herbs that eats like garlic butter and sits much easier.",
+   "img": "/assets/cookbook/dish-189.jpg",
+   "alt": "Baked shrimp in a glossy ginger herb sauce with fresh parsley in a shallow bowl",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large shrimp, peeled and cleaned",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Seafood counter or freezer case at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "2 teaspoons",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh basil leaves, torn",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Shrimp cook in minutes and taste sweet and clean all on their own. The sauce here is a style, not a stick of butter: warm olive oil carrying ginger and herbs, spooned over at the end so every shrimp glistens.",
+   "origin": "Shrimp glossed with warm herbed oil is a Mediterranean table idea, the kind of simple cooking found in Greek and Italian coastal kitchens, where good oil and fresh herbs finish a dish instead of covering it.",
+   "technique": "• **Dry the shrimp well.** Wet shrimp steam in the oven. Dry shrimp roast and take the sauce better.\n• **Warm the sauce, do not cook it hard.** The oil only needs to get warm enough to wake up the ginger and herbs. Raw heat would turn the herbs dark.\n• **Serve right away.** Shrimp wait for no one. Have the plates ready before the pan leaves the oven.",
+   "method": "1. Heat the oven to 425 degrees.\n2. Pat the shrimp dry. Toss with 1 tablespoon of the olive oil and salt, and spread in one layer in a baking dish.\n3. Bake 8 to 10 minutes, until the shrimp are pink and just curled.\n4. While the shrimp bake, warm the rest of the olive oil and the infused oil in a small pan on low heat. Stir in the ginger for 1 minute, then take the pan off the heat and stir in the parsley.\n5. Spoon the warm ginger herb oil over the shrimp. Scatter the basil on top and serve at once.",
+   "notes": "Reflux friendly because the butter style sauce is really a modest amount of olive oil with ginger and herbs, and the garlic arrives only through infused oil.\n\nPortion note: a moderate portion with a gentle side, like soft rice or steamed greens, makes a comfortable plate.\n\nThis one is best eaten fresh. Leftovers keep 1 day in the fridge and are better cold than reheated.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 190,
+   "title": "Chicken and Sweet Potato Curry Style Stew",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A golden, gently spiced stew of chicken and sweet potato with turmeric, ginger, and a little cumin. All of the comfort of a curry, none of the heat.",
+   "img": "/assets/cookbook/dish-190.jpg",
+   "alt": "A bowl of golden chicken and sweet potato stew with fresh cilantro",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken thighs",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Sweet potatoes, peeled and cut in chunks",
+       "amount": "2 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Light coconut milk",
+       "amount": "1 can, about 13 ounces",
+       "whereToFind": "International aisle at Kroger, Walmart, or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Low sodium chicken broth",
+       "amount": "2 cups",
+       "whereToFind": "Soup aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh cilantro or parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Turmeric gives this stew its deep golden color and a warm, earthy flavor. Sweet potato melts a little at the edges as it simmers, thickening the broth into something that feels rich while staying light.",
+   "origin": "Curry style stews travel the world, from India to the Caribbean to West Africa, each kitchen with its own spice path. This version follows the gentlest path of all: turmeric, ginger, and a little cumin, simmered slow with coconut milk.",
+   "technique": "• **Brown the chicken first, gently.** A few minutes in the pot builds flavor that carries the whole stew. Keep the heat moderate so the spices added later stay sweet.\n• **Bloom the spices in oil.** Turmeric and cumin stirred into warm oil for half a minute wake up and color the whole pot.\n• **Cut sweet potato in even chunks.** Even pieces finish at the same time, so nothing is mushy beside something firm.",
+   "method": "1. Warm the infused oil in a large pot. Brown the chicken pieces lightly on all sides, about 6 minutes. Lift them out.\n2. Stir the ginger, turmeric, and cumin into the pot for 30 seconds, until fragrant.\n3. Add the sweet potato chunks, broth, and coconut milk. Stir well and bring to a gentle simmer.\n4. Return the chicken to the pot. Simmer 25 to 30 minutes, until the sweet potato is tender and the chicken is cooked through.\n5. Add salt to taste. Rest 5 minutes.\n6. Serve in bowls with the cilantro or parsley scattered over the top. Plain rice makes a good partner.",
+   "notes": "Reflux friendly because the spice path is turmeric, ginger, and a little cumin only, the garlic arrives through infused oil, and the stew simmers gently instead of cooking in a lot of fat.\n\nPortion note: a moderate bowl, eaten slowly, sits easiest. This stew is a good earlier in the evening supper.\n\nLeftovers keep 3 days in the fridge and taste even better the next day.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 191,
+   "title": "Herb Baked Meatloaf, Reflux Friendly",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A tender, herb packed meatloaf made with lean meat and an oat binder, glazed with nothing but its own pan juices and fresh herbs.",
+   "img": "/assets/cookbook/dish-191.jpg",
+   "alt": "Slices of herb baked meatloaf with fresh parsley on a platter",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Lean ground beef or lean ground turkey",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Rolled oats, ground fine",
+       "amount": "Three quarters cup",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Eggs",
+       "amount": "2",
+       "whereToFind": "Dairy case at Kroger or Aldi"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Dried rosemary, crushed",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Plain low fat milk or water",
+       "amount": "Quarter cup",
+       "whereToFind": "Dairy case at Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Ground oats do the binder work in this loaf. They soak up the milk and the meat juices, so every slice stays moist and tender without rich fillers. Lean meat keeps the loaf light while the herbs keep it interesting.",
+   "origin": "Meatloaf is a United States home kitchen classic, born in frugal times when stretching meat with oats or crumbs was just good sense. This version keeps that good sense and trades the usual sharp glaze for herbs and gentle baking.",
+   "technique": "• **Mix with a light hand.** Stir the meat mix just until it holds together. Overmixing makes a dense, tight loaf.\n• **Rest before slicing.** Ten minutes of rest lets the juices settle back into the loaf, so slices cut clean and stay moist.\n• **Shape it free form on a pan.** A loaf shaped on a sheet pan browns on more sides than one packed in a loaf pan.",
+   "method": "1. Heat the oven to 350 degrees. Line a sheet pan with parchment.\n2. Stir the ground oats with the milk or water and let stand 5 minutes to soften.\n3. Add the meat, eggs, infused oil, parsley, thyme, rosemary, turmeric, and salt. Mix gently until just combined.\n4. Shape the mix into a loaf on the pan, about 9 inches long.\n5. Bake 50 to 60 minutes, until the middle is cooked through and the top is browned.\n6. Rest 10 minutes. Slice and spoon a little of the pan juices over each serving.",
+   "notes": "Reflux friendly because the loaf is lean, the binder is plain oats, the garlic arrives only through infused oil, and there is no glaze and nothing sharp or rich on top.\n\nPortion note: one or two moderate slices with a gentle vegetable side make a comfortable plate.\n\nLeftovers keep 3 days in the fridge and make wonderful sandwiches on soft bread.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 192,
+   "title": "Warm Banana Oat Bake",
+   "flag": "",
+   "place": "Acid reflux friendly",
+   "status": "A warm, soft bake of bananas and oats with ginger and cinnamon free sweetness from the fruit itself. No added sugar at all. Good for dessert or breakfast.",
+   "img": "/assets/cookbook/dish-192.jpg",
+   "alt": "A warm banana oat bake in a baking dish with banana slices on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "4 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Rolled oats",
+       "amount": "2 cups",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Eggs",
+       "amount": "2",
+       "whereToFind": "Dairy case at Kroger or Aldi"
+      },
+      {
+       "item": "Plain low fat milk or oat milk",
+       "amount": "1 cup",
+       "whereToFind": "Dairy case at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "Quarter teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "1 pinch",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Olive oil, for the dish",
+       "amount": "1 teaspoon",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Ripe bananas are the whole sweetener here. The browner the peel, the sweeter and softer the banana inside, and baked with oats they turn into something between a pudding and a soft cake.",
+   "origin": "Baked oat dishes come from thrifty home kitchens that turned porridge into something you could slice and share. Banana bakes are a newer cousin, popular wherever bananas ripen faster than anyone can eat them.",
+   "technique": "• **Use very ripe bananas.** Deep yellow peels with brown spots give the sweetness this bake depends on, since no sugar is added.\n• **Mash, do not blend.** A fork mash leaves little soft pieces of banana through the bake, which keeps the texture interesting.\n• **Rest before serving.** Ten minutes lets the bake set so it scoops in soft slices instead of running.",
+   "method": "1. Heat the oven to 350 degrees. Rub a baking dish with the olive oil.\n2. Mash the bananas in a large bowl with a fork.\n3. Stir in the eggs, milk, ginger, turmeric, and salt.\n4. Fold in the oats until everything is moist.\n5. Pour into the dish and smooth the top. Lay a few banana slices on top if you saved some.\n6. Bake 30 to 35 minutes, until the middle is set and the edges are golden.\n7. Rest 10 minutes and serve warm.",
+   "notes": "Reflux friendly because the sweetness is banana only, the flavor is ginger and gentle baking, and there is nothing sharp, rich, or stimulating in the dish.\n\nPortion note: a moderate square, eaten earlier in the evening rather than right before bed, sits easiest.\n\nLeftovers keep 3 days in the fridge. Warm a square gently for breakfast with plain yogurt on the side.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Acid reflux friendly",
+   "own": false
+  },
+  {
+   "n": 193,
+   "title": "Grilled Chicken and Vegetable Plate with Herb Sauce",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly plate of grilled chicken and a big pile of vegetables, with a bright herb sauce and no added sugar anywhere.",
+   "img": "/assets/cookbook/dish-193.jpg",
+   "alt": "Grilled chicken slices with zucchini, green beans, and herb sauce on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Zucchini, cut in long planks",
+       "amount": "2 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh green beans",
+       "amount": "1 pound",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Quarter cup, divided",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley and basil, chopped",
+       "amount": "1 bunch parsley, 1 small handful basil",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      }
+     ]
+    }
+   ],
+   "meet": "A sauce of fresh herbs, garlic, and olive oil, blended rough, brings a whole plate to life. It keeps for days and is good on eggs, fish, and vegetables, so one batch works all week.",
+   "origin": "Herb sauces like this one live all around the Mediterranean, where grilled meat and vegetables are finished with something green and bright instead of something sweet.",
+   "technique": "• **Pound the chicken even.** Chicken pounded to an even thickness grills at one speed, so nothing dries out while the thick end catches up.\n• **Sauce at the end.** Herbs stay bright when they never meet the grill. The sauce goes on at the table.\n• **Rest the chicken.** Five minutes of rest keeps the juices in the meat.",
+   "method": "1. Pound the chicken to an even thickness. Rub with 1 tablespoon of the oil, the paprika, salt, and black pepper.\n2. Grill or sear in a heavy skillet on medium high heat, 6 to 7 minutes per side, until cooked through. Rest 5 minutes, then slice.\n3. Toss the zucchini and green beans with 1 tablespoon of the oil, salt, and pepper. Grill or roast at 425 degrees for 12 to 15 minutes, until tender with browned edges.\n4. Blend or finely chop the parsley, basil, and garlic with the rest of the olive oil and a pinch of salt into a loose herb sauce.\n5. Plate a generous pile of vegetables, lay the chicken slices over the top, and spoon the herb sauce over everything.",
+   "notes": "Carb note, for planning only: about 9 grams of carbohydrate per serving, nearly all of it from the vegetables. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 3 days in the fridge. The herb sauce keeps 4 days and brightens eggs the next morning.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 194,
+   "title": "Beef and Green Bean Skillet",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly skillet of lean beef, green beans, and a small amount of tomato, seasoned boldly. This one is diabetic friendly only and is not part of the reflux friendly collection.",
+   "img": "/assets/cookbook/dish-194.jpg",
+   "alt": "A skillet of beef strips and green beans in a light tomato sauce",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Lean beef strips or lean ground beef",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Fresh green beans, cut in pieces",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Crushed tomatoes",
+       "amount": "1 cup",
+       "whereToFind": "Canned goods aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Onion, chopped",
+       "amount": "1 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "3",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Green beans carry this skillet. They fill the pan and the plate, so a modest amount of beef flavors a big serving of vegetables, which is exactly the balance this collection is built on.",
+   "origin": "One pan beef and vegetable skillets are United States weeknight cooking at its most practical: meat for flavor, vegetables for volume, and supper on the table in half an hour.",
+   "technique": "• **Brown the beef in batches.** Crowded beef steams and turns gray. Two batches give you the browned edges that make a skillet taste deep.\n• **Beans in while the sauce simmers.** The beans cook right in the tomato and pan juices, so they soak up flavor as they soften.\n• **Taste at the end.** Tomato and beef both change as they cook. Salt belongs in the last minutes.",
+   "method": "1. Heat 1 tablespoon of the oil in a large skillet. Brown the beef in two batches and lift it out.\n2. Add the rest of the oil. Cook the onion 5 minutes, then the garlic for 30 seconds.\n3. Stir in the paprika and cumin for 30 seconds.\n4. Add the crushed tomatoes and green beans with a quarter cup of water. Simmer 10 minutes, until the beans are nearly tender.\n5. Return the beef and its juices. Simmer 5 minutes more.\n6. Add salt and black pepper to taste and serve in bowls.",
+   "notes": "Carb note, for planning only: about 12 grams of carbohydrate per serving, from the green beans, onion, and tomato. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 3 days in the fridge.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 195,
+   "title": "Salmon and Asparagus with Lemon",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly salmon plate with asparagus and plenty of lemon. This one is diabetic friendly only and is not part of the reflux friendly collection.",
+   "img": "/assets/cookbook/dish-195.jpg",
+   "alt": "A baked salmon fillet with asparagus spears and lemon wedges on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Salmon fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Asparagus, woody ends snapped off",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lemons",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "3",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh dill or parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Asparagus is a spring vegetable with a short season and a clean, green flavor. It roasts in the same time salmon needs, which makes the two of them a natural sheet pan pair.",
+   "origin": "Salmon with lemon and herbs is classic coastal cooking, from the Pacific Northwest to Scandinavia, where rich fish and bright citrus have balanced each other for generations.",
+   "technique": "• **Snap, do not cut, the asparagus.** Each spear breaks where the woody part ends, so nothing tough reaches the plate.\n• **Lemon twice.** Zest and juice go on before roasting for depth, and fresh wedges at the table for brightness.\n• **Do not overcook salmon.** It is done when it flakes and still looks a little glossy in the middle.",
+   "method": "1. Heat the oven to 425 degrees. Line a sheet pan with parchment.\n2. Toss the asparagus with 1 tablespoon of the oil, salt, and black pepper. Spread on the pan.\n3. Rub the salmon with the rest of the oil, the garlic, the zest and juice of one lemon, salt, and black pepper.\n4. Lay the salmon over the asparagus.\n5. Roast 10 to 12 minutes, until the salmon flakes and the asparagus is tender.\n6. Scatter the dill or parsley over the top and serve with wedges from the second lemon.",
+   "notes": "Carb note, for planning only: about 6 grams of carbohydrate per serving, nearly all of it from the asparagus. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 2 days in the fridge.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 196,
+   "title": "Turkey Chili with Measured Beans",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly turkey chili where the beans are measured on purpose, so every bowl lands the same. This one is diabetic friendly only and is not part of the reflux friendly collection.",
+   "img": "/assets/cookbook/dish-196.jpg",
+   "alt": "A bowl of turkey chili with beans, topped with fresh cilantro",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Lean ground turkey",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Cooked black beans or kidney beans, measured",
+       "amount": "2 cups cooked, about 1 can drained and rinsed per cup",
+       "whereToFind": "Canned goods aisle at Kroger or Aldi, or dry beans from Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Crushed tomatoes",
+       "amount": "2 cups",
+       "whereToFind": "Canned goods aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Onion, chopped",
+       "amount": "1 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sweet bell peppers, chopped",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic cloves, minced",
+       "amount": "4",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Chili powder",
+       "amount": "2 tablespoons",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "2 teaspoons",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Smoked paprika",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "Beans are wonderful food and they carry carbohydrate, so this recipe measures them instead of guessing. Two measured cups through a whole pot means every bowl is a known bowl, and the turkey and vegetables do the filling.",
+   "origin": "Chili grew out of the cooking of Texas and the borderlands, where meat, chiles, and beans simmered into a bowl that could feed a crowd. Turkey is the lighter modern turn on that old pot.",
+   "technique": "• **Measure the beans after draining.** What goes in the pot is what the carb note counts. A quick rinse also washes off extra salt from canned beans.\n• **Bloom the spices.** Chili powder and cumin stirred into the hot oil and onions for a minute taste twice as deep.\n• **Simmer low and slow.** Thirty quiet minutes lets the flavors marry and the chili thicken on its own.",
+   "method": "1. Warm the oil in a large pot. Cook the onion and bell peppers 6 minutes, until soft.\n2. Add the garlic, chili powder, cumin, and paprika. Stir 1 minute.\n3. Add the turkey. Cook, breaking it up, until no pink remains, about 8 minutes.\n4. Add the crushed tomatoes, the measured beans, and 1 cup of water. Stir well.\n5. Simmer on low 30 minutes, stirring now and then.\n6. Add salt and black pepper to taste. Serve in bowls with cilantro on top.",
+   "notes": "Carb note, for planning only: about 24 grams of carbohydrate per serving when the pot is divided into 6 bowls, most of it from the measured beans and the tomato. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 4 days in the fridge and freeze well for 3 months.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 197,
+   "title": "Egg White and Vegetable Breakfast Scramble",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly breakfast scramble of egg whites and whole eggs with a pan full of vegetables. Portions stay plain and simple on purpose.",
+   "img": "/assets/cookbook/dish-197.jpg",
+   "alt": "A plate of fluffy scrambled eggs with spinach, peppers, and mushrooms",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Egg whites",
+       "amount": "8, from a carton or separated",
+       "whereToFind": "Dairy case at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Whole eggs",
+       "amount": "4",
+       "whereToFind": "Dairy case at Kroger or Aldi"
+      },
+      {
+       "item": "Fresh spinach leaves",
+       "amount": "3 big handfuls",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sweet bell pepper, chopped",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Mushrooms, sliced",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Salt and black pepper",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh parsley or chives, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "Egg whites bring protein with almost nothing else, and whole eggs bring the flavor and the golden color. Together they make a scramble that eats rich and counts light, with vegetables doing the volume work.",
+   "origin": "Scrambled eggs with vegetables are breakfast cooking everywhere eggs are eaten, from farmhouse tables in the United States to morning markets in Mexico. The vegetables change with the season and the cook.",
+   "technique": "• **Vegetables first.** Peppers and mushrooms need a head start so their water cooks off before the eggs arrive. Wet vegetables make watery eggs.\n• **Low heat for the eggs.** Gentle heat and slow stirring make soft curds. High heat makes rubber.\n• **Spinach in at the very end.** It wilts in the heat of the eggs in under a minute and stays bright green.",
+   "method": "1. Whisk the egg whites and whole eggs together with a pinch of salt.\n2. Warm the oil in a large nonstick skillet on medium heat. Cook the bell pepper and mushrooms 5 minutes, until soft and dry.\n3. Lower the heat. Pour in the eggs.\n4. Stir slowly with a spatula, pushing the eggs from the edges to the middle, until soft curds form, about 4 minutes.\n5. Fold in the spinach and cook 1 minute more, until just wilted.\n6. Add black pepper and the parsley or chives. Serve at once, divided into 4 plates.",
+   "notes": "Carb note, for planning only: about 5 grams of carbohydrate per serving, nearly all of it from the vegetables. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nThis scramble is best eaten fresh. Cold eggs are nobody favorite, so make only what the table will eat.",
+   "goes": [],
+   "cat": "Breakfast",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 198,
+   "title": "Berry Yogurt Bowl, No Added Sugar",
+   "flag": "",
+   "place": "Diabetic friendly",
+   "status": "A diabetic friendly bowl of plain Greek yogurt and berries with a little crunch from seeds. Sweet from the fruit only, with no added sugar at all.",
+   "img": "/assets/cookbook/dish-198.jpg",
+   "alt": "A bowl of Greek yogurt topped with fresh berries and seeds",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Plain Greek yogurt, low fat or whole",
+       "amount": "2 cups",
+       "whereToFind": "Dairy case at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Fresh or frozen berries, mixed",
+       "amount": "2 cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ground flaxseed or chia seeds",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or health aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Ground cinnamon",
+       "amount": "Quarter teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh basil or a few torn herb leaves, optional",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "Berries are the sweetest tasting of the lower sugar fruits, and plain Greek yogurt is thick, tangy, and full of protein. Together they taste like dessert and count like breakfast, which is a rare and useful trick.",
+   "origin": "Yogurt with fruit is an old breakfast and dessert across Greece and the eastern Mediterranean, where yogurt is strained thick and fruit is served as it comes, sweetened by its own ripeness.",
+   "technique": "• **Plain yogurt only.** Flavored yogurts carry the added sugar this bowl is built to skip. The label should list milk and cultures and nothing sweet.\n• **Frozen berries work beautifully.** Thawed berries give off juice that swirls through the yogurt like a sauce the bowl made itself.\n• **Seeds for staying power.** A spoon of ground flaxseed or chia adds body and keeps the bowl satisfying longer.",
+   "method": "1. Divide the yogurt among 4 small bowls.\n2. Spoon the berries and their juice over the top.\n3. Sprinkle the seeds and the cinnamon over each bowl.\n4. Add the torn herb leaves if you like a fresh note.\n5. Serve cold, right away, while the yogurt is thick and the berries are bright.",
+   "notes": "Carb note, for planning only: about 14 grams of carbohydrate per serving, from the berries and the natural sugars in the yogurt. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nLeftovers keep 1 day in the fridge, though the seeds soften as they sit.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 199,
+   "title": "Herb Baked Chicken with Green Beans and Cauliflower Rice",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-199.jpg",
+   "alt": "Herb baked chicken with green beans and a plate of cauliflower rice",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Fresh green beans",
+       "amount": "1 pound",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cauliflower, riced fresh or frozen",
+       "amount": "4 cups",
+       "whereToFind": "Produce or freezer case at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Cauliflower rice is simply cauliflower cut so fine it eats like a grain. It fills the plate and soaks up pan juices while adding very little carbohydrate, which makes it a steady friend in this collection.",
+   "origin": "This plate is weeknight cooking from Tenique kitchen, built for Alisa table: lean chicken, a generous pile of green vegetables, and a measured stand in for rice.",
+   "technique": "• **Dry the chicken well.** Dry chicken browns in the oven. Wet chicken steams.\n• **Cauliflower rice goes in a hot, dry feeling pan.** Cook it in a wide skillet so its water steams away and the grains stay fluffy, not soggy.\n• **Herbs at the end.** Parsley scattered over the finished plate tastes fresh and green.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment.\n2. Rub the chicken with 2 tablespoons of the infused oil, the thyme, ginger, and salt.\n3. Toss the green beans with the rest of the infused oil and a pinch of salt. Spread them around the chicken on the pan.\n4. Bake 22 to 26 minutes, until the chicken is cooked through and the beans are tender.\n5. While the chicken bakes, cook the cauliflower rice in a wide dry skillet on medium heat for 6 to 8 minutes, stirring, until tender and fluffy. Add salt to taste.\n6. Rest the chicken 5 minutes, slice it, and serve over the cauliflower rice with the green beans beside it and parsley over everything.",
+   "notes": "Carb note, for planning only: about 10 grams of carbohydrate per serving, nearly all of it from the green beans and cauliflower. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because the flavor is herbs, ginger, and infused oil only, and the cooking is gentle baking.\n\nPortion note: a moderate plate, eaten slowly and earlier in the evening, serves both sets of rules well.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 200,
+   "title": "Ginger Turkey and Cabbage Skillet",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-200.jpg",
+   "alt": "A skillet of ginger turkey and tender cabbage with fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Lean ground turkey",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Green cabbage, sliced thin",
+       "amount": "1 small head, about 6 cups sliced",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "2 tablespoons",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh cilantro or parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Cabbage is the quiet star of gentle cooking. Sliced thin and simmered in pan juices, it turns silky and a little sweet, and a whole head cooks down into a generous bed for lean turkey.",
+   "origin": "Turkey and cabbage skillets show up in home kitchens from Eastern Europe to the American South, anywhere cooks needed one pan to feed a family well and gently.",
+   "technique": "• **Slice the cabbage thin.** Thin ribbons soften quickly and evenly and soak up the ginger and pan juices.\n• **Give the cabbage time.** It looks like too much for the pan at first. Ten quiet minutes and it settles into silk.\n• **Coconut aminos at the end.** A last stir through the hot pan gives a deep, savory finish without sharpness.",
+   "method": "1. Warm the infused oil in a large skillet. Cook the turkey, breaking it up, until no pink remains, about 8 minutes.\n2. Stir in the ginger for 30 seconds.\n3. Add the cabbage and a pinch of salt. Stir to coat it in the pan juices.\n4. Cover and cook on medium low for 10 to 12 minutes, stirring now and then, until the cabbage is tender and silky.\n5. Stir in the coconut aminos. Cook 2 minutes more.\n6. Scatter the cilantro or parsley over the top and serve in bowls.",
+   "notes": "Carb note, for planning only: about 9 grams of carbohydrate per serving, nearly all of it from the cabbage. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because ginger, herbs, coconut aminos, and infused oil carry all the flavor, and nothing sharp or hot enters the pan.\n\nLeftovers keep 3 days in the fridge.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 201,
+   "title": "Baked Salmon with Zucchini and Herbs",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-201.jpg",
+   "alt": "A baked salmon fillet with zucchini ribbons and fresh herbs on a plate",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Salmon fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Zucchini, cut in ribbons or half moons",
+       "amount": "3 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh basil leaves, torn",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Zucchini is a gentle summer squash that cooks fast and takes on the flavor of whatever herbs keep it company. With salmon it stays green and tender while the fish turns rich and flaky.",
+   "origin": "Salmon with summer vegetables is coastal cooking at its simplest, the kind of supper made in fishing towns when the boats and the gardens both come in at once.",
+   "technique": "• **Cut zucchini in even pieces.** Even pieces finish together, so nothing is raw beside something mushy.\n• **Do not overcook salmon.** It is done when it flakes and still looks a little glossy in the middle.\n• **Basil goes on after the oven.** Heat turns basil dark. Fresh basil on the hot fish perfumes the whole plate.",
+   "method": "1. Heat the oven to 400 degrees. Line a sheet pan with parchment.\n2. Toss the zucchini with 1 tablespoon of the infused oil and a pinch of salt. Spread on the pan.\n3. Rub the salmon with the rest of the infused oil, the ginger, and salt. Lay it over the zucchini.\n4. Bake 12 to 15 minutes, until the salmon flakes and the zucchini is tender.\n5. Rest 2 minutes. Scatter the basil and parsley over the top and serve.",
+   "notes": "Carb note, for planning only: about 5 grams of carbohydrate per serving, nearly all of it from the zucchini. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because the flavor is herbs, ginger, and infused oil, and the cooking is gentle baking with modest oil.\n\nLeftovers keep 2 days in the fridge. The salmon is also good cold over soft greens.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 202,
+   "title": "Chicken and Vegetable Soup, Reflux and Diabetic Friendly",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-202.jpg",
+   "alt": "A bowl of clear chicken and vegetable soup with carrots, green beans, and herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Boneless skinless chicken breasts",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Meat counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Low sodium chicken broth",
+       "amount": "8 cups",
+       "whereToFind": "Soup aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Carrots, sliced in coins",
+       "amount": "3 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh green beans, cut in pieces",
+       "amount": "2 cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Zucchini, cut in half moons",
+       "amount": "1 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Celery stalks, sliced",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "A clear broth soup is one of the kindest plates in any kitchen. The vegetables give it body and color, the chicken gives it substance, and a long gentle simmer gives it a depth that tastes like it took all day.",
+   "origin": "Chicken soup is comfort cooking on every continent, made wherever a pot, a chicken, and garden vegetables can meet. This version keeps the comfort and follows both sets of rules at Alisa table.",
+   "technique": "• **Simmer, never boil.** A gentle simmer keeps the broth clear and the chicken tender.\n• **Green beans and zucchini go in late.** They only need the last ten minutes, so they stay green and hold their shape.\n• **Shred the chicken.** Shredded chicken in every spoonful makes a light soup eat like a meal.",
+   "method": "1. Warm the infused oil in a large pot. Add the carrots, celery, and ginger and cook 4 minutes.\n2. Add the broth, thyme, and salt. Lay the chicken in the pot.\n3. Simmer gently for 20 minutes, until the chicken is cooked through.\n4. Lift the chicken out, shred it, and return it to the pot.\n5. Add the green beans and zucchini. Simmer 10 minutes more, until the vegetables are tender.\n6. Stir in the parsley. Rest 5 minutes and serve in warm bowls.",
+   "notes": "Carb note, for planning only: about 8 grams of carbohydrate per serving, from the carrots, green beans, and zucchini. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because the flavor path is ginger, thyme, parsley, and infused oil, simmered slow.\n\nLeftovers keep 4 days in the fridge and freeze well for 3 months.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 203,
+   "title": "Shrimp and Cauliflower Rice Bowl",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-203.jpg",
+   "alt": "A bowl of cauliflower rice topped with herb shrimp and steamed greens",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large shrimp, peeled and cleaned",
+       "amount": "1 and a half pounds",
+       "whereToFind": "Seafood counter or freezer case at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Cauliflower, riced fresh or frozen",
+       "amount": "5 cups",
+       "whereToFind": "Produce or freezer case at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Fresh spinach leaves",
+       "amount": "3 big handfuls",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons, divided",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "2 teaspoons",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Shrimp and cauliflower rice are both quick cooking and mild, which makes this bowl a fast supper that still feels like a real meal. The spinach wilts into the warm rice and turns the whole bowl green and fresh.",
+   "origin": "Rice bowls topped with seafood are everyday cooking across coastal Asia and the American South alike. This bowl keeps the shape and swaps the rice for cauliflower, so the portion can stay generous.",
+   "technique": "• **Cook the cauliflower rice in a wide pan.** Surface area is everything. A wide pan lets the water steam away so the rice stays fluffy.\n• **Shrimp cook last and fast.** Three to four minutes in a hot pan is plenty. Overcooked shrimp turn rubbery.\n• **Build the bowl warm.** Warm rice, wilted spinach, then the shrimp and all their pan juices over the top.",
+   "method": "1. Cook the cauliflower rice in a wide skillet with 1 tablespoon of the infused oil on medium heat for 6 to 8 minutes, until tender and fluffy. Add salt to taste.\n2. Stir the spinach into the hot cauliflower rice until just wilted. Divide among 4 bowls and keep warm.\n3. Pat the shrimp dry. Toss with the ginger and a pinch of salt.\n4. Warm the rest of the infused oil in the skillet on medium high heat. Cook the shrimp 3 to 4 minutes, turning once, until pink and just curled.\n5. Spoon the shrimp and all the pan juices over the bowls. Scatter parsley over the top and serve.",
+   "notes": "Carb note, for planning only: about 8 grams of carbohydrate per serving, from the cauliflower and spinach. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because ginger, parsley, and infused oil carry the flavor, and the shrimp bake in gentle heat rather than a lot of fat.\n\nThis bowl is best eaten fresh.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 204,
+   "title": "Baked Cod with Greens and Sweet Potato, Measured Portion",
+   "flag": "",
+   "place": "Reflux and diabetic friendly",
+   "status": "Made for Alisa, who has both reflux and diabetes. This recipe is both reflux friendly and diabetic friendly at the same time, gentle in flavor and measured in carbohydrate.",
+   "img": "/assets/cookbook/dish-204.jpg",
+   "alt": "A baked cod fillet with wilted greens and a measured portion of sweet potato",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cod fillets",
+       "amount": "4 pieces, about 6 ounces each",
+       "whereToFind": "Seafood counter at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Sweet potatoes",
+       "amount": "2 medium, about 2 cups cooked and mashed in total",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh spinach or other soft greens",
+       "amount": "6 big handfuls",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic infused olive oil",
+       "amount": "3 tablespoons, divided",
+       "whereToFind": "Oil aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Dried thyme",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground turmeric",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Cod is a mild, flaky white fish that takes herbs gracefully. Sweet potato brings the sweetness and the starch on this plate, so it is portioned on purpose: half a cup of mashed sweet potato per plate, measured, with greens filling the rest of the plate.",
+   "origin": "Baked white fish with greens is supper cooking all along the Atlantic coast, from New England to Portugal, where cod has been beloved for centuries. The sweet potato is the Southern turn on that old plate.",
+   "technique": "• **Measure the sweet potato at the plate.** Half a cup mashed per serving is the portion the carb note counts. The greens are free to be generous.\n• **Wilt greens in the fish pan.** After the cod comes out, the warm pan wilts the spinach in a minute and picks up all the herb oil.\n• **Cod is done when it flakes.** Thick fillets need about 12 minutes at 400 degrees. Thin ones need less, so start checking early.",
+   "method": "1. Heat the oven to 400 degrees.\n2. Bake the sweet potatoes whole for 45 to 55 minutes, until very soft, or cook them first while the oven heats. Scoop out the flesh and mash with a pinch of salt.\n3. Rub the cod with 2 tablespoons of the infused oil, the thyme, turmeric, and salt. Lay the fillets in a baking dish.\n4. Bake the cod 10 to 13 minutes, until it flakes easily.\n5. While the cod rests, warm the rest of the infused oil in a wide skillet. Wilt the spinach a handful at a time, with a pinch of salt.\n6. Plate half a cup of mashed sweet potato on each plate, a generous pile of greens beside it, and the cod on top. Scatter parsley over everything and serve.",
+   "notes": "Carb note, for planning only: about 18 grams of carbohydrate per serving, most of it from the measured half cup of sweet potato. There is no added sugar in this recipe.\n\nThese notes are general kitchen information, not medical advice. If you count carbs or take medication, check with your own care team about what fits your plan.\n\nReflux friendly because the flavor is herbs, turmeric, and infused oil, and the fish bakes gently with modest oil.\n\nPortion note: the measured sweet potato and the moderate fish portion serve both sets of rules at once. Eat slowly and earlier in the evening when you can.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Reflux and diabetic friendly",
+   "own": false
+  },
+  {
+   "n": 205,
+   "title": "Green Glow Smoothie",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A bright green smoothie that tastes like fruit first, with spinach hidden in the blend.",
+   "img": "/assets/cookbook/dish-205.jpg",
+   "alt": "A tall glass of bright green smoothie beside spinach leaves and banana",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh spinach leaves",
+       "amount": "2 big handfuls",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Frozen mango chunks",
+       "amount": "1 cup",
+       "whereToFind": "Freezer case at Kroger or Aldi"
+      },
+      {
+       "item": "Coconut water",
+       "amount": "1 and a half cups",
+       "whereToFind": "Drink aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "Spinach blends completely smooth in a fruit smoothie and disappears as a flavor, leaving only the green color and the goodness behind. Mango and banana carry the taste.",
+   "origin": "Green smoothies became a breakfast staple in raw food kitchens in California, where blenders did the work stoves used to do and morning started cold, bright, and fast.",
+   "technique": "• **Blend the greens first.** Spinach and coconut water blended alone turn silky, so no leafy bits survive in the glass.\n• **Frozen fruit is the ice.** Frozen mango thickens the smoothie and keeps it cold without watering it down.",
+   "method": "1. Add the spinach and coconut water to the blender. Blend until completely smooth and green.\n2. Add the bananas, frozen mango, and ginger.\n3. Blend again until thick and creamy, about 1 minute.\n4. Pour into tall glasses and serve right away, cold.",
+   "notes": "Best fresh. If it waits, the color deepens, so give it a good stir and drink it within the hour.",
+   "goes": [],
+   "cat": "Drinks",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 206,
+   "title": "Berry Banana Breakfast Smoothie",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Soaked oats make this smoothie filling enough to call breakfast.",
+   "img": "/assets/cookbook/dish-206.jpg",
+   "alt": "A glass of purple berry banana smoothie with berries on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Mixed berries, fresh or frozen",
+       "amount": "1 and a half cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Rolled oats",
+       "amount": "Half cup",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Coconut milk, carton or canned light",
+       "amount": "1 and a half cups",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Ground flaxseed",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry or health aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Raw honey, optional",
+       "amount": "1 teaspoon",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      }
+     ]
+    }
+   ],
+   "meet": "Oats soaked in coconut milk soften into silk and give a smoothie real staying power. Berries bring the color and the gentle tartness that wakes breakfast up.",
+   "origin": "Blended breakfasts are old wherever fruit grows ripe and mornings run hot. The soaked oat trick comes from raw food kitchens that wanted a smoothie to count as a meal.",
+   "technique": "• **Soak the oats.** Twenty minutes in the coconut milk softens them for a smooth blend. Overnight in the fridge is even better.\n• **Frozen berries make it thick.** Use at least half frozen berries and the smoothie pours like a soft serve shake.",
+   "method": "1. Stir the oats and flaxseed into the coconut milk. Rest 20 minutes, or chill overnight.\n2. Pour the soaked oat mix into the blender. Add the bananas and berries.\n3. Blend until thick and completely smooth, about 1 minute.\n4. Taste. Add the honey only if the berries ran tart. Serve cold.",
+   "notes": "Leftovers keep 1 day in the fridge in a sealed jar. Shake well before drinking, since the oats settle as it sits.",
+   "goes": [],
+   "cat": "Drinks",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 207,
+   "title": "Tropical Sunrise Smoothie Bowl",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A thick mango and banana bowl with fresh fruit arranged on top like a sunrise.",
+   "img": "/assets/cookbook/dish-207.jpg",
+   "alt": "A smoothie bowl with mango, banana, berries and coconut arranged in bright rows on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Frozen mango chunks",
+       "amount": "2 cups",
+       "whereToFind": "Freezer case at Kroger or Aldi"
+      },
+      {
+       "item": "Ripe bananas",
+       "amount": "2, plus 1 for the top",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Coconut milk",
+       "amount": "Half cup",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh strawberries",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh blueberries",
+       "amount": "Half cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Shredded coconut, unsweetened",
+       "amount": "2 tablespoons",
+       "whereToFind": "Baking aisle at Kroger or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Kiwi, peeled and sliced",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "A smoothie bowl is a smoothie thick enough to hold a spoon and wear a topping. Frozen mango and banana blend into something close to soft serve, with no dairy and no sweetener at all.",
+   "origin": "Smoothie bowls grew out of Brazilian acai bowls and the raw cafes of Hawaii and California, where breakfast is cold, fruity, and beautiful enough to photograph.",
+   "technique": "• **Use as little liquid as possible.** Start with a splash of coconut milk and add more only if the blender stalls. Thick is the whole point.\n• **Arrange the top in rows.** Slices and berries laid in lines make the bowl feel like a celebration for almost no extra work.",
+   "method": "1. Add the frozen mango, 2 bananas, and the coconut milk to a strong blender.\n2. Blend, stopping to push the fruit down, until thick and smooth like soft serve.\n3. Spoon into bowls and smooth the tops.\n4. Slice the extra banana, the strawberries, and the kiwi. Lay them in bright rows over the top with the blueberries.\n5. Scatter the shredded coconut over everything and serve at once with spoons.",
+   "notes": "Eat this one right away, while it is thick and cold. It melts back into a smoothie if it waits, which is still delicious, just drinkable.",
+   "goes": [],
+   "cat": "Breakfast",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 208,
+   "title": "Raw Tomato Garden Soup",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. The raw cousin of gazpacho, blended smooth with cucumber, pepper, and basil.",
+   "img": "/assets/cookbook/dish-208.jpg",
+   "alt": "A bowl of bright red raw tomato soup with basil leaves and cucumber on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe tomatoes",
+       "amount": "6 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Red bell pepper",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Fresh basil leaves",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Avocado, diced, for the top",
+       "amount": "1",
+       "whereToFind": "Produce"
+      }
+     ]
+    }
+   ],
+   "meet": "Tomatoes at full ripeness need almost nothing. Blended with cucumber and sweet red pepper, they become a soup that tastes like the garden in August, cool and bright.",
+   "origin": "Gazpacho comes from Andalusia in Spain, where field workers blended tomato and oil into a cold soup for hot days. This raw version lets the vegetables speak plainly.",
+   "technique": "• **Ripe tomatoes only.** This soup has nowhere to hide. Pale or firm tomatoes make a pale soup, so save this recipe for the reddest ones you can find.\n• **Chill before serving.** An hour in the fridge lets the flavors marry and the soup turn properly cold.",
+   "method": "1. Chop the tomatoes, cucumber, and bell pepper into chunks.\n2. Add everything except the avocado to the blender with the olive oil, basil, garlic, and salt.\n3. Blend until completely smooth, about 1 minute.\n4. Taste and add salt a little at a time until the tomato flavor pops.\n5. Chill at least 1 hour. Serve cold in bowls with diced avocado on top.",
+   "notes": "Leftovers keep 2 days in the fridge. The soup may separate a little as it sits, so stir it well before serving.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 209,
+   "title": "Chilled Cucumber Avocado Soup",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A cool, pale green soup that blends in two minutes and eats like a spa day.",
+   "img": "/assets/cookbook/dish-209.jpg",
+   "alt": "A bowl of pale green cucumber avocado soup with herb oil and cucumber ribbons",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cucumbers",
+       "amount": "3 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ripe avocados",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Coconut water or plain water",
+       "amount": "1 cup",
+       "whereToFind": "Drink aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh cilantro or parsley",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Olive oil, for the top",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Avocado gives this soup its body and its silk. Classic raw soups often lean on nut creams for that richness. Here avocado does the whole job, and the swap is worth saying plainly: avocado instead of nuts, and the soup stays light and fresh.",
+   "origin": "Chilled green soups belong to warm climate kitchens everywhere cucumbers grow. This one keeps the cool and skips the dairy.",
+   "technique": "• **Peel thick cucumber skins.** Thin skinned cucumbers can stay as they are. Thick waxy skins turn the soup bitter, so peel those.\n• **Serve it truly cold.** Chill the bowls too if you want to be fancy.",
+   "method": "1. Peel the cucumbers if the skins are thick. Chop them into chunks.\n2. Add the cucumbers, avocados, coconut water, herbs, the juice of the lime, garlic, and salt to the blender.\n3. Blend until completely smooth and pale green, about 1 minute.\n4. Chill at least 30 minutes.\n5. Serve cold with a thread of olive oil and a few herb leaves on top.",
+   "notes": "Leftovers keep 1 day in the fridge with a cover pressed right on the surface, since avocado darkens in the air.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 210,
+   "title": "Zucchini Noodles with Basil Herb Sauce",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Zucchini cut in long noodles, tossed in a basil sauce built on sunflower seeds instead of pine nuts.",
+   "img": "/assets/cookbook/dish-210.jpg",
+   "alt": "A plate of zucchini noodles tossed in green basil sauce with cherry tomatoes",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Zucchini",
+       "amount": "4 medium",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sunflower seeds, raw",
+       "amount": "Half cup",
+       "whereToFind": "Pantry or health aisle at Kroger, Walmart, or Sprouts"
+      },
+      {
+       "item": "Fresh basil leaves",
+       "amount": "2 big handfuls",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Quarter cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Cherry tomatoes, halved",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "A spiralizer or a vegetable peeler turns zucchini into noodles that carry sauce the way pasta does, crisp and fresh instead of soft. The sauce is the swap worth naming: sunflower seeds stand in for the pine nuts a classic pesto leans on, and the sauce stays creamy, green, and kind to anyone avoiding nuts.",
+   "origin": "Vegetable noodles are a signature of raw food kitchens, where the spiralizer replaced the pasta pot. The basil sauce borrows its soul from Liguria in Italy, where basil, garlic, and oil have been pounded together for centuries.",
+   "technique": "• **Salt the noodles and rest them.** A pinch of salt and 15 minutes in a colander draws out water, so the sauce stays thick.\n• **Soak the seeds.** Sunflower seeds soaked 2 hours blend into a much smoother sauce.",
+   "method": "1. Soak the sunflower seeds in water for 2 hours, then drain.\n2. Cut the zucchini into long noodles with a spiralizer or peeler. Toss with a pinch of salt and rest in a colander 15 minutes, then pat dry.\n3. Blend the drained seeds, basil, olive oil, garlic, the juice of the lemon, and salt until smooth and green, adding water a spoon at a time if needed.\n4. Toss the noodles with the sauce until every strand is coated.\n5. Serve in bowls with the cherry tomato halves scattered over the top.",
+   "notes": "Best within the hour, while the noodles stay crisp. The sauce alone keeps 3 days in the fridge and is wonderful on salads.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 211,
+   "title": "Rainbow Veggie Collard Wraps with Ginger Dip",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Big collard leaves rolled around a rainbow of crunchy vegetables, with a ginger dipping sauce.",
+   "img": "/assets/cookbook/dish-211.jpg",
+   "alt": "Collard green wraps filled with colorful vegetables, cut open, with a small bowl of ginger dip",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Large collard green leaves",
+       "amount": "8",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Carrots, cut in thin sticks",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Red cabbage, sliced thin",
+       "amount": "2 cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber, cut in thin sticks",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ripe avocado, sliced",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh cilantro leaves",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "3 tablespoons",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Raw honey",
+       "amount": "1 teaspoon",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      }
+     ]
+    }
+   ],
+   "meet": "Collard leaves are sturdy, deep green, and just flexible enough to roll. Raw kitchens love them because they hold a filling the way a tortilla does, with a fresh bite all their own.",
+   "origin": "Leaf wraps are ancient and everywhere, from Mediterranean grape leaves to the lettuce cups of Southeast Asia. Collards bring the idea home to the American South, where the leaf is a birthright.",
+   "technique": "• **Trim the stem flat.** Shave the thick center stem down with a knife so the leaf bends without cracking.\n• **Dry leaves roll better.** Pat the leaves dry so the filling stays put.",
+   "method": "1. Trim the thick stems of the collard leaves flat. Pat the leaves dry.\n2. Stir the ginger, coconut aminos, honey, and the juice of the lime into a dipping sauce.\n3. Lay a leaf flat. Pile carrot, cabbage, cucumber, avocado, and cilantro across the middle.\n4. Fold in the sides and roll up firmly, like a burrito.\n5. Cut each wrap in half on an angle. Serve with the ginger dip beside them.",
+   "notes": "Wraps keep half a day in the fridge, rolled in a damp paper towel inside a container. The avocado is best added fresh if you plan to wait.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 212,
+   "title": "Big Chopped Garden Salad with Herb Dressing",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A crunchy chopped salad with a blended herb dressing poured over at the table.",
+   "img": "/assets/cookbook/dish-212.jpg",
+   "alt": "A big bowl of chopped garden salad with tomatoes, cucumber, peppers and herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Romaine lettuce hearts",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Tomatoes, chopped",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber, chopped",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sweet bell peppers, chopped",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Carrots, shredded",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley and basil",
+       "amount": "1 small bunch each",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Quarter cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Chopping everything to spoon size is the whole trick of a chopped salad. Every forkful carries a little of everything, and the dressing reaches every piece.",
+   "origin": "Chopped salads became famous in American delis, where the knife work was the show. Raw kitchens adopted them happily, since a great salad needs no heat at all.",
+   "technique": "• **Dry the lettuce well.** Dressing slides off wet leaves. A salad spinner or a clean towel earns its keep here.\n• **Dress at the table.** Pour the dressing over at the last moment so the crunch survives.",
+   "method": "1. Chop the lettuce, tomatoes, cucumber, and peppers into spoon size pieces. Add the shredded carrots.\n2. Blend the olive oil, the juice of the lemon, garlic, half the herbs, and salt until green and smooth.\n3. Pile the vegetables into a big bowl.\n4. Pour the dressing over at the table and toss well.\n5. Scatter the rest of the herbs on top and serve right away.",
+   "notes": "Undressed, the chopped vegetables keep 2 days in the fridge. The dressing keeps 4 days and brightens any plain greens.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 213,
+   "title": "Marinated Mushroom and Pepper Salad",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Mushrooms and peppers softened in a savory marinade until they eat like they rested in a gentle kitchen all afternoon, with no heat anywhere near them.",
+   "img": "/assets/cookbook/dish-213.jpg",
+   "alt": "A plate of marinated mushrooms and bell pepper strips with fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cremini or white mushrooms, sliced thin",
+       "amount": "1 pound",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sweet bell peppers, sliced thin",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Quarter cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "2 tablespoons",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Garlic clove, minced fine",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh thyme leaves",
+       "amount": "1 teaspoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Marinating is the raw kitchen answer to slow, gentle prep. Salt, oil, and time soften mushrooms and peppers, deepen their flavor, and turn them silky, all while they stay completely raw.",
+   "origin": "Marinated vegetable salads live all around the Mediterranean, where oil, salt, and patience do slow magic on raw produce. Mushrooms are the star here because they soak up a marinade like little sponges.",
+   "technique": "• **Slice thin.** Thin slices marinate in an hour. Thick chunks need the whole afternoon.\n• **Give it time.** Two hours is good. Four hours is better.",
+   "method": "1. Add the sliced mushrooms and peppers to a large bowl.\n2. Stir the olive oil, coconut aminos, garlic, thyme, and salt into a marinade.\n3. Pour the marinade over the vegetables and toss until everything glistens.\n4. Cover and rest at room temperature 1 hour, or in the fridge up to 4 hours, tossing now and then.\n5. Scatter the parsley over the top and serve with the marinade spooned over.",
+   "notes": "Leftovers keep 2 days in the fridge and keep getting more flavorful. Serve them over greens or zucchini noodles.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 214,
+   "title": "Raw Corn and Avocado Salad",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Sweet raw corn cut straight off the cob, with avocado, tomato, and herbs.",
+   "img": "/assets/cookbook/dish-214.jpg",
+   "alt": "A bowl of raw corn and avocado salad with tomatoes and herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Fresh sweet corn",
+       "amount": "4 ears",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ripe avocados, diced",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Cherry tomatoes, halved",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Red onion, minced very fine, small amount",
+       "amount": "Quarter of 1 small onion",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh cilantro or basil, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Fresh sweet corn is genuinely sweet eaten raw, crisp and milky straight off the cob. Many people meet raw corn in this salad and wonder why it is ever prepared any other way.",
+   "origin": "Corn salads are summer eating across the Americas, where corn has been loved for thousands of years. This raw version keeps the crunch that summer corn is famous for.",
+   "technique": "• **Stand the cob in a bowl.** Cutting the kernels off into a deep bowl keeps them from scattering across the whole kitchen.\n• **Avocado goes in last.** A gentle fold at the end keeps the pieces whole and green.",
+   "method": "1. Cut the kernels off the cobs into a large bowl.\n2. Add the tomatoes, the fine minced onion, and the herbs.\n3. Add the olive oil, the juice of the lime, and salt. Toss well.\n4. Fold in the diced avocado gently.\n5. Rest 10 minutes so the flavors marry, then serve.",
+   "notes": "Best the day it is made. The avocado darkens after a day, though a squeeze of lime on top slows that down.",
+   "goes": [],
+   "cat": "Sides",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 215,
+   "title": "Sprouted Lentil and Herb Salad",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Lentils sprouted at home in a jar, tossed with cucumber, tomato, and herbs. Sprouting is the prep, and it happens on the counter.",
+   "img": "/assets/cookbook/dish-215.jpg",
+   "alt": "A bowl of sprouted lentil salad with cucumber, tomato and fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Dry green or brown lentils",
+       "amount": "1 cup",
+       "whereToFind": "Your DeKalb Farmers Market, Kroger, or an international market"
+      },
+      {
+       "item": "Cucumber, diced",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Tomatoes, diced",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "1 big bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground cumin",
+       "amount": "Half teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "A sprouted lentil is a small marvel: the dry seed wakes up, grows a tiny tail, and turns crisp, sweet, and alive with a gentle crunch. No heat ever touches it. The jar and a piece of cloth are the whole kitchen it needs.",
+   "origin": "Sprouting is one of the oldest food crafts in the world, practiced in Asia for thousands of years and carried into raw food kitchens as a way to make legumes edible and delicious with no cooking at all.",
+   "technique": "• **Rinse twice a day.** Morning and evening rinses keep the sprouts fresh and sweet.\n• **Drain well every time.** Sprouts want damp, never swimming. Tip the jar and leave it angled in a bowl.",
+   "method": "1. Rinse the lentils. Add them to a clean jar, cover with plenty of water, and soak 8 to 12 hours.\n2. Drain. Cover the jar mouth with cloth held by a band, and rest the jar angled in a bowl.\n3. Rinse and drain the lentils morning and evening for 2 to 3 days, until little tails about as long as the lentil itself appear.\n4. Rinse once more and drain very well.\n5. Toss the sprouts with the cucumber, tomatoes, parsley, olive oil, the juice of the lemon, cumin, and salt. Serve cool.",
+   "notes": "Sprouts keep 3 days in the fridge in a container lined with a paper towel. If they ever smell sour instead of fresh, let that batch go and start again.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 216,
+   "title": "Cauliflower Rice Tabouli Style Salad",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Cauliflower pulsed into rice, tossed the tabouli way with parsley, tomato, cucumber, and lemon.",
+   "img": "/assets/cookbook/dish-216.jpg",
+   "alt": "A bowl of cauliflower rice tabouli salad with parsley, tomato and cucumber",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cauliflower",
+       "amount": "1 medium head",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped fine",
+       "amount": "2 big bunches",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Tomatoes, diced small",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber, diced small",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh mint leaves, chopped",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lemons",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Quarter cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Tabouli is a parsley salad first and a grain salad second. Swapping the usual bulgur for cauliflower pulsed into rice keeps the whole bowl raw and light, and the swap is worth naming: cauliflower stands in for the grain, and nobody misses it under all that parsley and lemon.",
+   "origin": "Tabouli comes from Lebanon and Syria, where parsley grows in great green armfuls and salads are built herb first. Raw kitchens borrowed the shape and traded the grain for vegetables.",
+   "technique": "• **Pulse, never blend.** Short pulses make rice size grains. A long blend makes cauliflower paste.\n• **Salt the tomatoes separately.** Ten minutes of salt pulls their juice out, so the salad stays bright. Drain the juice before mixing.",
+   "method": "1. Cut the cauliflower into florets. Pulse in a food processor until it looks like rice.\n2. Salt the diced tomatoes in a small bowl and rest 10 minutes, then drain.\n3. Add the cauliflower rice, parsley, cucumber, tomatoes, and mint to a large bowl.\n4. Add the olive oil, the juice of the lemons, and salt to taste. Toss well.\n5. Rest 15 minutes so the flavors marry, then serve.",
+   "notes": "Leftovers keep 2 days in the fridge. The parsley stays bright and the cauliflower keeps its gentle crunch.",
+   "goes": [],
+   "cat": "Sides",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 217,
+   "title": "Mango and Cucumber Noodle Bowl",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Cucumber noodles and mango ribbons in a ginger lime dressing, sweet, cool, and crunchy.",
+   "img": "/assets/cookbook/dish-217.jpg",
+   "alt": "A bowl of cucumber noodles and mango ribbons with herbs and sunflower seeds",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Cucumbers, long ones",
+       "amount": "3",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ripe mango",
+       "amount": "1 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Limes",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Raw honey",
+       "amount": "1 teaspoon",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Sunflower seeds",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or health aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh cilantro leaves",
+       "amount": "1 small handful",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "1 pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Cucumber cut in long ribbons behaves like a noodle with a crunch. Mango brings the sweetness, ginger brings the warmth, and the whole bowl tastes like a summer afternoon.",
+   "origin": "Fruit and cucumber salads with ginger and lime are everyday eating across Southeast Asia, where sweet, sour, and crunchy share the same bowl. This gentle version keeps the balance and skips the heat.",
+   "technique": "• **Use a peeler for ribbons.** Long peeler strokes make wide, silky cucumber noodles that twirl on a fork.\n• **Dress and serve at once.** Cucumber gives up its water quickly once salt and lime arrive, so this bowl waits for no one.",
+   "method": "1. Peel long ribbons from the cucumbers with a vegetable peeler, stopping at the seedy middle.\n2. Cut the mango flesh into thin ribbons or matchsticks.\n3. Stir the ginger, the juice of the limes, honey, and salt into a dressing.\n4. Pile the cucumber and mango ribbons in bowls.\n5. Pour the dressing over, scatter the sunflower seeds and cilantro on top, and serve right away.",
+   "notes": "This bowl does not keep. Make only what the table will eat, and eat it while the cucumber still crunches.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 218,
+   "title": "Raw Carrot and Ginger Slaw",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Shredded carrots and cabbage in a ginger and coconut aminos dressing, crunchy and bright.",
+   "img": "/assets/cookbook/dish-218.jpg",
+   "alt": "A bowl of shredded carrot and cabbage slaw with ginger dressing and herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Carrots, shredded",
+       "amount": "4 large",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Green cabbage, sliced very thin",
+       "amount": "Quarter of 1 head",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "2 tablespoons",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sunflower seeds",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry or health aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Carrots are sweet enough raw to carry a whole slaw. Ginger gives the dressing its warmth, and a short rest softens the cabbage just enough.",
+   "origin": "Slaws began as Dutch cabbage salads and traveled the world. Raw kitchens keep them front and center because shredding and dressing is the whole recipe, and the crunch is the reward.",
+   "technique": "• **Shred on the big holes.** The coarse side of a box grater makes carrot shreds with body.\n• **Rest before serving.** Twenty minutes lets the cabbage relax and the ginger spread through everything.",
+   "method": "1. Add the shredded carrots and cabbage to a large bowl.\n2. Stir the ginger, coconut aminos, olive oil, the juice of the lime, and salt into a dressing.\n3. Pour the dressing over the vegetables and toss well.\n4. Rest 20 minutes, tossing once or twice.\n5. Scatter the sunflower seeds and cilantro over the top and serve.",
+   "notes": "Leftovers keep 2 days in the fridge. The slaw softens as it sits and stays delicious, more marinated than crunchy.",
+   "goes": [],
+   "cat": "Sides",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 219,
+   "title": "Banana Nice Cream with Berries",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Frozen bananas blended into soft serve, with berries over the top. The whole dessert is fruit.",
+   "img": "/assets/cookbook/dish-219.jpg",
+   "alt": "A bowl of banana nice cream swirled soft serve style with fresh berries on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "4, peeled, sliced, and frozen solid",
+       "whereToFind": "Produce, then your freezer"
+      },
+      {
+       "item": "Frozen strawberries or mixed berries",
+       "amount": "1 cup, plus fresh berries for the top",
+       "whereToFind": "Freezer case at Kroger or Aldi"
+      },
+      {
+       "item": "Coconut milk",
+       "amount": "2 to 4 tablespoons",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Vanilla extract",
+       "amount": "Half teaspoon",
+       "whereToFind": "Baking aisle at Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "Nice cream is the raw dessert that converts skeptics. Frozen banana, blended patiently, turns into something with the body of soft serve, and it is nothing but banana. The swap worth naming: banana is the base here, where dairy or nut creams usually stand.",
+   "origin": "Nice cream spread through raw and vegan kitchens in the last twenty years, riding the happy discovery that a strong blender and frozen bananas could do what an ice cream maker used to do.",
+   "technique": "• **Slice before freezing.** Banana coins freeze faster and blend kinder than whole bananas.\n• **Keep blending past the crumbly stage.** The mix looks like crumbs, then gravel, then suddenly soft serve. The last stage is worth the wait.",
+   "method": "1. Add the frozen banana slices and frozen berries to a strong blender or food processor.\n2. Add 2 tablespoons of the coconut milk and the vanilla.\n3. Blend, stopping to push the fruit down, adding a spoon more coconut milk only if the machine stalls.\n4. Keep going until the mix turns smooth, thick, and swirled like soft serve.\n5. Spoon into bowls, top with fresh berries, and serve at once.",
+   "notes": "Best the moment it is made. Refrozen leftovers turn icy, so blend only what the table will eat.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 220,
+   "title": "Raw Apple and Oat Crumble Cups",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Diced apples with lemon and cinnamon over a crumbly oat and sunflower seed crust. Oats and seeds do the work nuts usually do.",
+   "img": "/assets/cookbook/dish-220.jpg",
+   "alt": "Small cups of raw apple crumble with oat and seed crust and diced apples on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Rolled oats",
+       "amount": "1 and a half cups",
+       "whereToFind": "Pantry aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Sunflower seeds",
+       "amount": "Half cup",
+       "whereToFind": "Pantry or health aisle at Kroger, Walmart, or Sprouts"
+      },
+      {
+       "item": "Pitted dates",
+       "amount": "8, soaked in water 20 minutes",
+       "whereToFind": "Your DeKalb Farmers Market, Kroger, or an international market"
+      },
+      {
+       "item": "Apples, crisp ones, diced small",
+       "amount": "3",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ground cinnamon",
+       "amount": "1 teaspoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "1 pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Raw crumbles usually lean on ground nuts for the crust. This one leans on oats and sunflower seeds instead, ground with dates until the mix presses together like a cookie crumb. The swap is worth naming plainly: seeds and oats stand in for nuts, and the crust still crumbles the way it should.",
+   "origin": "Fruit crumbles are farmhouse desserts from Britain and the United States, built for orchards and short evenings. The raw version keeps the fruit bright and the crumb crumbly with no oven anywhere in sight.",
+   "technique": "• **Soak the dates.** Twenty minutes in water makes dates blend into a sweet paste that glues the crust together.\n• **Press half, crumble half.** A pressed layer holds the dessert together. Loose crumbs on top keep it a crumble.",
+   "method": "1. Drain the soaked dates. Blend or process them with the oats, sunflower seeds, half the cinnamon, and the salt until the mix looks like coarse crumbs and presses together when pinched.\n2. Press half the crumb firmly into the bottoms of 4 small cups or jars.\n3. Toss the diced apples with the juice of the lemon and the rest of the cinnamon.\n4. Spoon the apples over the pressed crusts.\n5. Crumble the rest of the oat mix over the top. Chill 30 minutes and serve cold.",
+   "notes": "The cups keep 2 days in the fridge. The crust softens a little as it sits, which most people at the table count as a feature.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 221,
+   "title": "Cacao Banana Pudding Cups",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A chocolate style pudding blended from banana, avocado, and cacao, thick enough to hold a spoon upright.",
+   "img": "/assets/cookbook/dish-221.jpg",
+   "alt": "Small cups of dark cacao banana pudding with banana slices on top",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe bananas",
+       "amount": "3",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Ripe avocado",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Raw cacao powder or cocoa powder",
+       "amount": "3 tablespoons",
+       "whereToFind": "Baking aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Pitted dates",
+       "amount": "4, soaked in water 20 minutes",
+       "whereToFind": "Your DeKalb Farmers Market, Kroger, or an international market"
+      },
+      {
+       "item": "Coconut milk",
+       "amount": "Quarter cup",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Vanilla extract",
+       "amount": "Half teaspoon",
+       "whereToFind": "Baking aisle at Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "1 pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Avocado disappears into this pudding completely. It brings the thick, silky body that cream or nut butter usually brings, and the swap is worth naming: avocado does the rich work here, and all anyone tastes is cacao and banana.",
+   "origin": "Chocolate style puddings blended from fruit are a raw cafe classic, born when cooks discovered that cacao, dates, and something creamy could become dessert in ninety seconds of blending.",
+   "technique": "• **Use ripe everything.** Pale bananas and a firm avocado make a pale pudding. Deep ripe fruit makes it taste like cacao first.\n• **Chill before judging.** An hour in the fridge thickens the pudding and lets the cacao bloom.",
+   "method": "1. Drain the soaked dates.\n2. Add everything to the blender: bananas, avocado, cacao, dates, coconut milk, vanilla, and salt.\n3. Blend until completely smooth and glossy, about 1 minute, stopping once to scrape the sides.\n4. Spoon into small cups.\n5. Chill at least 1 hour. Serve cold, with banana slices on top if you like.",
+   "notes": "The cups keep 2 days in the fridge with covers on. The top may darken slightly, which is only the banana being a banana.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 222,
+   "title": "Coconut Berry Chia Pudding",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Chia seeds soaked in coconut milk until they set into a pudding, layered with berries.",
+   "img": "/assets/cookbook/dish-222.jpg",
+   "alt": "A jar of coconut chia pudding layered with fresh berries",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Chia seeds",
+       "amount": "Half cup",
+       "whereToFind": "Pantry or health aisle at Kroger, Walmart, or Sprouts"
+      },
+      {
+       "item": "Coconut milk, canned",
+       "amount": "1 and a half cups",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Mixed berries, fresh",
+       "amount": "1 and a half cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Raw honey or mashed ripe banana, optional",
+       "amount": "1 tablespoon honey or half a banana",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Vanilla extract",
+       "amount": "Half teaspoon",
+       "whereToFind": "Baking aisle at Kroger"
+      },
+      {
+       "item": "Shredded coconut, unsweetened",
+       "amount": "2 tablespoons",
+       "whereToFind": "Baking aisle at Kroger or Your DeKalb Farmers Market"
+      }
+     ]
+    }
+   ],
+   "meet": "Chia seeds drink up liquid and set into a soft pudding all on their own, with no eggs and no cream. Coconut milk makes it rich, berries make it bright, and the jar does the rest overnight.",
+   "origin": "Chia comes from Mexico and Central America, where the seeds have been food for thousands of years. The pudding version is a modern raw kitchen staple, famous for asking almost nothing of the cook.",
+   "technique": "• **Stir twice.** Stir once when you mix it, then again after 10 minutes. The second stir breaks up the clumps chia loves to form.\n• **Sweeten with fruit first.** Mashed banana or blended berries may be all the sweetness the pudding needs.",
+   "method": "1. Whisk the coconut milk, chia seeds, vanilla, and the honey or mashed banana in a bowl until well mixed.\n2. Rest 10 minutes, then whisk again, breaking up any clumps.\n3. Cover and chill at least 2 hours, or overnight, until set like pudding.\n4. Layer the pudding in jars or cups with the berries.\n5. Scatter shredded coconut over the top and serve cold.",
+   "notes": "The pudding keeps 4 days in the fridge before the berries go in, so it makes a kind breakfast as well as a dessert.",
+   "goes": [],
+   "cat": "Desserts",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 223,
+   "title": "Stuffed Avocado Boats with Corn Salsa",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Avocado halves filled with a crunchy raw corn, tomato, and herb salsa.",
+   "img": "/assets/cookbook/dish-223.jpg",
+   "alt": "Avocado halves stuffed with colorful raw corn salsa on a plate of greens",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe avocados",
+       "amount": "3",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh sweet corn",
+       "amount": "2 ears",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cherry tomatoes, diced",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber, diced small",
+       "amount": "Half of 1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh cilantro, chopped",
+       "amount": "1 small bunch",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "1 tablespoon",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Soft lettuce leaves, for the plate",
+       "amount": "1 small head",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      }
+     ]
+    }
+   ],
+   "meet": "An avocado half is a bowl that grew on a tree. Filled with something crunchy and bright, it becomes a whole plate: rich and crisp, creamy and fresh, in every bite.",
+   "origin": "Stuffed avocados are cafe food from California and Mexico, where avocados are plentiful and lunch is often an assembly job rather than a cooking job. Raw kitchens claim them with pride.",
+   "technique": "• **Cut the salsa small.** Small dice sits inside the avocado cup instead of rolling off it.\n• **Fill at the last minute.** Avocado browns in the air, so the halves get cut and filled right before the plates go out.",
+   "method": "1. Cut the kernels off the cobs. Add them to a bowl with the tomatoes, cucumber, and cilantro.\n2. Add the olive oil, the juice of the lime, and salt. Toss into a salsa.\n3. Lay the lettuce leaves on plates.\n4. Halve the avocados and lift out the pits. Set a half on the leaves on each plate.\n5. Spoon the corn salsa generously into each avocado half and serve.",
+   "notes": "Serve these the moment they are made. The salsa alone keeps 1 day in the fridge and is good over any salad.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 224,
+   "title": "Raw Veggie Rolls with Ginger Dip",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. Nori sheets rolled around cauliflower rice, avocado, and crunchy vegetables, sliced like sushi and served with a ginger dip.",
+   "img": "/assets/cookbook/dish-224.jpg",
+   "alt": "Raw veggie rolls sliced open showing avocado, carrot and cauliflower rice, with ginger dip",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Nori seaweed sheets",
+       "amount": "8 sheets",
+       "whereToFind": "International aisle at Kroger, Walmart, or Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Cauliflower",
+       "amount": "Half of 1 medium head",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Ripe avocado, sliced",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Carrots, cut in thin sticks",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Cucumber, cut in thin sticks",
+       "amount": "1",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Red cabbage, sliced very thin",
+       "amount": "1 cup",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Coconut aminos",
+       "amount": "3 tablespoons",
+       "whereToFind": "Sauce aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      }
+     ]
+    }
+   ],
+   "meet": "These rolls borrow the shape of sushi and fill it the raw way: cauliflower pulsed into rice, avocado for richness, and vegetables for crunch. No fish, no stovetop rice, and no heat anywhere in the rolling.",
+   "origin": "Maki rolls come from Japan, where seaweed, rice, and fillings have been rolled together for centuries. Raw food kitchens around the world adopted the roll and rebuilt the inside from vegetables.",
+   "technique": "• **Season the cauliflower rice.** A pinch of salt and a squeeze of lime wake it up so it eats like a filling, not a garnish.\n• **Leave a bare edge.** Keep the last inch of nori empty so the roll seals against itself with a dab of water.",
+   "method": "1. Pulse the cauliflower in a food processor until it looks like rice. Stir in a pinch of salt and a squeeze of lime juice.\n2. Stir the ginger, coconut aminos, and the rest of the lime juice into a dip.\n3. Lay a nori sheet shiny side down. Spread a thin layer of cauliflower rice over the lower two thirds.\n4. Lay avocado, carrot, cucumber, and cabbage in a line across the middle of the rice.\n5. Roll up firmly, wet the bare edge, and press to seal. Rest seam side down 2 minutes.\n6. Slice each roll into 6 pieces with a sharp wet knife. Serve with the ginger dip.",
+   "notes": "Rolls are best within a few hours, before the nori softens. Keep them whole and slice at the table if they need to wait.",
+   "goes": [],
+   "cat": "Entrées",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 225,
+   "title": "Creamy Avocado Herb Dressing",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. An avocado based dressing, blended green and creamy. Avocado stands in for the nut cream a raw dressing usually leans on.",
+   "img": "/assets/cookbook/dish-225.jpg",
+   "alt": "A small jar of creamy green avocado herb dressing beside fresh herbs",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe avocado",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh parsley and cilantro",
+       "amount": "1 small bunch each",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "3 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Water",
+       "amount": "Quarter to half cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "This is the house dressing of the raw kitchen: green, creamy, and ready for every salad in this collection. Avocado brings the body that nut creams usually bring, and the swap is worth naming plainly, because the dressing stays light, fresh, and nut free at the table.",
+   "origin": "Blended herb dressings come from the green goddess tradition in California, where herbs and something creamy have been whisked together for a hundred years. The raw version simply moves the whole job to the blender.",
+   "technique": "• **Water a spoon at a time.** Avocado dressings thicken as they sit. Blend it a touch thinner than you want it.\n• **Press a cover onto the surface.** Avocado darkens in air. A cover touching the dressing keeps it green for days.",
+   "method": "1. Add the avocado, herbs, olive oil, the juice of the lemon, garlic, salt, and a quarter cup of the water to the blender.\n2. Blend until smooth and pale green, about 1 minute.\n3. Add more water a spoon at a time until it pours like a thick dressing.\n4. Taste and add salt or lemon until it sings. Serve over any salad or bowl in this collection.",
+   "notes": "Keeps 3 days in the fridge with a cover pressed right on the surface. Stir before serving.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 226,
+   "title": "Sunflower Seed Ranch Style Dressing",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A ranch style dressing built on soaked sunflower seeds instead of nuts or dairy, with dill and parsley doing the ranch work.",
+   "img": "/assets/cookbook/dish-226.jpg",
+   "alt": "A jar of creamy white ranch style dressing with dill and parsley flecks",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Sunflower seeds, raw",
+       "amount": "Three quarters cup",
+       "whereToFind": "Pantry or health aisle at Kroger, Walmart, or Sprouts"
+      },
+      {
+       "item": "Water",
+       "amount": "Three quarters cup, plus soaking water",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh dill, chopped, or dried dill",
+       "amount": "2 tablespoons fresh or 2 teaspoons dried",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Fresh parsley, chopped",
+       "amount": "2 tablespoons",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Ranch flavor is really an herb flavor: dill, parsley, and garlic over something creamy. Raw ranch usually starts with cashews. This one starts with sunflower seeds, soaked and blended smooth, and the swap is worth naming plainly: seeds do the creamy work here, at a fraction of the cost, with no nuts at the table.",
+   "origin": "Ranch dressing was born on a California dude ranch in the 1950s and became the most loved dressing in the United States. Raw kitchens rebuilt it with soaked seeds so the flavor could stay while the dairy left.",
+   "technique": "• **Soak the seeds a full 4 hours.** Under soaked seeds blend gritty. Well soaked seeds blend into silk.\n• **Blend longer than you think.** Two full minutes, with a scrape down in the middle, turns seeds into cream.",
+   "method": "1. Soak the sunflower seeds in plenty of water for at least 4 hours, or overnight. Drain and rinse.\n2. Add the seeds, the fresh water, the juice of the lemon, garlic, and salt to a strong blender.\n3. Blend 2 minutes, scraping once, until completely smooth and creamy.\n4. Stir in the dill and parsley by hand.\n5. Chill 1 hour so the flavors marry. Serve over salads, wraps, and veggie rolls.",
+   "notes": "Keeps 4 days in the fridge. It thickens as it sits, so stir in a spoon of water before serving.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 227,
+   "title": "Mango Ginger Dressing",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A bright, pourable dressing of mango, ginger, and lime that wakes up any plain bowl of greens.",
+   "img": "/assets/cookbook/dish-227.jpg",
+   "alt": "A small bottle of bright orange mango ginger dressing beside a mango",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe mango",
+       "amount": "1 large",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Limes",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "2 tablespoons",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Raw honey, optional",
+       "amount": "1 teaspoon",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "1 pinch",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Mango blends into a dressing that pours like sunshine: sweet, bright, and thick enough to cling to leaves. Ginger keeps it lively, and there is no nut, seed, or dairy anywhere in the bottle.",
+   "origin": "Fruit dressings are everyday cooking in the tropics, where mangoes fall faster than anyone can eat them plain. Blending the ripe ones into dressings and sauces is the delicious answer.",
+   "technique": "• **Ripe mango only.** A firm mango makes a starchy, pale dressing. The mango should smell sweet and give a little when pressed.\n• **Ginger grated fine.** Fine ginger vanishes into the dressing.",
+   "method": "1. Cut the mango flesh off the pit and add it to the blender.\n2. Add the ginger, the juice of the limes, olive oil, honey if using it, and salt.\n3. Blend until smooth and glossy, about 1 minute.\n4. Taste. More lime wakes it up, more honey softens it. Serve over greens, slaws, and noodle bowls.",
+   "notes": "Keeps 3 days in the fridge. Stir well before pouring, since the mango settles as it rests.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 228,
+   "title": "Sweet Ginger Chili Style Raw Sauce",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A sweet, gently warm sauce of tomato, dates, and ginger, with the smallest whisper of fresh chili for those who want it.",
+   "img": "/assets/cookbook/dish-228.jpg",
+   "alt": "A small bowl of glossy red raw sauce with tomato and ginger beside it",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Ripe tomatoes",
+       "amount": "2",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Pitted dates",
+       "amount": "4, soaked in water 20 minutes",
+       "whereToFind": "Your DeKalb Farmers Market, Kroger, or an international market"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "2 teaspoons",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Garlic clove",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Fresh red chili, optional and small",
+       "amount": "Half of 1 small chili",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Sweet chili sauce is usually a syrup from a pot. This raw version builds the same sweet, glossy idea from tomato and dates, with ginger carrying the warmth. The chili is optional and small, so the sauce can stay gentle or wake up, your choice.",
+   "origin": "Sweet chili sauces come from Thailand, where sweet, sour, and warm share one bottle. Raw kitchens rebuilt the idea around dates and fresh tomato so nothing needs a stove.",
+   "technique": "• **Dates are the sweetener and the thickener.** Soaked dates blend into a paste that gives the sauce body and shine.\n• **Chili with respect.** Start with a little. The sauce can always get warmer, and it can never go back.",
+   "method": "1. Drain the soaked dates.\n2. Add everything to the blender: tomatoes, dates, ginger, garlic, the juice of the lime, salt, and the chili if you are using it.\n3. Blend until smooth and glossy, about 1 minute.\n4. Rest 15 minutes so the flavors marry. Serve with wraps, rolls, and noodle bowls.",
+   "notes": "Keeps 4 days in the fridge. The tomato may release a little juice as it sits, so stir before serving.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 229,
+   "title": "Basil Sunflower Seed Pesto Style Sauce",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A pesto style sauce where sunflower seeds stand in for pine nuts, said plainly, with basil and lemon doing the rest.",
+   "img": "/assets/cookbook/dish-229.jpg",
+   "alt": "A jar of bright green basil pesto style sauce with basil leaves beside it",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Fresh basil leaves",
+       "amount": "2 packed cups",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Sunflower seeds, raw",
+       "amount": "Half cup",
+       "whereToFind": "Pantry or health aisle at Kroger, Walmart, or Sprouts"
+      },
+      {
+       "item": "Olive oil",
+       "amount": "Half cup",
+       "whereToFind": "Pantry"
+      },
+      {
+       "item": "Garlic cloves",
+       "amount": "2",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Lemon",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Classic pesto leans on pine nuts, and raw pesto leans on whatever nuts are in the jar. This sauce leans on sunflower seeds instead, soaked briefly and blended with basil. The swap is worth naming plainly: seeds give the body, basil gives the soul, and the sauce stays nut free and bright.",
+   "origin": "Pesto comes from Genoa in Italy, where basil, garlic, oil, and pine nuts were pounded in marble mortars. The blender changed the tool. The green heart of the sauce never changed.",
+   "technique": "• **Soak the seeds 1 hour.** A short soak softens sunflower seeds enough to blend into the sauce instead of gritting against it.\n• **Oil in a slow stream.** Adding the oil slowly while the blender runs makes a sauce that holds together.",
+   "method": "1. Soak the sunflower seeds in water for 1 hour, then drain.\n2. Add the seeds, basil, garlic, the juice of the lemon, and salt to the blender or food processor.\n3. Blend, pouring the olive oil in slowly, until the sauce is thick, green, and mostly smooth.\n4. Taste and add salt or lemon as needed. Serve over zucchini noodles, salads, and wraps.",
+   "notes": "Keeps 4 days in the fridge with a thin layer of olive oil poured over the top to keep the green bright.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 230,
+   "title": "Coconut Curry Style Raw Sauce",
+   "flag": "",
+   "place": "Fully Raw",
+   "status": "Fully raw: nothing in this recipe touches heat. All of the prep is blending, chopping, soaking, marinating, sprouting, or chilling. A golden coconut sauce with curry spices and ginger, whisked cold and served over vegetables and cauliflower rice. All of the curry comfort, none of the cooking.",
+   "img": "/assets/cookbook/dish-230.jpg",
+   "alt": "A small bowl of golden coconut curry style sauce with turmeric and ginger beside it",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Coconut milk, canned",
+       "amount": "1 cup",
+       "whereToFind": "International aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Curry powder, mild",
+       "amount": "1 tablespoon",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Fresh ginger root, grated fine",
+       "amount": "1 tablespoon",
+       "whereToFind": "Produce at Your DeKalb Farmers Market or Kroger"
+      },
+      {
+       "item": "Lime",
+       "amount": "1",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Raw honey or mashed ripe banana",
+       "amount": "1 teaspoon honey or 2 tablespoons banana",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Garlic clove, grated fine",
+       "amount": "1 small",
+       "whereToFind": "Produce"
+      },
+      {
+       "item": "Sea salt",
+       "amount": "To taste",
+       "whereToFind": "Pantry"
+      }
+     ]
+    }
+   ],
+   "meet": "Curry sauce usually blooms its spices in a hot pan. This raw version trusts the curry powder, fresh ginger, and rich coconut milk to do the work cold, whisked into a golden sauce that pours over cauliflower rice and vegetables like it rested on a stove all afternoon. It did not, and that is the fun of it.",
+   "origin": "Curry spiced coconut sauces travel from India through Thailand and the Caribbean, changing at every shore. The raw version is a new shore, where the sauce is whisked in a bowl and served as it is.",
+   "technique": "• **Whisk, then rest.** Ten minutes of rest lets the curry powder hydrate in the coconut milk, and the flavor doubles.\n• **Shake the can well.** Coconut milk separates in the can. A good shake gives a sauce that starts smooth.",
+   "method": "1. Shake the coconut milk can well and measure out 1 cup.\n2. Whisk the curry powder, ginger, garlic, honey or banana, the juice of the lime, and salt into the coconut milk until smooth and golden.\n3. Rest 10 minutes so the spices bloom in the sauce.\n4. Whisk once more and pour over cauliflower rice, zucchini noodles, salads, or wraps.",
+   "notes": "Keeps 3 days in the fridge. The coconut firms up when cold, so rest the sauce at room temperature 15 minutes and whisk before serving.",
+   "goes": [],
+   "cat": "Sauces and Dressings",
+   "grp": "plain-Fully Raw",
+   "own": false
+  },
+  {
+   "n": 231,
+   "title": "Herb Hacks: What Herbs Do Beyond the Plate",
+   "flag": "",
+   "place": "Kitchen guide",
+   "status": "A guide to the traditional home uses of the herbs in this book, beyond cooking: skin, hair, baths, rooms, gardens, and the little blends and mixtures called concoctions. Everything here is framed plainly as traditional home use, not medical advice.",
+   "img": "/assets/cookbook/dish-231.jpg",
+   "alt": "A kitchen table with bunches of fresh herbs, a mortar, a small jar of infused oil, and a cup of herbal tea",
+   "shopping": [
+    {
+     "heading": null,
+     "rows": [
+      {
+       "item": "Fresh basil, parsley, and cilantro",
+       "amount": "1 bunch each",
+       "whereToFind": "Produce at Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Fresh or dried thyme and rosemary",
+       "amount": "1 bunch or jar each",
+       "whereToFind": "Produce or spice aisle at Kroger"
+      },
+      {
+       "item": "Fresh ginger root and ground turmeric",
+       "amount": "1 hand of ginger, 1 jar of turmeric",
+       "whereToFind": "Produce and spice aisle at Your DeKalb Farmers Market"
+      },
+      {
+       "item": "Mint family herbs, peppermint or spearmint, fresh or dried",
+       "amount": "1 bunch or 1 small bag",
+       "whereToFind": "Produce or tea aisle at Kroger or Sprouts"
+      },
+      {
+       "item": "Fennel seed",
+       "amount": "1 small jar",
+       "whereToFind": "Spice aisle at Kroger or Walmart"
+      },
+      {
+       "item": "Aloe plant or pure aloe gel",
+       "amount": "1 plant or 1 bottle",
+       "whereToFind": "Garden center at Walmart, or the skin care aisle at Kroger"
+      },
+      {
+       "item": "Plain carrier oil, olive oil or coconut oil",
+       "amount": "1 bottle or jar",
+       "whereToFind": "Pantry aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Beeswax pellets, for salves",
+       "amount": "1 small bag",
+       "whereToFind": "Craft aisle at Walmart or online"
+      },
+      {
+       "item": "Raw honey",
+       "amount": "1 small jar",
+       "whereToFind": "Your DeKalb Farmers Market or Sprouts"
+      },
+      {
+       "item": "Epsom salt and plain baking soda, for baths and scrubs",
+       "amount": "1 bag and 1 box",
+       "whereToFind": "Health aisle at Kroger, Walmart, or Aldi"
+      },
+      {
+       "item": "Coarse sugar, for body scrubs",
+       "amount": "1 small bag",
+       "whereToFind": "Baking aisle at Kroger or Aldi"
+      },
+      {
+       "item": "Small clean jars, a spray bottle, and muslin or cheesecloth",
+       "amount": "A few of each",
+       "whereToFind": "Housewares at Walmart or Aldi"
+      }
+     ]
+    }
+   ],
+   "meet": "Herbs have never only been food. Long before they were seasoning, they were the home medicine chest, the bath, the hair rinse, and the air freshener, all growing in the same garden bed. This guide gathers those traditional home uses for the very herbs this cookbook already cooks with, organized by herb so anything is easy to find, with a section of concoctions at the end: the homemade blends and mixtures, like infused oils, salves, syrups, teas, scrubs, sprays, and bath blends, each with what it is for and how to make it.\n\nRead this the right way: these are traditional home uses, the kind grandmothers passed down, offered for everyday comfort. They are not medical advice, and they do not replace a doctor. Test any blend on a small spot of skin first and wait a day before wider use, and ask a doctor about anything serious, anything that spreads, anything with a fever, and anything meant for a child, during pregnancy, or alongside medication.",
+   "origin": "Herbal home care is as old as kitchens are. Basil poultices in India, rosemary hair rinses around the Mediterranean, ginger tea everywhere ginger grows, mint rubbed on temples in a hundred countries: the plants in this book have always worked two jobs, flavor and comfort. This guide simply writes the second job down.",
+   "technique": "By herb, the traditional home uses:\n• **Basil.** Crush fresh leaves and rub the juice on itchy bug bites for everyday comfort. A basil leaf paste, leaves pounded with a drop of water, is a traditional soothing paste for hot, irritated skin. Basil steeped in hot water makes a calming foot soak after a long day.\n• **Parsley.** A parsley compress, leaves soaked in warm water and laid on tired eyes under a cloth, is an old home trick for puffiness after a long day. Chewing a sprig is the classic traditional breath freshener after a garlicky meal.\n• **Cilantro.** Cilantro leaf paste is used traditionally in South Asian homes on skin that feels hot and itchy from the sun. Cilantro seed, the spice coriander, steeped as a tea is a traditional after dinner comfort drink.\n• **Fennel.** Fennel seed tea is the traditional after meal drink for a full, gassy feeling, sipped warm and slow. Cooled fennel tea on a cloth is an old fashioned compress for tired eyes.\n• **Thyme.** Thyme tea with honey is a traditional comfort for a scratchy throat and a winter cough feeling. Strong thyme water, leaves steeped and strained, is used as a traditional hair and scalp rinse, and a thyme steam, breathing the vapor from a bowl of hot thyme water under a towel, is an old home comfort for a stuffy head.\n• **Rosemary.** Rosemary is the hair herb of tradition: a rosemary rinse, a strong rosemary tea cooled and poured through hair after washing, is said to add shine and is used on the scalp for everyday flaking. Rosemary sprigs simmered in a pot of water on the stove freshen a whole house. A rosemary bath soak eases a long day out of tired legs.\n• **Ginger.** Ginger is the warmth herb: ginger tea is the universal traditional comfort for chills, queasy stomachs, and cold hands. Slices of fresh ginger in a hot foot soak are a beloved traditional way to warm up from the toes. A ginger compress, cloth soaked in strong hot ginger water and laid on a stiff neck or shoulder, is an old home remedy for everyday aches.\n• **Turmeric.** Turmeric paste, powder mixed with a little milk or water, is a traditional skin paste in Indian homes, used as a face mask for brightness and on minor scrapes. Golden milk, turmeric stirred into warm milk with honey, is the traditional evening comfort drink. Turmeric stains skin and cloth yellow for a day, so old towels only.\n• **The mint family, peppermint and spearmint.** Mint is the cooling herb: crushed mint leaves rubbed on skin are a traditional way to cool an itch and to keep bugs off arms and ankles at a cookout. Mint tea is the traditional comfort for a heavy stomach and a tired head, and a cloth soaked in cold mint tea laid on the forehead is an old home trick for a hot day headache feeling. Mint sprigs in a shower, hung where the steam reaches them, turn the whole bath into a freshening steam room.\n• **Aloe style plants.** The clear gel inside an aloe leaf is the most famous traditional skin soother of all, spread plain on skin that got too much sun or heat from the stove. Aloe gel rubbed into the scalp before washing is a traditional comfort for a dry, itchy feeling scalp. Keep aloe for skin only, and buy food grade gel from a store if a recipe ever calls for it in a drink, since home leaf latex can upset a stomach.",
+   "method": "The concoctions: homemade blends and mixtures, each with what it is for and how to make it. The skin test note and the ask a doctor note at the top of this guide apply to every one of these.\n1. **Herb infused oil, for skin, hair, and massage.** Fill a clean dry jar halfway with dried herbs, rosemary, thyme, or mint are traditional favorites. Cover fully with olive oil, seal, and rest in a sunny window 2 to 4 weeks, shaking now and then. Strain through cloth into a clean bottle. Use it rubbed on tired legs, worked into a dry scalp before washing, or as a bath oil, a spoonful in the water. Fresh herbs carry water and can spoil an oil, so dried herbs are the safe traditional choice here.\n2. **Simple herb salve, for dry skin, rough heels, and everyday scrapes.** Melt 1 cup of your herb infused oil with a quarter cup of beeswax pellets in a clean jar set in a pan of hot water, stirring until the wax disappears. Pour into small tins or jars and let it set. Rub a little into dry hands, heels, elbows, and cuticles. A traditional garden hand salve uses rosemary or thyme oil.\n3. **Honey herb syrup, for a scratchy throat feeling.** Slice a hand of fresh ginger, or use a handful of thyme sprigs. Cover with water in a small pot, warm gently 20 minutes without a hard boil, and strain. Stir in an equal amount of raw honey once the liquid is warm, never hot, so the honey keeps its character. Bottle and keep in the fridge up to a month. Take a spoonful as a traditional throat comfort, or stir it into warm water or tea.\n4. **Everyday herbal teas and tonics, for comfort and calm.** The base method never changes: 1 tablespoon of fresh leaves or 1 teaspoon of dried herb, or a few slices of ginger, per cup of hot water, covered and steeped 5 to 10 minutes, strained, with honey if you like. Mint for a heavy stomach feeling, ginger for chills and queasiness, chamomile style calm from a handful of basil or mint leaves in the evening, fennel seed after meals. A tonic version rests the same tea in the fridge overnight with cucumber slices and mint, and is sipped cold the next day.\n5. **Herb body scrub, for smooth arms, legs, and garden hands.** Stir 1 cup of coarse sugar with half a cup of coconut oil or olive oil and 2 tablespoons of finely chopped fresh mint, rosemary, or basil, or a spoon of ground turmeric for a golden scrub. Rub gently on wet skin in the shower, rinse, and pat dry. The oil leaves skin soft, so take care, the tub floor gets slippery. Turmeric scrub will tint skin for a few hours, so save it for an evening in.\n6. **Bug off skin spray, for cookouts and porches.** Steep a packed cup of mint leaves plus a few sprigs of rosemary and basil in 2 cups of hot water, covered, until completely cool. Strain into a spray bottle and keep in the fridge up to a week. Spray on arms, ankles, and hats before going out, the traditional herbal way to smell like a garden instead of a meal to the local bugs. Reapply after an hour or after sweating.\n7. **Plant spray, for garden leaves.** Steep 3 crushed garlic cloves and a handful of mint or basil leaves in 4 cups of hot water overnight, strain well, and spray on plant leaves in the cool of the morning, top and underside. Gardeners have used strong herb and garlic water this way for generations to make leaves less interesting to nibbling bugs. Test one leaf first and wait a day.\n8. **Herbal bath blends, for soaking a day away.** Tie half a cup of dried herbs in a square of muslin like a giant tea bag: rosemary and mint to feel refreshed, basil and fennel seed for a sweet, calming soak, or plain ginger slices for warmth. Hang the bag under the tap as the tub fills, or drop it straight in. For a salt version, stir the same herbs, finely crumbled, into 2 cups of Epsom salt with a spoon of baking soda, and store in a sealed jar, using a handful per bath.\n9. **Hair rinse blends, for shine and a happy scalp.** Make a strong tea, 3 tablespoons of dried herb in 3 cups of hot water, steeped until cool and strained. Rosemary is the traditional shine rinse for dark hair, thyme the traditional scalp rinse, mint the traditional refreshing rinse for a hot day. Pour slowly through washed hair, massage the scalp, rest 5 minutes, and rinse with plain water or leave it in, your choice.\n10. **Room freshening simmer and spray.** For a simmer, add rosemary sprigs, basil leaves, ginger slices, or mint to a pot of water and keep it at the barest simmer on the stove while company is coming, topping up the water as needed, and never leave it unwatched. For a spray, cool the same pot, strain into a spray bottle, and mist curtains and cushions, testing fabric in a hidden spot first.",
+   "notes": "Safety, plain and short: test a small spot of skin first with anything new, and wait a day. Ask a doctor for anything serious, and treat this guide as traditional home use and everyday comfort, never as medical advice. Keep salves, oils, and sprays for skin in clean jars, label them with the herb and the date, and let anything go that smells off. Fresh herb waters and sprays live in the fridge and last about a week. Dried herb blends and infused oils last for months in a cool dark cupboard.\n\nA last kitchen truth: the herbs in this book were already doing double duty in homes for centuries. Cooking with them is only half the story.",
+   "goes": [],
+   "cat": "Guides & Basics",
+   "grp": "plain-Kitchen guides",
    "own": false
   }
  ]
